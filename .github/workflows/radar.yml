@@ -1,0 +1,58 @@
+name: Job radar
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"     # every 6 hours: fetch + score jobs
+    - cron: "41 7 * * 1"       # Monday: rediscover career portals (incl. Y Combinator probe)
+  workflow_dispatch:
+    inputs:
+      discover:
+        description: "Also rediscover career portals"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Discover career portals
+        if: github.event.schedule == '41 7 * * 1' || inputs.discover || hashFiles('data/portals.json') == ''
+        run: python scripts/discover.py
+
+      - name: Fetch and score jobs
+        run: python scripts/fetch.py --budget 40
+
+      - name: Commit data
+        run: |
+          git config user.name "job-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          git diff --cached --quiet || git commit -m "radar: $(date -u +'%Y-%m-%d %H:%M') update" -q
+          git push
+
+      - name: Daily digest issue
+        # once a day: the 12:17 UTC run (6:17 am Houston). GitHub emails you about new issues in your repo.
+        if: github.event.schedule == '17 */6 * * *'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          hour=$(date -u +%H)
+          if [ "$hour" = "12" ] || [ "$hour" = "13" ]; then
+            gh issue create --title "Job radar digest $(date -u +%Y-%m-%d)" --body-file data/digest.md --label digest \
+              || gh issue create --title "Job radar digest $(date -u +%Y-%m-%d)" --body-file data/digest.md
+          fi

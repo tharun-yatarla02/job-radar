@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-17T15:55:05+00:00",
+ "seconds": 192,
+ "total": 2017,
+ "by_source": {
+  "Simplify New Grad": 225,
+  "Ashby": 464,
+  "Simplify Internships": 608,
+  "Greenhouse": 444,
+  "Lever": 110,
+  "Amazon Jobs": 29,
+  "SmartRecruiters": 118,
+  "Workday": 76,
+  "HN Who's Hiring": 1
+ },
+ "by_family": {
+  "ds_ml_ai": 1033,
+  "data_eng": 162,
+  "power_platform": 78,
+  "analyst_bi": 304,
+  "software_ai": 440
+ },
+ "by_level": {
+  "new_grad": 286,
+  "intern": 789,
+  "open": 942
+ },
+ "counts": {
+  "raw_remotive": 36,
+  "raw_simplify": 3502,
+  "raw_remoteok": 100,
+  "raw_hn": 13,
+  "raw_amazon": 421,
+  "portals_ok": 2338,
+  "portals_failed": 503,
+  "fail_reasons": {
+   "HTTP 404": 80,
+   "HTTP 429": 50,
+   "budget": 373
+  },
+  "workday_refused": {
+   "workday:wd5": 79,
+   "workday:wd103": 9,
+   "workday:wd1": 102,
+   "workday:wd3": 23,
+   "workday:wd503": 7,
+   "workday:wd501": 9,
+   "host:boards-api.greenhouse.io": 113
+  }
+ },
+ "errors": [],
+ "errors_total": 0,
+ "families": {
+  "ds_ml_ai": "Data Science / ML / AI",
+  "power_platform": "Power Platform / Business Analyst",
+  "analyst_bi": "Data Analyst / BI",
+  "data_eng": "Data Engineering",
+  "software_ai": "Software (AI / Backend / Cloud)"
+ },
+ "quick": false
+}

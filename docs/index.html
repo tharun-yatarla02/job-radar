@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Radar</title>
+<meta name="description" content="Job radar: internships and new-grad roles in data science, AI, Power Platform, analytics and data engineering, pulled from company career portals and job lists every few hours.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='none' stroke='%230071e3' stroke-width='8'/><circle cx='50' cy='50' r='22' fill='none' stroke='%230071e3' stroke-width='8'/><circle cx='50' cy='50' r='6' fill='%230071e3'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="dot" aria-hidden="true"></span>
+      <div>
+        <h1>Job Radar</h1>
+        <p class="sub" id="updated">Loading…</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" data-tab="today" aria-selected="true">Today</button>
+      <button role="tab" data-tab="jobs">All jobs</button>
+      <button role="tab" data-tab="tracker">Tracker <span class="pill" id="trackCount">0</span></button>
+      <button role="tab" data-tab="sources">Where to look</button>
+      <button role="tab" data-tab="companies">Companies</button>
+      <button role="tab" data-tab="status">Status</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- TODAY -->
+  <section id="today" class="panel" role="tabpanel">
+    <div class="stats" id="stats"></div>
+    <div class="head-row">
+      <h2>Today's shortlist</h2>
+      <p class="muted">Best-scoring roles first seen in the last 48 hours. Save the ones you want; Claude tailors a resume and fills the form for each.</p>
+    </div>
+    <div id="shortlist" class="list"></div>
+  </section>
+
+  <!-- ALL JOBS -->
+  <section id="jobs" class="panel" role="tabpanel" hidden>
+    <form class="filters" id="filters" onsubmit="return false">
+      <input type="search" id="q" placeholder="Search title, company, skill…" aria-label="Search">
+      <div class="chips" id="famChips" aria-label="Job family"></div>
+      <div class="row">
+        <label>Level
+          <select id="lvl"><option value="">Any</option><option value="intern">Internship / co-op</option><option value="new_grad">New grad / entry</option><option value="open">Unlabelled (≤2 yrs)</option></select>
+        </label>
+        <label>Where
+          <select id="where"><option value="">Anywhere in US</option><option value="houston">Houston area</option><option value="texas">Texas</option><option value="remote">Remote</option></select>
+        </label>
+        <label>Sponsorship
+          <select id="spons"><option value="">Show all</option><option value="hide">Hide “no sponsorship” + citizens-only</option><option value="yes">Says it sponsors</option><option value="no">Flagged no / citizens</option></select>
+        </label>
+        <label>Posted
+          <select id="age"><option value="">Any time</option><option value="1">Last 24 h</option><option value="3">Last 3 days</option><option value="7" selected>Last 7 days</option><option value="14">Last 14 days</option><option value="30">Last 30 days</option></select>
+        </label>
+        <label>Source
+          <select id="src"><option value="">All sources</option></select>
+        </label>
+        <label>Sort
+          <select id="sort"><option value="score">Best match</option><option value="new">Newest</option><option value="company">Company</option></select>
+        </label>
+        <label class="range">Min score <output id="minOut">40</output>
+          <input type="range" id="min" min="0" max="90" step="5" value="40">
+        </label>
+        <label class="check"><input type="checkbox" id="ycOnly"> YC only</label>
+        <label class="check"><input type="checkbox" id="hideTracked"> Hide tracked</label>
+      </div>
+    </form>
+    <p class="muted" id="resultCount"></p>
+    <div id="jobList" class="list"></div>
+    <button class="more" id="more" hidden>Show more</button>
+  </section>
+
+  <!-- TRACKER -->
+  <section id="tracker" class="panel" role="tabpanel" hidden>
+    <div class="head-row">
+      <h2>Application tracker</h2>
+      <p class="muted">Saved in this browser. Export to keep a copy or move it to another device.</p>
+    </div>
+    <div class="board" id="board"></div>
+    <div class="toolbar">
+      <button id="exportCsv">Export CSV</button>
+      <button id="exportJson">Export JSON</button>
+      <label class="file">Import JSON<input type="file" id="importJson" accept="application/json"></label>
+    </div>
+    <div id="trackList" class="list"></div>
+  </section>
+
+  <!-- SOURCES -->
+  <section id="sources" class="panel" role="tabpanel" hidden>
+    <div class="head-row">
+      <h2>Where to look</h2>
+      <p class="muted"><span class="badge auto">Auto</span> the radar reads it for you every few hours. <span class="badge links">Links</span> one-click searches below (sites that block robots, like LinkedIn and Indeed). <span class="badge manual">Manual</span> check it or set an alert there.</p>
+    </div>
+    <div class="searcher">
+      <h3>One-click searches, last 24 hours</h3>
+      <div class="row">
+        <label>Family <select id="sFam"></select></label>
+        <label>Search for <select id="sTerm"></select></label>
+        <label>Location <select id="sLoc"></select></label>
+      </div>
+      <div class="linkgrid" id="sLinks"></div>
+    </div>
+    <div id="sourceGroups"></div>
+  </section>
+
+  <!-- COMPANIES -->
+  <section id="companies" class="panel" role="tabpanel" hidden>
+    <div class="head-row">
+      <h2>Companies</h2>
+      <p class="muted" id="compNote"></p>
+    </div>
+    <h3>Houston and target companies without a job feed</h3>
+    <div id="watch" class="cards"></div>
+    <h3>Monitored career portals</h3>
+    <div class="row">
+      <input type="search" id="cq" placeholder="Find a company…" aria-label="Find a company">
+      <label class="check"><input type="checkbox" id="cHou"> Houston</label>
+      <label class="check"><input type="checkbox" id="cYc"> Y Combinator</label>
+      <label class="check"><input type="checkbox" id="cOpen" checked> With open matches</label>
+    </div>
+    <div id="compList" class="table"></div>
+  </section>
+
+  <!-- STATUS -->
+  <section id="status" class="panel" role="tabpanel" hidden>
+    <div class="head-row"><h2>Radar status</h2></div>
+    <div id="statusBody"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Data from company career portals, SimplifyJobs, Hacker News, Remotive, Remote OK and Amazon Jobs. Sponsorship flags come from posting text and may be wrong — always read the posting.</p>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+# Job radar digest — 2026-12-17
+
+40 new matches in the last 24 hours (2017 open in total). Full list: the radar website.
+
+- **86** · [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) — Quora · Remote - Multiple Locations, United States · new grad
+- **81** · [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) — TerraPower · Bellevue, WA · intern
+- **76** · [Newsroom AI and Automation Developer](https://job-boards.greenhouse.io/hearst/jobs/4553977009) — Hearst · Dallas, TX, United States · open
+- **76** · [Wonderful CSR Internship, Health and Wellness Data and Analytics](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518) — The Wonderful Company · Los Angeles, CA, US · intern
+- **74** · [Software Engineer (Early Career)](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565) — Gauntlet Networks · New York City / San Francisco / Los Angeles / Remote · new grad
+- **73** · [ML Algorithm Mapping and Performance Engineer, Core ML](https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56) — Cerebras · Sunnyvale, CA, Remote · open
+- **73** · [People Data & Insights Analyst](https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4) — Lambda · San Francisco Office (Second St), San Jose Office (First St) · open
+- **65** · [Data Engineer, Business Units - Go](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525) — Superhuman · Hub - San Francisco, Hub - Seattle · open
+- **65** · [Applied Scientist - Chip Design / Semiconductor](https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0) — Mistral AI · Paris, New York · open
+- **64** · [Data Scientist 822](https://job-boards.greenhouse.io/freedomconsulting/jobs/5329241007) — Freedom Technology Solutions Group · St. Louis, MO · open
+- **62** · [Consultant, Data Analytics](https://jobs.lever.co/beghouconsulting/fd135d5c-fe80-475d-940f-d2a2443073f5) — Beghou Consulting · Rockville · open
+- **60** · [Commercial Operations Analyst](https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f) — ClickHouse · United States, Remote · open
+- **60** · [Data Engineer](https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f) — Nexxen · Bellevue, WA · open
+- **59** · [AI/ML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200700410) — Apple · SF · new grad
+- **59** · [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/numeral/85397912-3c70-4384-bd24-34c3f4dc2cbf) — Numeral · San Francisco (HQ), United States · open
+- **59** · [AI & ML Engineer](https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply) — neurohire.ai · Remote in USA · new grad
+- **59** · [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) — CareSource · Remote in USA · intern
+- **58** · [Entry Level Business Analyst](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000167532259) — National Software Management · Jersey City, NJ, US (Remote), Dallas, TX, US (Remote) · new grad
+- **58** · [Research Scientist, Life Sciences (Infectious Disease)](https://job-boards.greenhouse.io/anthropic/jobs/5512426008) — Anthropic · San Francisco, CA | New York City, NY · open ✅ sponsors
+- **57** · [NLP Engineer Intern - Artificial General Intelligence](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) — Amazon · Boston, MA · intern
+- **57** · [2027 Internship, Summer - Data Analytics & CRM](https://jobs.smartrecruiters.com/RedBull/744000167524309) — Red Bull · Harrison, NJ, US · intern
+- **56** · [Generalist AI Trainer - Visual Evaluator](https://apply.workable.com/weekday-1/j/B479FCC76D/apply) — Weekday AI · Remote in USA · new grad
+- **56** · [AI Field Developer](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) — WhiteMatter · Remote in USA · new grad
+- **56** · [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) — Apple · Cupertino, CA · new grad
+- **56** · [Machine Learning Scientist - Frontier Research, AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) — Genentech · NYC · new grad
+- **56** · [AI Engineer Entry Level](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) — Red Hawk Technologies · Remote in USA · new grad
+- **54** · [Digital Data Analyst](https://jobs.smartrecruiters.com/AECOM2/744000167663514) — AECOM · Birmingham, GB · open ⚠️ no sponsorship
+- **54** · [AI Scientist, RSI](https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d) — Mistral AI · Paris, Palo Alto · open
+- **54** · [AI/ML Resident - Human Centered Machine Learning](https://jobs.apple.com/en-us/details/200700397) — Apple · Pittsburgh, PA · intern
+- **54** · [Machine Learning Software Engineer Intern - Information Security](https://www.tesla.com/careers/search/job/293242) — Tesla · Bellevue, WA · intern
+- **54** · [Analytics Developer 1](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) — Martin Sprocket & Gear · Arlington, TX · new grad
+- **54** · [Applied Researcher - Applied AI](https://jobs.ashbyhq.com/1x/0ac33259-1b12-447c-95a3-d2d0c6b1a996) — 1X · San Carlos, CA · open
+- **54** · [Machine Learning & AI Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732) — Nokia · New Providence, NJ · intern
+- **51** · [AI/ML Resident - Machine Intelligence Neural Design](https://jobs.apple.com/en-us/details/200700015) — Apple · Cupertino, CA · intern
+- **51** · [AI/ML Resident - Multimodal Intelligence](https://jobs.apple.com/en-us/details/200700448) — Apple · Cupertino, CA · intern
+- **51** · [AIML Resident - Proactive AI](https://jobs.apple.com/en-us/details/200700423) — Apple · Cupertino, CA · intern
+- **51** · [Data Scientist Intern](https://amazon.jobs/en/jobs/10631567/data-scientist) — Amazon · Seattle, WA · intern
+- **51** · [Machine Learning (ML) Engineer](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5329017007) — Sparksoft · Remote/Hybrid if local to Maryland · open ⛔ citizens only
+- **51** · [AI Research & Engineering Intern](https://www.netradyne.com/company/careers?gh_jid=4763270005) — NetraDyne · San Diego, CA · intern
+- **50** · [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122) — University of Phoenix · Remote in USA · intern

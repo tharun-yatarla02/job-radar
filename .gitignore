@@ -1,0 +1,29 @@
+# Personal files stay on this Mac only — never pushed.
+Resumes/
+applications/
+private/
+*.pdf
+*.docx
+*.aux
+*.log
+*.out
+
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# local tooling
+.claude/
+
+# never publish secrets or personal records
+.env
+.env.*
+*.env
+*.pem
+*.key
+secrets*
+credentials*
+*.csv
+*.xlsx
+job-tracker-*.json

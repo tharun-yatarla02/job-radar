@@ -1,0 +1,118 @@
+{
+  "_about": "Every place to find postings. mode: auto = the radar reads it on its own; links = the site builds one-click searches; manual = check by hand / set an alert there.",
+  "groups": [
+    {
+      "name": "Big job boards",
+      "why": "Most postings, most competition. Their terms forbid robots, so the radar gives one-click 'last 24 hours' searches and you set email alerts there.",
+      "items": [
+        {"name": "LinkedIn Jobs", "url": "https://www.linkedin.com/jobs/", "mode": "links", "tip": "Turn on job alerts for each saved search; apply in the first 24 hours; message the recruiter after applying."},
+        {"name": "Indeed", "url": "https://www.indeed.com/", "mode": "links", "tip": "Use 'Date posted: last 24 hours'. Many Houston energy and hospital jobs show up here first."},
+        {"name": "Glassdoor", "url": "https://www.glassdoor.com/Job/index.htm", "mode": "links", "tip": "Check company reviews and interview questions before applying."},
+        {"name": "ZipRecruiter", "url": "https://www.ziprecruiter.com/", "mode": "links", "tip": "Strong for Houston mid-size companies."},
+        {"name": "Dice", "url": "https://www.dice.com/", "mode": "links", "tip": "Best board for Power Platform, Power BI and data contracts (C2C/W2)."},
+        {"name": "Google Jobs", "url": "https://www.google.com/search?q=jobs&ibp=htl;jobs", "mode": "links", "tip": "Collects postings from many boards; set alerts with the bell icon."},
+        {"name": "SimplyHired", "url": "https://www.simplyhired.com/", "mode": "manual", "tip": "Extra coverage of small employers."}
+      ]
+    },
+    {
+      "name": "Student and early-career platforms",
+      "why": "Roles meant for students and new grads, so less competition from experienced people.",
+      "items": [
+        {"name": "Handshake", "url": "https://app.joinhandshake.com/", "mode": "links", "tip": "Sign in with your university account. Employers here are recruiting students on purpose."},
+        {"name": "Your university career center", "url": "https://www.google.com/search?q=university+career+services", "mode": "manual", "tip": "Career fairs, resume reviews, mock interviews."},
+                {"name": "Simplify Jobs", "url": "https://simplify.jobs/", "mode": "auto", "tip": "Radar reads its internship and new-grad lists. The Simplify browser extension autofills Workday/Greenhouse forms."},
+        {"name": "Jobright.ai", "url": "https://jobright.ai/", "mode": "manual", "tip": "AI matching; shows H-1B sponsor history on postings."},
+        {"name": "WayUp", "url": "https://www.wayup.com/", "mode": "manual", "tip": "Internships and entry-level roles."},
+        {"name": "RippleMatch", "url": "https://ripplematch.com/", "mode": "manual", "tip": "Employers reach out to you; fill the profile once."},
+        {"name": "Hiring Cafe", "url": "https://hiring.cafe/", "mode": "manual", "tip": "Search engine over company career pages, good filters."},
+        {"name": "Levels.fyi Jobs", "url": "https://www.levels.fyi/jobs", "mode": "manual", "tip": "Pay data next to each posting."},
+        {"name": "Built In", "url": "https://builtin.com/jobs", "mode": "manual", "tip": "Tech companies; filter for remote or Texas."}
+      ]
+    },
+    {
+      "name": "Startups and Y Combinator",
+      "why": "Small teams hire fast, care about projects over pedigree, and many YC companies sponsor visas.",
+      "items": [
+        {"name": "YC Work at a Startup", "url": "https://www.workatastartup.com/", "mode": "manual", "tip": "One profile reaches every YC company; filter 'will sponsor visa' and 'intern / new grad'."},
+        {"name": "YC company job boards", "url": "https://www.ycombinator.com/jobs", "mode": "auto", "tip": "Radar probes every hiring YC company for a public Ashby/Lever/Greenhouse board and watches it."},
+        {"name": "Hacker News: Who is hiring?", "url": "https://news.ycombinator.com/submitted?id=whoishiring", "mode": "auto", "tip": "Radar reads the monthly thread and keeps posts that mention intern / new grad / junior."},
+        {"name": "Wellfound (AngelList Talent)", "url": "https://wellfound.com/jobs", "mode": "manual", "tip": "Shows salary + equity and visa sponsorship up front."},
+        {"name": "Welcome to the Jungle (Otta)", "url": "https://www.welcometothejungle.com/en/jobs", "mode": "manual", "tip": "Startup jobs with clear filters for sponsorship."},
+        {"name": "startup.jobs", "url": "https://startup.jobs/", "mode": "manual", "tip": "Startup roles, many remote."}
+      ]
+    },
+    {
+      "name": "Company career portals (monitored)",
+      "why": "Postings appear here first, before boards copy them. Applying on the company site is what counts.",
+      "items": [
+        {"name": "Workday portals", "url": "https://www.myworkday.com/", "mode": "auto", "tip": "Chevron, Shell, BP, ConocoPhillips, Oxy, Baker Hughes, KBR, Memorial Hermann, NVIDIA, Salesforce, Capital One and ~1,600 more."},
+        {"name": "Greenhouse boards", "url": "https://www.greenhouse.com/", "mode": "auto", "tip": "Anthropic, Scale AI, SpaceX, Datacor and ~900 more."},
+        {"name": "Ashby boards", "url": "https://www.ashbyhq.com/", "mode": "auto", "tip": "OpenAI, Snowflake, Ramp and ~800 more, mostly startups."},
+        {"name": "Lever boards", "url": "https://www.lever.co/", "mode": "auto", "tip": "Palantir and ~300 more."},
+        {"name": "SmartRecruiters boards", "url": "https://www.smartrecruiters.com/", "mode": "auto", "tip": "ServiceNow and ~200 more."},
+        {"name": "Amazon Jobs", "url": "https://www.amazon.jobs/", "mode": "auto", "tip": "Data scientist, BIE, data engineer, ML and intern searches, newest first."},
+        {"name": "Houston companies without a feed", "url": "#companies", "mode": "links", "tip": "Phillips 66, Halliburton, SLB, ExxonMobil, Oceaneering, MD Anderson… see the Companies tab."}
+      ]
+    },
+    {
+      "name": "GitHub job lists (community)",
+      "why": "Students track openings together; they list roles within hours of posting.",
+      "items": [
+        {"name": "SimplifyJobs / Summer2027-Internships", "url": "https://github.com/SimplifyJobs/Summer2027-Internships", "mode": "auto", "tip": "Read by the radar every run."},
+        {"name": "SimplifyJobs / New-Grad-Positions", "url": "https://github.com/SimplifyJobs/New-Grad-Positions", "mode": "auto", "tip": "Read by the radar every run."},
+        {"name": "speedyapply / 2027-AI-College-Jobs", "url": "https://github.com/speedyapply/2027-AI-College-Jobs", "mode": "manual", "tip": "AI/ML internships and new-grad roles."},
+        {"name": "vanshb03 / Summer2027-Internships", "url": "https://github.com/vanshb03/Summer2027-Internships", "mode": "manual", "tip": "Summer, Fall and Spring 2027 internships."},
+        {"name": "zshah101 / Automated list with H-1B data", "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships", "mode": "manual", "tip": "Adds visa-sponsorship and H-1B sponsor info."},
+        {"name": "notify-careers / Data Science internships", "url": "https://github.com/notify-careers/summer-2027-data-science-internships-us", "mode": "manual", "tip": "Data science, AI/ML and analytics only."}
+      ]
+    },
+    {
+      "name": "Remote-first boards",
+      "why": "Remote roles open the whole US to you.",
+      "items": [
+        {"name": "Remotive", "url": "https://remotive.com/", "mode": "auto", "tip": "Read by the radar (data, software, business categories)."},
+        {"name": "Remote OK", "url": "https://remoteok.com/", "mode": "auto", "tip": "Read by the radar."},
+        {"name": "We Work Remotely", "url": "https://weworkremotely.com/", "mode": "manual", "tip": "Mostly experienced roles; check weekly."}
+      ]
+    },
+    {
+      "name": "Power Platform and Microsoft roles",
+      "why": "A niche with few entry-level applicants who have production Power Apps + Dataverse experience.",
+      "items": [
+        {"name": "Microsoft Careers", "url": "https://careers.microsoft.com/", "mode": "links", "tip": "Search 'Power Platform', 'Solution Engineer', 'Technical Specialist'."},
+        {"name": "Microsoft partner consultancies", "url": "https://www.google.com/search?q=Microsoft+Power+Platform+partner+consultant+entry+level+jobs+Texas", "mode": "links", "tip": "Partners (Avanade, Accenture, Deloitte, PwC, small Gold partners) hire junior Power Platform consultants."},
+        {"name": "Staffing firms (Robert Half, TEKsystems, Insight Global)", "url": "https://www.google.com/search?q=Power+Apps+developer+Houston+Robert+Half+OR+TEKsystems+OR+%22Insight+Global%22", "mode": "links", "tip": "Contract-to-hire Power Apps / Power BI roles; recruiters call fast. Good for OPT."},
+        {"name": "Power Platform Community (events + jobs)", "url": "https://community.powerplatform.com/", "mode": "manual", "tip": "Get known: answer questions and share apps you have built."}
+      ]
+    },
+    {
+      "name": "Visa and sponsorship research",
+      "why": "Check a company's sponsorship record before spending time on a tailored application.",
+      "items": [
+        {"name": "MyVisaJobs", "url": "https://www.myvisajobs.com/", "mode": "links", "tip": "H-1B filings per employer and job title."},
+        {"name": "H1BGrader", "url": "https://h1bgrader.com/", "mode": "links", "tip": "Approval rates and salaries per employer."},
+        {"name": "USCIS H-1B Employer Data Hub", "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub", "mode": "manual", "tip": "Official approval/denial counts by employer."},
+        {"name": "h1bdata.info", "url": "https://h1bdata.info/", "mode": "links", "tip": "Salary data from H-1B filings, useful for pay negotiation."},
+        {"name": "E-Verify employer search", "url": "https://www.e-verify.gov/e-verify-employers-search", "mode": "manual", "tip": "STEM OPT needs an E-Verify employer; check here."}
+      ]
+    },
+    {
+      "name": "People and events",
+      "why": "Referrals get read first. Most hires still come through people.",
+      "items": [
+        {"name": "Alumni on LinkedIn", "url": "https://www.linkedin.com/search/results/people/", "mode": "manual", "tip": "Filter your school's alumni by company; ask for a 15-minute chat, then a referral."},
+        {"name": "Houston tech meetups", "url": "https://www.meetup.com/find/?location=us--tx--Houston", "mode": "manual", "tip": "Houston Data Science, PyData, Power BI / Power Platform user groups."},
+        {"name": "The Ion Houston", "url": "https://iondistrict.com/", "mode": "manual", "tip": "Houston's innovation hub; startup events."},
+        {"name": "Career fairs (campus, SHPE, NSBE, Grace Hopper, TAPIA)", "url": "https://www.google.com/search?q=tech+career+fair+2027", "mode": "manual", "tip": "Bring the tailored resume per company."}
+      ]
+    }
+  ],
+  "search_terms": {
+    "ds_ml_ai": ["data scientist intern", "machine learning intern", "AI engineer intern", "data scientist new grad", "machine learning engineer entry level", "LLM engineer junior"],
+    "power_platform": ["Power Platform developer", "Power Apps developer", "Power Automate", "business analyst intern", "business systems analyst entry level", "SharePoint developer"],
+    "analyst_bi": ["data analyst intern", "Power BI developer", "business intelligence analyst entry level", "data analyst new grad", "analytics intern"],
+    "data_eng": ["data engineer intern", "data engineer new grad", "analytics engineer entry level", "ETL developer junior"],
+    "software_ai": ["software engineer intern python", "backend engineer new grad", "AI software engineer intern"]
+  },
+  "search_locations": ["Houston, TX", "Texas", "United States", "Remote"]
+}

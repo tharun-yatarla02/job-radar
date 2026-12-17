@@ -1,0 +1,9709 @@
+{
+"10x-dental": {
+"batch": "Winter 2025",
+"checked": 1797496287.047627,
+"found": null,
+"industry": "Healthcare",
+"name": "10x Dental"
+},
+"10x-science": {
+"batch": "Winter 2026",
+"checked": 1797496307.411433,
+"found": null,
+"industry": "B2B",
+"name": "10x Science"
+},
+"222": {
+"batch": "Winter 2023",
+"checked": 1797496271.859584,
+"found": null,
+"industry": "Consumer",
+"name": "222"
+},
+"83-sciences": {
+"batch": "Summer 2026",
+"checked": 1797496332.6200352,
+"found": null,
+"industry": "Industrials",
+"name": "83 Sciences"
+},
+"9-mothers-corporation": {
+"batch": "Spring 2026",
+"checked": 1797496312.3583958,
+"found": null,
+"industry": "Industrials",
+"name": "9 Mothers"
+},
+"a0-dev": {
+"batch": "Winter 2025",
+"checked": 1797496287.04745,
+"found": null,
+"industry": "B2B",
+"name": "a0.dev"
+},
+"abacum": {
+"batch": "Winter 2021",
+"checked": 1797496258.932359,
+"found": {
+"ats": "ashby",
+"id": "abacum"
+},
+"industry": "B2B",
+"name": "Abacum"
+},
+"abundant": {
+"batch": "Fall 2024",
+"checked": 1797496287.030933,
+"found": {
+"ats": "ashby",
+"id": "abundant"
+},
+"industry": "B2B",
+"name": "Abundant"
+},
+"accend": {
+"batch": "Summer 2023",
+"checked": 1797496273.774605,
+"found": null,
+"industry": "Fintech",
+"name": "Accend"
+},
+"accord": {
+"batch": "Winter 2020",
+"checked": 1797496254.498859,
+"found": {
+"ats": "ashby",
+"id": "accord"
+},
+"industry": "B2B",
+"name": "Accord"
+},
+"acely": {
+"batch": "Winter 2018",
+"checked": 1797496239.505882,
+"found": null,
+"industry": "Education",
+"name": "Acely"
+},
+"activeloop": {
+"batch": "Summer 2018",
+"checked": 1797496247.874917,
+"found": null,
+"industry": "B2B",
+"name": "Activeloop"
+},
+"adalat-ai": {
+"batch": "Fall 2026",
+"checked": 1797496338.907966,
+"found": null,
+"industry": "Government",
+"name": "Adalat AI"
+},
+"adam": {
+"batch": "Winter 2025",
+"checked": 1797496287.047595,
+"found": null,
+"industry": "B2B",
+"name": "Adam"
+},
+"adaptional": {
+"batch": "Summer 2025",
+"checked": 1797496290.6237519,
+"found": null,
+"industry": "B2B",
+"name": "Adaptional"
+},
+"adaptyv": {
+"batch": "Summer 2021",
+"checked": 1797496267.508131,
+"found": {
+"ats": "ashby",
+"id": "adaptyv"
+},
+"industry": "Healthcare",
+"name": "Adaptyv"
+},
+"adentris": {
+"batch": "Spring 2025",
+"checked": 1797496290.127199,
+"found": null,
+"industry": "Healthcare",
+"name": "Adentris"
+},
+"adialante": {
+"batch": "Spring 2026",
+"checked": 1797496323.052125,
+"found": null,
+"industry": "Healthcare",
+"name": "Adialante"
+},
+"adyn": {
+"batch": "Summer 2020",
+"checked": 1797496254.498928,
+"found": null,
+"industry": "Healthcare",
+"name": "adyn"
+},
+"aemon": {
+"batch": "Winter 2026",
+"checked": 1797496309.271797,
+"found": null,
+"industry": "B2B",
+"name": "Aemon"
+},
+"afriex": {
+"batch": "Summer 2020",
+"checked": 1797496258.932307,
+"found": null,
+"industry": "Fintech",
+"name": "Afriex"
+},
+"afterquery": {
+"batch": "Winter 2025",
+"checked": 1797496288.758502,
+"found": {
+"ats": "ashby",
+"id": "afterquery"
+},
+"industry": "B2B",
+"name": "AfterQuery"
+},
+"agape": {
+"batch": "Summer 2021",
+"checked": 1797496266.239906,
+"found": null,
+"industry": "Healthcare",
+"name": "Agap\u00e9"
+},
+"agave": {
+"batch": "Winter 2022",
+"checked": 1797496267.50818,
+"found": {
+"ats": "ashby",
+"id": "agave"
+},
+"industry": "B2B",
+"name": "Agave"
+},
+"agency": {
+"batch": "Winter 2022",
+"checked": 1797496267.5082262,
+"found": {
+"ats": "greenhouse",
+"id": "agency"
+},
+"industry": "B2B",
+"name": "Agency"
+},
+"agentcard": {
+"batch": "Summer 2026",
+"checked": 1797496332.619953,
+"found": null,
+"industry": "Fintech",
+"name": "Agentcard"
+},
+"agentmail": {
+"batch": "Summer 2025",
+"checked": 1797496290.85183,
+"found": {
+"ats": "ashby",
+"id": "agentmail"
+},
+"industry": "B2B",
+"name": "AgentMail"
+},
+"agentphone": {
+"batch": "Spring 2026",
+"checked": 1797496332.619165,
+"found": null,
+"industry": "B2B",
+"name": "AgentPhone"
+},
+"agnost-ai": {
+"batch": "Summer 2026",
+"checked": 1797496332.6199749,
+"found": null,
+"industry": "B2B",
+"name": "Agnost AI"
+},
+"ai-coach": {
+"batch": "Summer 2026",
+"checked": 1797496332.619483,
+"found": null,
+"industry": "B2B",
+"name": "COACH"
+},
+"aios": {
+"batch": "Winter 2020",
+"checked": 1797496254.498919,
+"found": {
+"ats": "ashby",
+"id": "aios"
+},
+"industry": "Healthcare",
+"name": "AIOS"
+},
+"aiprise": {
+"batch": "Summer 2022",
+"checked": 1797496268.523652,
+"found": {
+"ats": "ashby",
+"id": "aiprise"
+},
+"industry": "Fintech",
+"name": "AiPrise"
+},
+"airgoods": {
+"batch": "Summer 2023",
+"checked": 1797496273.774729,
+"found": null,
+"industry": "B2B",
+"name": "Airgoods"
+},
+"airhart-aeronautics": {
+"batch": "Summer 2022",
+"checked": 1797496268.5236402,
+"found": null,
+"industry": "Industrials",
+"name": "Airhart Aeronautics"
+},
+"airmyne": {
+"batch": "Winter 2022",
+"checked": 1797496267.508246,
+"found": null,
+"industry": "Industrials",
+"name": "AirMyne"
+},
+"aivideo-com": {
+"batch": "Summer 2023",
+"checked": 1797496273.774623,
+"found": null,
+"industry": "B2B",
+"name": "AIVideo.com"
+},
+"aktoria-robotics": {
+"batch": "Summer 2026",
+"checked": 1797496332.619741,
+"found": null,
+"industry": "Industrials",
+"name": "Aktoria Robotics"
+},
+"akute-health": {
+"batch": "Summer 2021",
+"checked": 1797496267.508132,
+"found": null,
+"industry": "Healthcare",
+"name": "Akute Health"
+},
+"albedo": {
+"batch": "Winter 2021",
+"checked": 1797496262.910509,
+"found": {
+"ats": "greenhouse",
+"id": "albedo"
+},
+"industry": "Industrials",
+"name": "Albedo"
+},
+"alder": {
+"batch": "Fall 2025",
+"checked": 1797496298.497963,
+"found": null,
+"industry": "B2B",
+"name": "Alder"
+},
+"aleph": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081248,
+"found": {
+"ats": "ashby",
+"id": "aleph"
+},
+"industry": "B2B",
+"name": "Aleph"
+},
+"alex": {
+"batch": "Fall 2024",
+"checked": 1797496287.030976,
+"found": null,
+"industry": "B2B",
+"name": "Alex"
+},
+"alex-com": {
+"batch": "Winter 2024",
+"checked": 1797496278.5247092,
+"found": null,
+"industry": "B2B",
+"name": "Alex"
+},
+"algolia": {
+"batch": "Winter 2014",
+"checked": 1797496233.678016,
+"found": {
+"ats": "greenhouse",
+"id": "algolia"
+},
+"industry": "B2B",
+"name": "Algolia"
+},
+"alguna": {
+"batch": "Summer 2023",
+"checked": 1797496274.958186,
+"found": null,
+"industry": "B2B",
+"name": "Alguna"
+},
+"alinea": {
+"batch": "Winter 2021",
+"checked": 1797496265.418273,
+"found": null,
+"industry": "Fintech",
+"name": "Alinea"
+},
+"alkali": {
+"batch": "Spring 2025",
+"checked": 1797496289.794921,
+"found": null,
+"industry": "B2B",
+"name": "Alkali"
+},
+"allia-health": {
+"batch": "Summer 2026",
+"checked": 1797496338.907866,
+"found": null,
+"industry": "Healthcare",
+"name": "Allia Health"
+},
+"allus-ai": {
+"batch": "Fall 2025",
+"checked": 1797496299.040638,
+"found": null,
+"industry": "Industrials",
+"name": "Allus AI"
+},
+"almond-2": {
+"batch": "Spring 2025",
+"checked": 1797496288.977325,
+"found": null,
+"industry": "Industrials",
+"name": "Almond"
+},
+"alpaca": {
+"batch": "Winter 2019",
+"checked": 1797496249.010255,
+"found": {
+"ats": "greenhouse",
+"id": "alpaca"
+},
+"industry": "Fintech",
+"name": "Alpaca"
+},
+"alpha-vantage": {
+"batch": "Summer 2018",
+"checked": 1797496249.010131,
+"found": null,
+"industry": "Fintech",
+"name": "Alpha Vantage"
+},
+"ambient-ai": {
+"batch": "Winter 2017",
+"checked": 1797496236.835129,
+"found": null,
+"industry": "B2B",
+"name": "Ambient.ai"
+},
+"amboras": {
+"batch": "Spring 2026",
+"checked": 1797496332.619019,
+"found": {
+"ats": "ashby",
+"id": "amboras"
+},
+"industry": "B2B",
+"name": "Amboras"
+},
+"ambral": {
+"batch": "Summer 2025",
+"checked": 1797496288.758624,
+"found": {
+"ats": "ashby",
+"id": "ambral"
+},
+"industry": "B2B",
+"name": "Ambral"
+},
+"amplitude": {
+"batch": "Winter 2012",
+"checked": 1797496231.627826,
+"found": {
+"ats": "ashby",
+"id": "amplitude"
+},
+"industry": "B2B",
+"name": "Amplitude"
+},
+"andromeda-surgical": {
+"batch": "Summer 2023",
+"checked": 1797496275.1486359,
+"found": null,
+"industry": "Healthcare",
+"name": "Andromeda Surgical"
+},
+"andy-ai": {
+"batch": "Winter 2024",
+"checked": 1797496280.7311418,
+"found": null,
+"industry": "Healthcare",
+"name": "Andy AI"
+},
+"anima": {
+"batch": "Winter 2021",
+"checked": 1797496265.999682,
+"found": {
+"ats": "ashby",
+"id": "anima"
+},
+"industry": "Healthcare",
+"name": "Anima"
+},
+"ankr-health": {
+"batch": "Winter 2022",
+"checked": 1797496267.5081978,
+"found": null,
+"industry": "Healthcare",
+"name": "Ankr Health"
+},
+"answerthis": {
+"batch": "Fall 2025",
+"checked": 1797496298.497971,
+"found": {
+"ats": "ashby",
+"id": "answerthis"
+},
+"industry": "Consumer",
+"name": "AnswerThis"
+},
+"anthrogen": {
+"batch": "Summer 2024",
+"checked": 1797496282.2728,
+"found": {
+"ats": "ashby",
+"id": "anthrogen"
+},
+"industry": "Healthcare",
+"name": "Anthrogen"
+},
+"antigen": {
+"batch": "Fall 2025",
+"checked": 1797496303.221374,
+"found": null,
+"industry": "B2B",
+"name": "Antigen"
+},
+"apero-health": {
+"batch": "Summer 2019",
+"checked": 1797496249.125204,
+"found": null,
+"industry": "Healthcare",
+"name": "Apero Health"
+},
+"apolink": {
+"batch": "Fall 2024",
+"checked": 1797496287.047306,
+"found": {
+"ats": "ashby",
+"id": "apolink"
+},
+"industry": "Industrials",
+"name": "Apolink"
+},
+"apollo": {
+"batch": "Summer 2011",
+"checked": 1797496231.62783,
+"found": {
+"ats": "ashby",
+"id": "apollo"
+},
+"industry": "B2B",
+"name": "Apollo"
+},
+"apollo-io": {
+"batch": "Winter 2016",
+"checked": 1797496234.09472,
+"found": null,
+"industry": "B2B",
+"name": "Apollo.io"
+},
+"apprentice-health": {
+"batch": "Summer 2018",
+"checked": 1797496249.010096,
+"found": null,
+"industry": "Healthcare",
+"name": "Apprentice Health"
+},
+"aptdeco": {
+"batch": "Winter 2014",
+"checked": 1797496232.3469849,
+"found": null,
+"industry": "Consumer",
+"name": "AptDeco"
+},
+"apten": {
+"batch": "Summer 2024",
+"checked": 1797496281.7103019,
+"found": null,
+"industry": "B2B",
+"name": "Apten"
+},
+"aqua": {
+"batch": "Summer 2021",
+"checked": 1797496266.239933,
+"found": null,
+"industry": "Fintech",
+"name": "Aqua"
+},
+"aquashield": {
+"batch": "Spring 2026",
+"checked": 1797496332.618887,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "AquaShield"
+},
+"aragorn-ai": {
+"batch": "Summer 2022",
+"checked": 1797496268.523634,
+"found": null,
+"industry": "B2B",
+"name": "Aragorn AI"
+},
+"aravolta": {
+"batch": "Spring 2025",
+"checked": 1797496288.758719,
+"found": null,
+"industry": "B2B",
+"name": "Aravolta"
+},
+"archform": {
+"batch": "Winter 2018",
+"checked": 1797496247.874861,
+"found": null,
+"industry": "Healthcare",
+"name": "ArchForm"
+},
+"archilabs": {
+"batch": "Fall 2024",
+"checked": 1797496287.030984,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "ArchiLabs"
+},
+"archon": {
+"batch": "Winter 2025",
+"checked": 1797496288.758511,
+"found": null,
+"industry": "Government",
+"name": "Archon"
+},
+"arden": {
+"batch": "Spring 2026",
+"checked": 1797496332.619183,
+"found": null,
+"industry": "B2B",
+"name": "Arden"
+},
+"ardent": {
+"batch": "Spring 2026",
+"checked": 1797496331.530187,
+"found": null,
+"industry": "B2B",
+"name": "Ardent"
+},
+"aren": {
+"batch": "Winter 2024",
+"checked": 1797496277.4418108,
+"found": null,
+"industry": "Healthcare",
+"name": "Aren"
+},
+"arini": {
+"batch": "Winter 2024",
+"checked": 1797496278.524807,
+"found": {
+"ats": "ashby",
+"id": "arini"
+},
+"industry": "Healthcare",
+"name": "Arini"
+},
+"arketa": {
+"batch": "Summer 2020",
+"checked": 1797496258.932291,
+"found": {
+"ats": "ashby",
+"id": "arketa"
+},
+"industry": "B2B",
+"name": "Arketa"
+},
+"arpari": {
+"batch": "Winter 2022",
+"checked": 1797496267.508238,
+"found": null,
+"industry": "Fintech",
+"name": "Arpari"
+},
+"array-labs": {
+"batch": "Summer 2022",
+"checked": 1797496267.508273,
+"found": null,
+"industry": "Industrials",
+"name": "Array Labs"
+},
+"artie": {
+"batch": "Summer 2023",
+"checked": 1797496273.774526,
+"found": {
+"ats": "ashby",
+"id": "artie"
+},
+"industry": "B2B",
+"name": "Artie"
+},
+"artifact-2": {
+"batch": "Winter 2025",
+"checked": 1797496288.758616,
+"found": null,
+"industry": "B2B",
+"name": "Artifact"
+},
+"artisan": {
+"batch": "Winter 2024",
+"checked": 1797496278.524842,
+"found": {
+"ats": "ashby",
+"id": "artisan"
+},
+"industry": "B2B",
+"name": "Artisan"
+},
+"artos": {
+"batch": "Winter 2024",
+"checked": 1797496280.731166,
+"found": null,
+"industry": "B2B",
+"name": "Artos"
+},
+"arva-ai": {
+"batch": "Summer 2024",
+"checked": 1797496284.4743738,
+"found": null,
+"industry": "B2B",
+"name": "Arva AI"
+},
+"asendia-ai": {
+"batch": "Spring 2026",
+"checked": 1797496332.619216,
+"found": null,
+"industry": "B2B",
+"name": "Asendia AI"
+},
+"aseon-labs": {
+"batch": "Spring 2026",
+"checked": 1797496331.5301492,
+"found": null,
+"industry": "Industrials",
+"name": "Aseon Labs"
+},
+"asha-health": {
+"batch": "Fall 2024",
+"checked": 1797496287.047315,
+"found": null,
+"industry": "Healthcare",
+"name": "Asha Health"
+},
+"ashby": {
+"batch": "Winter 2019",
+"checked": 1797496249.010232,
+"found": {
+"ats": "ashby",
+"id": "ashby"
+},
+"industry": "B2B",
+"name": "Ashby"
+},
+"asim": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081291,
+"found": null,
+"industry": "Consumer",
+"name": "aSim"
+},
+"asimov": {
+"batch": "Winter 2026",
+"checked": 1797496306.9690151,
+"found": {
+"ats": "ashby",
+"id": "asimov"
+},
+"industry": "Industrials",
+"name": "Asimov"
+},
+"aspect-inc": {
+"batch": "Fall 2025",
+"checked": 1797496296.089858,
+"found": null,
+"industry": "B2B",
+"name": "Aspect"
+},
+"assembly-com": {
+"batch": "Winter 2018",
+"checked": 1797496238.635848,
+"found": null,
+"industry": "B2B",
+"name": "Assembly"
+},
+"assembly-hoa": {
+"batch": "Summer 2024",
+"checked": 1797496284.474276,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Assembly HOA"
+},
+"assemblyai": {
+"batch": "Summer 2017",
+"checked": 1797496238.635843,
+"found": {
+"ats": "greenhouse",
+"id": "assemblyai"
+},
+"industry": "B2B",
+"name": "AssemblyAI"
+},
+"astraea": {
+"batch": "Spring 2026",
+"checked": 1797496332.6192331,
+"found": null,
+"industry": "B2B",
+"name": "Astraea"
+},
+"astranis": {
+"batch": "Winter 2016",
+"checked": 1797496236.1098619,
+"found": {
+"ats": "greenhouse",
+"id": "astranis"
+},
+"industry": "Industrials",
+"name": "Astranis"
+},
+"astro-mechanica": {
+"batch": "Winter 2024",
+"checked": 1797496280.7311249,
+"found": {
+"ats": "ashby",
+"id": "astro-mechanica"
+},
+"industry": "Industrials",
+"name": "Astro Mechanica"
+},
+"astroforge": {
+"batch": "Winter 2022",
+"checked": 1797496267.5081768,
+"found": null,
+"industry": "Industrials",
+"name": "AstroForge"
+},
+"athelas": {
+"batch": "Summer 2016",
+"checked": 1797496236.835111,
+"found": null,
+"industry": "Healthcare",
+"name": "Athelas"
+},
+"atlas-3": {
+"batch": "Winter 2019",
+"checked": 1797496249.010272,
+"found": null,
+"industry": "Fintech",
+"name": "Atlas"
+},
+"atlia": {
+"batch": "Summer 2026",
+"checked": 1797496314.25911,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Atlia"
+},
+"atob": {
+"batch": "Summer 2020",
+"checked": 1797496256.067531,
+"found": {
+"ats": "ashby",
+"id": "atob"
+},
+"industry": "Fintech",
+"name": "AtoB"
+},
+"atomic": {
+"batch": "Summer 2020",
+"checked": 1797496256.475693,
+"found": {
+"ats": "ashby",
+"id": "atomic"
+},
+"industry": "B2B",
+"name": "Atomic"
+},
+"atomic-industries": {
+"batch": "Winter 2021",
+"checked": 1797496258.932373,
+"found": null,
+"industry": "Industrials",
+"name": "Atomic Industries"
+},
+"atopile": {
+"batch": "Winter 2024",
+"checked": 1797496278.52487,
+"found": null,
+"industry": "B2B",
+"name": "atopile"
+},
+"atrisa": {
+"batch": "Spring 2026",
+"checked": 1797496323.051958,
+"found": null,
+"industry": "B2B",
+"name": "Atrisa"
+},
+"attack-capital": {
+"batch": "Winter 2022",
+"checked": 1797496267.508169,
+"found": null,
+"industry": "B2B",
+"name": "Attack Capital"
+},
+"attain": {
+"batch": "Winter 2022",
+"checked": 1797496267.508235,
+"found": {
+"ats": "greenhouse",
+"id": "attain"
+},
+"industry": "B2B",
+"name": "Attain"
+},
+"attimet": {
+"batch": "Fall 2024",
+"checked": 1797496287.030883,
+"found": null,
+"industry": "Fintech",
+"name": "attimet"
+},
+"attune": {
+"batch": "Spring 2025",
+"checked": 1797496289.648854,
+"found": null,
+"industry": "B2B",
+"name": "Attune"
+},
+"auctor": {
+"batch": "Spring 2025",
+"checked": 1797496288.86257,
+"found": {
+"ats": "ashby",
+"id": "auctor"
+},
+"industry": "B2B",
+"name": "Auctor"
+},
+"augment-inc": {
+"batch": "Summer 2024",
+"checked": 1797496281.710295,
+"found": null,
+"industry": "B2B",
+"name": "Augment Inc."
+},
+"aurelian": {
+"batch": "Summer 2022",
+"checked": 1797496268.523645,
+"found": {
+"ats": "ashby",
+"id": "aurelian"
+},
+"industry": "B2B",
+"name": "Aurelian"
+},
+"aurorin-cad": {
+"batch": "Winter 2026",
+"checked": 1797496315.7097118,
+"found": null,
+"industry": "B2B",
+"name": "Aurorin CAD"
+},
+"authologic": {
+"batch": "Winter 2021",
+"checked": 1797496266.2398841,
+"found": null,
+"industry": "B2B",
+"name": "Authologic"
+},
+"authzed": {
+"batch": "Winter 2021",
+"checked": 1797496258.932378,
+"found": {
+"ats": "ashby",
+"id": "authzed"
+},
+"industry": "B2B",
+"name": "authzed"
+},
+"automat": {
+"batch": "Winter 2023",
+"checked": 1797496273.774496,
+"found": {
+"ats": "ashby",
+"id": "automat"
+},
+"industry": "B2B",
+"name": "Automat"
+},
+"autonomous-technologies-group": {
+"batch": "Fall 2025",
+"checked": 1797496290.4339998,
+"found": null,
+"industry": "Fintech",
+"name": "Autonomous Technologies Group"
+},
+"autoresearch-inc": {
+"batch": "Summer 2026",
+"checked": 1797496332.620099,
+"found": null,
+"industry": "B2B",
+"name": "Autoresearch, Inc."
+},
+"autosana": {
+"batch": "Summer 2025",
+"checked": 1797496292.371219,
+"found": null,
+"industry": "B2B",
+"name": "Autosana"
+},
+"autositu": {
+"batch": "Winter 2026",
+"checked": 1797496309.271731,
+"found": null,
+"industry": "B2B",
+"name": "AutoSitu"
+},
+"autostep": {
+"batch": "Spring 2026",
+"checked": 1797496288.7587268,
+"found": null,
+"industry": "B2B",
+"name": "Autostep"
+},
+"autumn-ai": {
+"batch": "Winter 2026",
+"checked": 1797496292.371199,
+"found": null,
+"industry": "B2B",
+"name": "Autumn"
+},
+"avallon-ai": {
+"batch": "Spring 2025",
+"checked": 1797496288.7587352,
+"found": null,
+"industry": "Fintech",
+"name": "Avallon AI"
+},
+"avent": {
+"batch": "Summer 2025",
+"checked": 1797496295.576134,
+"found": null,
+"industry": "B2B",
+"name": "Avent"
+},
+"averyiq": {
+"batch": "Winter 2024",
+"checked": 1797496278.5247622,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "AveryIQ"
+},
+"aviaryai": {
+"batch": "Summer 2022",
+"checked": 1797496268.5236428,
+"found": null,
+"industry": "Fintech",
+"name": "AviaryAI"
+},
+"aviator": {
+"batch": "Summer 2021",
+"checked": 1797496267.508159,
+"found": null,
+"industry": "B2B",
+"name": "Aviator"
+},
+"avoca": {
+"batch": "Winter 2023",
+"checked": 1797496271.859519,
+"found": {
+"ats": "ashby",
+"id": "avoca"
+},
+"industry": "B2B",
+"name": "Avoca"
+},
+"avora": {
+"batch": "Fall 2024",
+"checked": 1797496284.474397,
+"found": null,
+"industry": "Healthcare",
+"name": "Avora"
+},
+"avout": {
+"batch": "Fall 2026",
+"checked": 1797496338.9081101,
+"found": null,
+"industry": "Fintech",
+"name": "Avout"
+},
+"axal": {
+"batch": "Winter 2025",
+"checked": 1797496288.7586079,
+"found": null,
+"industry": "Industrials",
+"name": "Axal"
+},
+"axel-travel": {
+"batch": "Winter 2019",
+"checked": 1797496249.010242,
+"found": null,
+"industry": "Consumer",
+"name": "Axel Travel"
+},
+"axiom": {
+"batch": "Winter 2025",
+"checked": 1797496287.04741,
+"found": {
+"ats": "greenhouse",
+"id": "axiom"
+},
+"industry": "Fintech",
+"name": "Axiom"
+},
+"axle": {
+"batch": "Summer 2022",
+"checked": 1797496268.6123462,
+"found": {
+"ats": "greenhouse",
+"id": "axle"
+},
+"industry": "Fintech",
+"name": "Axle"
+},
+"axle-health": {
+"batch": "Winter 2021",
+"checked": 1797496262.9105752,
+"found": {
+"ats": "ashby",
+"id": "axle-health"
+},
+"industry": "Healthcare",
+"name": "Axle Health"
+},
+"azalea-robotics-corporation": {
+"batch": "Summer 2024",
+"checked": 1797496282.2726378,
+"found": null,
+"industry": "Industrials",
+"name": "Azalea Robotics Corporation"
+},
+"b12-labs": {
+"batch": "Summer 2025",
+"checked": 1797496291.9057438,
+"found": null,
+"industry": "Healthcare",
+"name": "b12 Labs"
+},
+"bayworks": {
+"batch": "Fall 2026",
+"checked": 1797496338.907955,
+"found": null,
+"industry": "Industrials",
+"name": "Bayworks"
+},
+"be-go": {
+"batch": "Winter 2020",
+"checked": 1797496254.4989288,
+"found": null,
+"industry": "B2B",
+"name": "BeGo"
+},
+"beam": {
+"batch": "Winter 2022",
+"checked": 1797496267.508201,
+"found": {
+"ats": "greenhouse",
+"id": "beam"
+},
+"industry": "B2B",
+"name": "Beam"
+},
+"beesafe-ai": {
+"batch": "Winter 2026",
+"checked": 1797496314.259101,
+"found": null,
+"industry": "B2B",
+"name": "BeeSafe AI"
+},
+"before-health": {
+"batch": "Winter 2027",
+"checked": 1797496338.908283,
+"found": null,
+"industry": "Healthcare",
+"name": "Before Health"
+},
+"benepass": {
+"batch": "Winter 2020",
+"checked": 1797496254.498892,
+"found": {
+"ats": "ashby",
+"id": "benepass"
+},
+"industry": "B2B",
+"name": "Benepass"
+},
+"berry": {
+"batch": "Winter 2023",
+"checked": 1797496271.859612,
+"found": null,
+"industry": "B2B",
+"name": "Berry"
+},
+"besimple-ai": {
+"batch": "Spring 2025",
+"checked": 1797496289.7949262,
+"found": null,
+"industry": "B2B",
+"name": "Besimple AI"
+},
+"betterbasket": {
+"batch": "Winter 2024",
+"checked": 1797496280.731164,
+"found": null,
+"industry": "B2B",
+"name": "BetterBasket"
+},
+"beyond-reach-labs": {
+"batch": "Winter 2026",
+"checked": 1797496309.526977,
+"found": null,
+"industry": "Industrials",
+"name": "Beyond Reach Labs"
+},
+"bik": {
+"batch": "Summer 2020",
+"checked": 1797496256.475717,
+"found": null,
+"industry": "B2B",
+"name": "BIK"
+},
+"bild-ai": {
+"batch": "Winter 2025",
+"checked": 1797496287.047325,
+"found": {
+"ats": "ashby",
+"id": "bild-ai"
+},
+"industry": "Real Estate and Construction",
+"name": "Bild AI"
+},
+"billiontoone": {
+"batch": "Summer 2017",
+"checked": 1797496236.109869,
+"found": {
+"ats": "ashby",
+"id": "billiontoone"
+},
+"industry": "Healthcare",
+"name": "BillionToOne"
+},
+"biodock": {
+"batch": "Winter 2021",
+"checked": 1797496265.999716,
+"found": null,
+"industry": "Healthcare",
+"name": "Biodock"
+},
+"biorender": {
+"batch": "Winter 2018",
+"checked": 1797496239.505857,
+"found": null,
+"industry": "B2B",
+"name": "BioRender"
+},
+"biostack-platforms": {
+"batch": "Spring 2026",
+"checked": 1797496331.5302029,
+"found": null,
+"industry": "Healthcare",
+"name": "BioStack Platforms"
+},
+"bitmovin": {
+"batch": "Summer 2015",
+"checked": 1797496234.094699,
+"found": {
+"ats": "greenhouse",
+"id": "bitmovin"
+},
+"industry": "B2B",
+"name": "Bitmovin"
+},
+"blacksmith": {
+"batch": "Winter 2024",
+"checked": 1797496280.731221,
+"found": {
+"ats": "ashby",
+"id": "blacksmith"
+},
+"industry": "B2B",
+"name": "Blacksmith"
+},
+"bland-ai": {
+"batch": "Summer 2023",
+"checked": 1797496273.774653,
+"found": null,
+"industry": "B2B",
+"name": "Bland AI"
+},
+"blaze-2": {
+"batch": "Summer 2024",
+"checked": 1797496284.4743109,
+"found": null,
+"industry": "Fintech",
+"name": "Blaze"
+},
+"blee": {
+"batch": "Summer 2022",
+"checked": 1797496267.508277,
+"found": {
+"ats": "ashby",
+"id": "blee"
+},
+"industry": "Fintech",
+"name": "Blee"
+},
+"blink-new": {
+"batch": "Winter 2022",
+"checked": 1797496267.508241,
+"found": null,
+"industry": "B2B",
+"name": "Blink"
+},
+"blissway": {
+"batch": "Summer 2020",
+"checked": 1797496256.47569,
+"found": {
+"ats": "ashby",
+"id": "blissway"
+},
+"industry": "Government",
+"name": "Blissway"
+},
+"bloom-institute-of-technology": {
+"batch": "Summer 2017",
+"checked": 1797496236.835146,
+"found": null,
+"industry": "Education",
+"name": "Bloom Institute of Technology"
+},
+"blue": {
+"batch": "Summer 2025",
+"checked": 1797496295.576152,
+"found": {
+"ats": "lever",
+"id": "blue"
+},
+"industry": "Consumer",
+"name": "Blue"
+},
+"blue-onion": {
+"batch": "Summer 2020",
+"checked": 1797496254.498952,
+"found": null,
+"industry": "B2B",
+"name": "Blue Onion"
+},
+"bluecargo": {
+"batch": "Summer 2018",
+"checked": 1797496249.0101278,
+"found": null,
+"industry": "B2B",
+"name": "BlueCargo"
+},
+"bluehill-payments": {
+"batch": "Summer 2022",
+"checked": 1797496267.5082738,
+"found": null,
+"industry": "B2B",
+"name": "BlueHill Payments"
+},
+"bluejay": {
+"batch": "Spring 2025",
+"checked": 1797496289.648863,
+"found": null,
+"industry": "B2B",
+"name": "Bluejay"
+},
+"bluumbio": {
+"batch": "Summer 2021",
+"checked": 1797496266.239918,
+"found": null,
+"industry": "Healthcare",
+"name": "BLUUMBIO"
+},
+"boldvoice": {
+"batch": "Summer 2021",
+"checked": 1797496266.239916,
+"found": null,
+"industry": "Consumer",
+"name": "BoldVoice"
+},
+"bolto": {
+"batch": "Summer 2023",
+"checked": 1797496274.958356,
+"found": null,
+"industry": "B2B",
+"name": "Bolto"
+},
+"booko": {
+"batch": "Winter 2026",
+"checked": 1797496314.25908,
+"found": null,
+"industry": "B2B",
+"name": "Booko"
+},
+"bootloop": {
+"batch": "Summer 2025",
+"checked": 1797496291.694964,
+"found": {
+"ats": "ashby",
+"id": "bootloop"
+},
+"industry": "B2B",
+"name": "BootLoop"
+},
+"botbuilt": {
+"batch": "Winter 2021",
+"checked": 1797496265.999712,
+"found": null,
+"industry": "Industrials",
+"name": "BotBuilt"
+},
+"boundary": {
+"batch": "Winter 2023",
+"checked": 1797496271.859586,
+"found": null,
+"industry": "B2B",
+"name": "Boundary"
+},
+"bountiful": {
+"batch": "Winter 2017",
+"checked": 1797496236.835123,
+"found": null,
+"industry": "Industrials",
+"name": "Bountiful"
+},
+"brainbase-labs": {
+"batch": "Winter 2024",
+"checked": 1797496280.731169,
+"found": null,
+"industry": "B2B",
+"name": "Brainbase Labs"
+},
+"bravi": {
+"batch": "Fall 2025",
+"checked": 1797496300.3179488,
+"found": null,
+"industry": "B2B",
+"name": "Bravi"
+},
+"bretton-ai": {
+"batch": "Summer 2023",
+"checked": 1797496274.9583192,
+"found": null,
+"industry": "Fintech",
+"name": "Bretton AI"
+},
+"brighterway": {
+"batch": "Summer 2024",
+"checked": 1797496284.474184,
+"found": {
+"ats": "ashby",
+"id": "brighterway"
+},
+"industry": "Fintech",
+"name": "Brighterway"
+},
+"broccoli-ai": {
+"batch": "Winter 2022",
+"checked": 1797496267.508233,
+"found": null,
+"industry": "B2B",
+"name": "Broccoli AI"
+},
+"browser-use": {
+"batch": "Winter 2025",
+"checked": 1797496288.758579,
+"found": null,
+"industry": "B2B",
+"name": "Browser Use"
+},
+"bucket-robotics": {
+"batch": "Summer 2024",
+"checked": 1797496284.4743328,
+"found": null,
+"industry": "Industrials",
+"name": "Bucket Robotics"
+},
+"buildbuddy": {
+"batch": "Winter 2020",
+"checked": 1797496254.498904,
+"found": null,
+"industry": "B2B",
+"name": "BuildBuddy"
+},
+"bunkerhill-health": {
+"batch": "Winter 2019",
+"checked": 1797496249.010234,
+"found": null,
+"industry": "Healthcare",
+"name": "Bunkerhill Health"
+},
+"bunting-labs": {
+"batch": "Summer 2022",
+"checked": 1797496267.508269,
+"found": null,
+"industry": "B2B",
+"name": "Bunting Labs"
+},
+"buoyant-aero": {
+"batch": "Summer 2021",
+"checked": 1797496267.508151,
+"found": null,
+"industry": "Industrials",
+"name": "Buoyant Aero"
+},
+"burnt": {
+"batch": "Summer 2025",
+"checked": 1797496295.57614,
+"found": null,
+"industry": "B2B",
+"name": "burnt"
+},
+"cair-health": {
+"batch": "Summer 2023",
+"checked": 1797496275.1486871,
+"found": null,
+"industry": "Healthcare",
+"name": "Cair Health"
+},
+"calltree": {
+"batch": "Winter 2025",
+"checked": 1797496287.2753448,
+"found": null,
+"industry": "B2B",
+"name": "Calltree"
+},
+"camber-2": {
+"batch": "Winter 2021",
+"checked": 1797496265.418271,
+"found": null,
+"industry": "Healthcare",
+"name": "Camber"
+},
+"cambio-2": {
+"batch": "Summer 2022",
+"checked": 1797496268.6123421,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Cambio"
+},
+"cambly": {
+"batch": "Winter 2014",
+"checked": 1797496232.346986,
+"found": {
+"ats": "ashby",
+"id": "cambly"
+},
+"industry": "Education",
+"name": "Cambly"
+},
+"campfire-2": {
+"batch": "Summer 2023",
+"checked": 1797496274.958194,
+"found": null,
+"industry": "B2B",
+"name": "Campfire"
+},
+"canary-technologies": {
+"batch": "Summer 2018",
+"checked": 1797496249.010133,
+"found": null,
+"industry": "B2B",
+"name": "Canary Technologies"
+},
+"candid-health": {
+"batch": "Winter 2020",
+"checked": 1797496254.498914,
+"found": null,
+"industry": "Healthcare",
+"name": "Candid Health"
+},
+"candle": {
+"batch": "Fall 2024",
+"checked": 1797496284.474415,
+"found": null,
+"industry": "Consumer",
+"name": "Candle"
+},
+"candor-security": {
+"batch": "Winter 2025",
+"checked": 1797496287.047648,
+"found": null,
+"industry": "B2B",
+"name": "Candor"
+},
+"capitol-ai": {
+"batch": "Summer 2024",
+"checked": 1797496284.474365,
+"found": null,
+"industry": "B2B",
+"name": "Capitol AI"
+},
+"capix": {
+"batch": "Summer 2022",
+"checked": 1797496268.523626,
+"found": null,
+"industry": "Fintech",
+"name": "Capix"
+},
+"captivateiq": {
+"batch": "Winter 2018",
+"checked": 1797496247.874867,
+"found": {
+"ats": "ashby",
+"id": "captivateiq"
+},
+"industry": "B2B",
+"name": "CaptivateIQ"
+},
+"capy": {
+"batch": "Fall 2024",
+"checked": 1797496287.030966,
+"found": {
+"ats": "ashby",
+"id": "capy"
+},
+"industry": "B2B",
+"name": "Capy"
+},
+"cardinal-gray": {
+"batch": "Summer 2023",
+"checked": 1797496274.958264,
+"found": null,
+"industry": "Fintech",
+"name": "Cardinal Gray"
+},
+"careforce": {
+"batch": "Fall 2024",
+"checked": 1797496287.04729,
+"found": null,
+"industry": "Healthcare",
+"name": "Careforce"
+},
+"careswift": {
+"batch": "Summer 2025",
+"checked": 1797496291.4658492,
+"found": null,
+"industry": "Healthcare",
+"name": "CareSwift"
+},
+"cargo": {
+"batch": "Summer 2023",
+"checked": 1797496275.148694,
+"found": null,
+"industry": "B2B",
+"name": "Cargo"
+},
+"carma": {
+"batch": "Winter 2024",
+"checked": 1797496280.731133,
+"found": null,
+"industry": "B2B",
+"name": "Carma"
+},
+"casca": {
+"batch": "Summer 2023",
+"checked": 1797496273.7746902,
+"found": {
+"ats": "ashby",
+"id": "casca"
+},
+"industry": "Fintech",
+"name": "Casca"
+},
+"cascade-space": {
+"batch": "Spring 2025",
+"checked": 1797496290.3926148,
+"found": null,
+"industry": "Industrials",
+"name": "Cascade Space"
+},
+"casco": {
+"batch": "Spring 2025",
+"checked": 1797496289.794893,
+"found": {
+"ats": "ashby",
+"id": "casco"
+},
+"industry": "B2B",
+"name": "Casco"
+},
+"castle-2": {
+"batch": "Winter 2016",
+"checked": 1797496234.0947149,
+"found": null,
+"industry": "B2B",
+"name": "Castle"
+},
+"catchback-cards": {
+"batch": "Winter 2026",
+"checked": 1797496305.8210711,
+"found": null,
+"industry": "Consumer",
+"name": "CatchBack Cards"
+},
+"cekura-ai": {
+"batch": "Fall 2024",
+"checked": 1797496287.030876,
+"found": null,
+"industry": "B2B",
+"name": "Cekura"
+},
+"celltype": {
+"batch": "Winter 2026",
+"checked": 1797496307.4114501,
+"found": null,
+"industry": "Healthcare",
+"name": "CellType"
+},
+"centaur": {
+"batch": "Winter 2019",
+"checked": 1797496249.010196,
+"found": null,
+"industry": "Healthcare",
+"name": "Centaur"
+},
+"cerulion": {
+"batch": "Summer 2024",
+"checked": 1797496284.4742012,
+"found": null,
+"industry": "B2B",
+"name": "Cerulion"
+},
+"characterquilt": {
+"batch": "Spring 2026",
+"checked": 1797496332.6190772,
+"found": null,
+"industry": "B2B",
+"name": "CharacterQuilt"
+},
+"charge-robotics": {
+"batch": "Summer 2021",
+"checked": 1797496267.508163,
+"found": {
+"ats": "ashby",
+"id": "charge-robotics"
+},
+"industry": "Industrials",
+"name": "Charge Robotics"
+},
+"chariot-2": {
+"batch": "Summer 2022",
+"checked": 1797496267.508268,
+"found": null,
+"industry": "Fintech",
+"name": "Chariot"
+},
+"chasi": {
+"batch": "Winter 2026",
+"checked": 1797496314.258997,
+"found": null,
+"industry": "B2B",
+"name": "Chasi"
+},
+"checkr": {
+"batch": "Summer 2014",
+"checked": 1797496233.678018,
+"found": {
+"ats": "greenhouse",
+"id": "checkr"
+},
+"industry": "B2B",
+"name": "Checkr"
+},
+"chestnut": {
+"batch": "Spring 2025",
+"checked": 1797496288.758709,
+"found": {
+"ats": "ashby",
+"id": "chestnut"
+},
+"industry": "Fintech",
+"name": "Chestnut"
+},
+"chima": {
+"batch": "Winter 2023",
+"checked": 1797496268.6123478,
+"found": null,
+"industry": "B2B",
+"name": "Chima"
+},
+"cifrato": {
+"batch": "Winter 2025",
+"checked": 1797496287.047601,
+"found": null,
+"industry": "B2B",
+"name": "Cifrato"
+},
+"cinder-2": {
+"batch": "Winter 2022",
+"checked": 1797496267.508231,
+"found": null,
+"industry": "B2B",
+"name": "Cinder"
+},
+"circle-medical": {
+"batch": "Summer 2015",
+"checked": 1797496233.678043,
+"found": null,
+"industry": "Healthcare",
+"name": "Circle Medical"
+},
+"circleback": {
+"batch": "Winter 2024",
+"checked": 1797496280.731161,
+"found": {
+"ats": "ashby",
+"id": "circleback"
+},
+"industry": "B2B",
+"name": "Circleback"
+},
+"clad": {
+"batch": "Winter 2023",
+"checked": 1797496271.859599,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Clad"
+},
+"claim-health": {
+"batch": "Spring 2025",
+"checked": 1797496288.9773161,
+"found": {
+"ats": "ashby",
+"id": "claim-health"
+},
+"industry": "Healthcare",
+"name": "Claim Health"
+},
+"claimsorted": {
+"batch": "Summer 2024",
+"checked": 1797496282.27251,
+"found": {
+"ats": "ashby",
+"id": "claimsorted"
+},
+"industry": "Fintech",
+"name": "ClaimSorted"
+},
+"clara-2": {
+"batch": "Spring 2026",
+"checked": 1797496305.9863648,
+"found": null,
+"industry": "Healthcare",
+"name": "Clara"
+},
+"clarion": {
+"batch": "Winter 2024",
+"checked": 1797496280.7311099,
+"found": {
+"ats": "ashby",
+"id": "clarion"
+},
+"industry": "Healthcare",
+"name": "Clarion"
+},
+"classdojo": {
+"batch": "Summer 2012",
+"checked": 1797496236.835118,
+"found": {
+"ats": "ashby",
+"id": "classdojo"
+},
+"industry": "Education",
+"name": "ClassDojo"
+},
+"clearest-health": {
+"batch": "Summer 2023",
+"checked": 1797496273.774598,
+"found": null,
+"industry": "Healthcare",
+"name": "Clearest Health"
+},
+"clicks-health": {
+"batch": "Fall 2025",
+"checked": 1797496303.730379,
+"found": null,
+"industry": "B2B",
+"name": "Clicks Health"
+},
+"clipboard": {
+"batch": "Winter 2017",
+"checked": 1797496236.835128,
+"found": {
+"ats": "ashby",
+"id": "clipboard"
+},
+"industry": "Consumer",
+"name": "Clipboard"
+},
+"closure": {
+"batch": "Winter 2025",
+"checked": 1797496287.047432,
+"found": null,
+"industry": "Government",
+"name": "Closure"
+},
+"cloudcruise": {
+"batch": "Winter 2024",
+"checked": 1797496279.195264,
+"found": null,
+"industry": "B2B",
+"name": "CloudCruise"
+},
+"cmux": {
+"batch": "Summer 2024",
+"checked": 1797496282.272814,
+"found": null,
+"industry": "B2B",
+"name": "cmux"
+},
+"coast": {
+"batch": "Summer 2021",
+"checked": 1797496267.508136,
+"found": {
+"ats": "greenhouse",
+"id": "coast"
+},
+"industry": "B2B",
+"name": "Coast"
+},
+"coba": {
+"batch": "Summer 2023",
+"checked": 1797496275.148712,
+"found": null,
+"industry": "Fintech",
+"name": "Coba"
+},
+"code-four": {
+"batch": "Spring 2025",
+"checked": 1797496290.257327,
+"found": null,
+"industry": "Government",
+"name": "Code Four"
+},
+"codeant-ai": {
+"batch": "Winter 2024",
+"checked": 1797496280.731123,
+"found": null,
+"industry": "B2B",
+"name": "CodeAnt AI"
+},
+"codes-health": {
+"batch": "Summer 2024",
+"checked": 1797496282.272524,
+"found": {
+"ats": "ashby",
+"id": "codes-health"
+},
+"industry": "B2B",
+"name": "Codes Health"
+},
+"cofactr": {
+"batch": "Winter 2022",
+"checked": 1797496267.50825,
+"found": null,
+"industry": "B2B",
+"name": "Cofactr"
+},
+"cogram": {
+"batch": "Winter 2022",
+"checked": 1797496267.5082219,
+"found": null,
+"industry": "B2B",
+"name": "Cogram"
+},
+"cointracker": {
+"batch": "Winter 2018",
+"checked": 1797496238.635851,
+"found": {
+"ats": "ashby",
+"id": "cointracker"
+},
+"industry": "Fintech",
+"name": "CoinTracker"
+},
+"collectly": {
+"batch": "Winter 2017",
+"checked": 1797496236.835136,
+"found": null,
+"industry": "Healthcare",
+"name": "Collectly"
+},
+"collectwise": {
+"batch": "Fall 2024",
+"checked": 1797496287.03096,
+"found": null,
+"industry": "Fintech",
+"name": "CollectWise"
+},
+"commodityai": {
+"batch": "Winter 2024",
+"checked": 1797496280.731194,
+"found": {
+"ats": "ashby",
+"id": "commodityai"
+},
+"industry": "B2B",
+"name": "CommodityAI"
+},
+"community-phone-company": {
+"batch": "Winter 2019",
+"checked": 1797496249.0102131,
+"found": null,
+"industry": "Consumer",
+"name": "Community Phone Company"
+},
+"complete": {
+"batch": "Winter 2022",
+"checked": 1797496267.508218,
+"found": {
+"ats": "ashby",
+"id": "complete"
+},
+"industry": "B2B",
+"name": "Complete"
+},
+"compose-ai": {
+"batch": "Winter 2021",
+"checked": 1797496265.999725,
+"found": null,
+"industry": "B2B",
+"name": "Compose.ai"
+},
+"concourse": {
+"batch": "Winter 2023",
+"checked": 1797496271.85954,
+"found": {
+"ats": "ashby",
+"id": "concourse"
+},
+"industry": "B2B",
+"name": "Concourse"
+},
+"conductor-quantum": {
+"batch": "Summer 2024",
+"checked": 1797496284.474103,
+"found": null,
+"industry": "Industrials",
+"name": "Conductor Quantum"
+},
+"conduit": {
+"batch": "Winter 2023",
+"checked": 1797496271.85961,
+"found": {
+"ats": "ashby",
+"id": "conduit"
+},
+"industry": "B2B",
+"name": "Conduit"
+},
+"conduit-ai": {
+"batch": "Winter 2024",
+"checked": 1797496280.731135,
+"found": null,
+"industry": "B2B",
+"name": "Conduit"
+},
+"confident-ai": {
+"batch": "Winter 2025",
+"checked": 1797496287.047659,
+"found": null,
+"industry": "B2B",
+"name": "Confident AI"
+},
+"confido": {
+"batch": "Summer 2021",
+"checked": 1797496266.239914,
+"found": {
+"ats": "ashby",
+"id": "confido"
+},
+"industry": "B2B",
+"name": "Confido"
+},
+"constant": {
+"batch": "Winter 2023",
+"checked": 1797496271.8596082,
+"found": null,
+"industry": "Fintech",
+"name": "Constant"
+},
+"constellation-space": {
+"batch": "Winter 2026",
+"checked": 1797496312.966131,
+"found": null,
+"industry": "B2B",
+"name": "Constellation Space"
+},
+"contextdev": {
+"batch": "Summer 2026",
+"checked": 1797496332.619655,
+"found": null,
+"industry": "B2B",
+"name": "Context.dev"
+},
+"contrario": {
+"batch": "Winter 2025",
+"checked": 1797496287.047439,
+"found": null,
+"industry": "B2B",
+"name": "Contrario"
+},
+"converge": {
+"batch": "Summer 2023",
+"checked": 1797496275.147927,
+"found": null,
+"industry": "B2B",
+"name": "Converge"
+},
+"conviction": {
+"batch": "Summer 2025",
+"checked": 1797496291.741944,
+"found": null,
+"industry": "Fintech",
+"name": "Conviction"
+},
+"coperniq": {
+"batch": "Winter 2023",
+"checked": 1797496271.859564,
+"found": null,
+"industry": "B2B",
+"name": "Coperniq"
+},
+"copperlane": {
+"batch": "Winter 2026",
+"checked": 1797496314.396611,
+"found": null,
+"industry": "Fintech",
+"name": "Copperlane"
+},
+"copycat-ai": {
+"batch": "Winter 2025",
+"checked": 1797496288.758562,
+"found": null,
+"industry": "Fintech",
+"name": "CopyCat AI"
+},
+"corelayer": {
+"batch": "Winter 2026",
+"checked": 1797496314.2590668,
+"found": null,
+"industry": "B2B",
+"name": "Corelayer"
+},
+"corgea": {
+"batch": "Summer 2023",
+"checked": 1797496274.958199,
+"found": null,
+"industry": "B2B",
+"name": "Corgea"
+},
+"corgi": {
+"batch": "Summer 2024",
+"checked": 1797496282.272547,
+"found": null,
+"industry": "Fintech",
+"name": "Corgi"
+},
+"coris": {
+"batch": "Summer 2022",
+"checked": 1797496268.523641,
+"found": null,
+"industry": "B2B",
+"name": "Coris"
+},
+"cosmic-robotics": {
+"batch": "Summer 2026",
+"checked": 1797496332.619905,
+"found": {
+"ats": "ashby",
+"id": "cosmic-robotics"
+},
+"industry": "Industrials",
+"name": "Cosmic Robotics"
+},
+"cotool": {
+"batch": "Spring 2025",
+"checked": 1797496290.157402,
+"found": null,
+"industry": "B2B",
+"name": "Cotool"
+},
+"cova": {
+"batch": "Summer 2026",
+"checked": 1797496315.319933,
+"found": null,
+"industry": "Healthcare",
+"name": "Cova"
+},
+"coval": {
+"batch": "Summer 2024",
+"checked": 1797496281.710269,
+"found": null,
+"industry": "B2B",
+"name": "Coval"
+},
+"covera": {
+"batch": "Fall 2026",
+"checked": 1797496338.908155,
+"found": null,
+"industry": "Fintech",
+"name": "Covera"
+},
+"coverage-cat": {
+"batch": "Summer 2022",
+"checked": 1797496268.61235,
+"found": null,
+"industry": "Fintech",
+"name": "Coverage Cat"
+},
+"cozmo-ai": {
+"batch": "Winter 2022",
+"checked": 1797496267.508189,
+"found": null,
+"industry": "B2B",
+"name": "Cozmo AI"
+},
+"cpgscout": {
+"batch": "Winter 2024",
+"checked": 1797496280.730824,
+"found": null,
+"industry": "B2B",
+"name": "Scout"
+},
+"craftwork": {
+"batch": "Summer 2023",
+"checked": 1797496273.774723,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Craftwork"
+},
+"craniometrix": {
+"batch": "Winter 2022",
+"checked": 1797496267.5081868,
+"found": {
+"ats": "ashby",
+"id": "craniometrix"
+},
+"industry": "Healthcare",
+"name": "Craniometrix"
+},
+"credal-ai": {
+"batch": "Winter 2023",
+"checked": 1797496271.859532,
+"found": null,
+"industry": "B2B",
+"name": "Credal.ai"
+},
+"crew": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081558,
+"found": null,
+"industry": "B2B",
+"name": "Crew"
+},
+"crowdvolt": {
+"batch": "Winter 2024",
+"checked": 1797496280.7312179,
+"found": {
+"ats": "ashby",
+"id": "crowdvolt"
+},
+"industry": "Consumer",
+"name": "CrowdVolt"
+},
+"crustdata": {
+"batch": "Fall 2024",
+"checked": 1797496287.0309272,
+"found": null,
+"industry": "B2B",
+"name": "Crustdata"
+},
+"ctgt": {
+"batch": "Fall 2024",
+"checked": 1797496287.03089,
+"found": {
+"ats": "ashby",
+"id": "ctgt"
+},
+"industry": "B2B",
+"name": "CTGT"
+},
+"cua": {
+"batch": "Spring 2025",
+"checked": 1797496288.86256,
+"found": null,
+"industry": "B2B",
+"name": "Cua"
+},
+"culdesac": {
+"batch": "Summer 2018",
+"checked": 1797496249.0101671,
+"found": {
+"ats": "lever",
+"id": "culdesac"
+},
+"industry": "Real Estate and Construction",
+"name": "Culdesac"
+},
+"curri": {
+"batch": "Summer 2019",
+"checked": 1797496250.943825,
+"found": {
+"ats": "ashby",
+"id": "curri"
+},
+"industry": "Real Estate and Construction",
+"name": "Curri"
+},
+"cyble": {
+"batch": "Winter 2021",
+"checked": 1797496262.9105852,
+"found": null,
+"industry": "B2B",
+"name": "Cyble"
+},
+"dalus": {
+"batch": "Winter 2025",
+"checked": 1797496288.7585511,
+"found": null,
+"industry": "B2B",
+"name": "Dalus"
+},
+"darsel": {
+"batch": "Winter 2022",
+"checked": 1797496267.508244,
+"found": null,
+"industry": "Education",
+"name": "Darsel"
+},
+"dart": {
+"batch": "Winter 2022",
+"checked": 1797496267.508202,
+"found": null,
+"industry": "B2B",
+"name": "Dart"
+},
+"darwin-robotics": {
+"batch": "Fall 2025",
+"checked": 1797496300.318016,
+"found": null,
+"industry": "Industrials",
+"name": "Darwin Robotics"
+},
+"data-driven-bioscience": {
+"batch": "Summer 2018",
+"checked": 1797496247.8749282,
+"found": null,
+"industry": "Healthcare",
+"name": "Data Driven Bioscience"
+},
+"datafold": {
+"batch": "Summer 2020",
+"checked": 1797496254.498948,
+"found": {
+"ats": "ashby",
+"id": "datafold"
+},
+"industry": "B2B",
+"name": "Datafold"
+},
+"dataland": {
+"batch": "Summer 2020",
+"checked": 1797496258.9322681,
+"found": null,
+"industry": "B2B",
+"name": "Dataland"
+},
+"dataleap": {
+"batch": "Summer 2024",
+"checked": 1797496284.4742458,
+"found": {
+"ats": "ashby",
+"id": "dataleap"
+},
+"industry": "B2B",
+"name": "Dataleap"
+},
+"datrics": {
+"batch": "Winter 2021",
+"checked": 1797496265.999692,
+"found": null,
+"industry": "Healthcare",
+"name": "Datrics"
+},
+"david-ai": {
+"batch": "Summer 2024",
+"checked": 1797496284.474114,
+"found": {
+"ats": "ashby",
+"id": "david-ai"
+},
+"industry": "B2B",
+"name": "David AI"
+},
+"decisional-ai": {
+"batch": "Summer 2024",
+"checked": 1797496282.2726321,
+"found": null,
+"industry": "B2B",
+"name": "Decisional AI"
+},
+"dedalus-labs": {
+"batch": "Summer 2025",
+"checked": 1797496290.623786,
+"found": {
+"ats": "ashby",
+"id": "dedalus-labs"
+},
+"industry": "B2B",
+"name": "Dedalus Labs"
+},
+"deel": {
+"batch": "Winter 2019",
+"checked": 1797496249.01024,
+"found": null,
+"industry": "B2B",
+"name": "Deel"
+},
+"deep24": {
+"batch": "Winter 2024",
+"checked": 1797496280.7311711,
+"found": null,
+"industry": "Education",
+"name": "Deep24"
+},
+"deepaware-ai-robotics-center-of-silicon-valley": {
+"batch": "Summer 2025",
+"checked": 1797496291.255659,
+"found": null,
+"industry": "Industrials",
+"name": "DeepAware AI (Robotics Center of Silicon Valley)"
+},
+"deepgram": {
+"batch": "Winter 2016",
+"checked": 1797496234.094708,
+"found": {
+"ats": "ashby",
+"id": "deepgram"
+},
+"industry": "B2B",
+"name": "Deepgram"
+},
+"deepgrove": {
+"batch": "Summer 2025",
+"checked": 1797496291.2556539,
+"found": null,
+"industry": "B2B",
+"name": "DeepGrove"
+},
+"deepnight": {
+"batch": "Winter 2024",
+"checked": 1797496280.731192,
+"found": null,
+"industry": "Industrials",
+"name": "Deepnight"
+},
+"deepnote": {
+"batch": "Summer 2019",
+"checked": 1797496250.943833,
+"found": null,
+"industry": "B2B",
+"name": "Deepnote"
+},
+"deeptrace": {
+"batch": "Fall 2025",
+"checked": 1797496296.089868,
+"found": null,
+"industry": "B2B",
+"name": "Deeptrace"
+},
+"delfino-ai": {
+"batch": "Summer 2022",
+"checked": 1797496268.523672,
+"found": null,
+"industry": "Healthcare",
+"name": "Delfino AI"
+},
+"dench-com": {
+"batch": "Summer 2024",
+"checked": 1797496282.272722,
+"found": null,
+"industry": "B2B",
+"name": "Dench.com"
+},
+"denta": {
+"batch": "Summer 2026",
+"checked": 1797496332.6198242,
+"found": null,
+"industry": "Fintech",
+"name": "Denta"
+},
+"deployparagon": {
+"batch": "Winter 2025",
+"checked": 1797496287.0475788,
+"found": null,
+"industry": "B2B",
+"name": "Paragon"
+},
+"diffuse-bio": {
+"batch": "Winter 2023",
+"checked": 1797496271.859596,
+"found": null,
+"industry": "Healthcare",
+"name": "Diffuse Bio"
+},
+"digi": {
+"batch": "Winter 2022",
+"checked": 1797496267.5082188,
+"found": null,
+"industry": "Fintech",
+"name": "digi"
+},
+"digibuild-resilience": {
+"batch": "Summer 2021",
+"checked": 1797496266.239939,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "DigiBuild Resilience"
+},
+"digipals": {
+"batch": "Fall 2025",
+"checked": 1797496295.576158,
+"found": null,
+"industry": "Consumer",
+"name": "Digipals"
+},
+"dili": {
+"batch": "Summer 2023",
+"checked": 1797496275.148691,
+"found": {
+"ats": "ashby",
+"id": "dili"
+},
+"industry": "B2B",
+"name": "dili"
+},
+"diligencesquared-inc": {
+"batch": "Fall 2025",
+"checked": 1797496303.221366,
+"found": null,
+"industry": "B2B",
+"name": "DiligenceSquared"
+},
+"dill": {
+"batch": "Winter 2023",
+"checked": 1797496271.859607,
+"found": null,
+"industry": "B2B",
+"name": "Dill"
+},
+"dime-2": {
+"batch": "Winter 2024",
+"checked": 1797496280.731118,
+"found": null,
+"industry": "B2B",
+"name": "Dime"
+},
+"diode-computers-inc": {
+"batch": "Summer 2024",
+"checked": 1797496284.4743428,
+"found": null,
+"industry": "B2B",
+"name": "Diode Computers, Inc."
+},
+"directshifts": {
+"batch": "Summer 2019",
+"checked": 1797496250.943785,
+"found": null,
+"industry": "Healthcare",
+"name": "DirectShifts"
+},
+"discovered-materials": {
+"batch": "Spring 2026",
+"checked": 1797496318.118224,
+"found": null,
+"industry": "Industrials",
+"name": "Discovered Materials"
+},
+"dispatch": {
+"batch": "Spring 2026",
+"checked": 1797496316.235391,
+"found": {
+"ats": "ashby",
+"id": "dispatch"
+},
+"industry": "Industrials",
+"name": "Dispatch"
+},
+"ditto": {
+"batch": "Winter 2020",
+"checked": 1797496254.4988759,
+"found": {
+"ats": "ashby",
+"id": "ditto"
+},
+"industry": "B2B",
+"name": "Ditto"
+},
+"docket-2": {
+"batch": "Summer 2023",
+"checked": 1797496273.774571,
+"found": null,
+"industry": "B2B",
+"name": "Docket"
+},
+"docura-health": {
+"batch": "Winter 2026",
+"checked": 1797496306.968999,
+"found": null,
+"industry": "Healthcare",
+"name": "Docura Health"
+},
+"dodo": {
+"batch": "Summer 2024",
+"checked": 1797496282.272695,
+"found": {
+"ats": "ashby",
+"id": "dodo"
+},
+"industry": "Healthcare",
+"name": "Dodo"
+},
+"domu-technology-inc": {
+"batch": "Summer 2024",
+"checked": 1797496281.710308,
+"found": null,
+"industry": "B2B",
+"name": "Domu Technology Inc."
+},
+"doola": {
+"batch": "Summer 2020",
+"checked": 1797496256.475692,
+"found": {
+"ats": "lever",
+"id": "doola"
+},
+"industry": "B2B",
+"name": "doola"
+},
+"doordash": {
+"batch": "Summer 2013",
+"checked": 1797496232.225844,
+"found": null,
+"industry": "Consumer",
+"name": "DoorDash"
+},
+"dots-2": {
+"batch": "Summer 2021",
+"checked": 1797496267.508141,
+"found": null,
+"industry": "Fintech",
+"name": "Dots \ud83d\udcb8"
+},
+"doublehq": {
+"batch": "Summer 2021",
+"checked": 1797496266.2399201,
+"found": null,
+"industry": "B2B",
+"name": "Double"
+},
+"dover": {
+"batch": "Summer 2019",
+"checked": 1797496249.010257,
+"found": null,
+"industry": "B2B",
+"name": "Dover"
+},
+"draft-the-record": {
+"batch": "Summer 2024",
+"checked": 1797496284.474302,
+"found": null,
+"industry": "B2B",
+"name": "Draft The Record"
+},
+"draftwise": {
+"batch": "Summer 2020",
+"checked": 1797496258.9323049,
+"found": null,
+"industry": "B2B",
+"name": "Draftwise"
+},
+"dreamcraft-entertainment-inc": {
+"batch": "Summer 2018",
+"checked": 1797496249.010116,
+"found": null,
+"industry": "Consumer",
+"name": "DreamCraft Entertainment, Inc."
+},
+"drillbit": {
+"batch": "Summer 2024",
+"checked": 1797496284.474097,
+"found": null,
+"industry": "B2B",
+"name": "Drillbit"
+},
+"dripos": {
+"batch": "Summer 2020",
+"checked": 1797496256.0675032,
+"found": null,
+"industry": "Fintech",
+"name": "Dripos"
+},
+"drymerge": {
+"batch": "Winter 2024",
+"checked": 1797496277.441014,
+"found": null,
+"industry": "B2B",
+"name": "DryMerge"
+},
+"dualizer": {
+"batch": "Fall 2026",
+"checked": 1797496338.908173,
+"found": null,
+"industry": "B2B",
+"name": "Dualizer"
+},
+"duckie": {
+"batch": "Winter 2024",
+"checked": 1797496277.4417841,
+"found": null,
+"industry": "B2B",
+"name": "Duckie"
+},
+"durate": {
+"batch": "Fall 2024",
+"checked": 1797496284.474406,
+"found": null,
+"industry": "Healthcare",
+"name": "Durate"
+},
+"dynamo-ai": {
+"batch": "Winter 2022",
+"checked": 1797496267.5081952,
+"found": null,
+"industry": "B2B",
+"name": "Dynamo AI"
+},
+"dyneti-technologies": {
+"batch": "Winter 2019",
+"checked": 1797496249.010205,
+"found": null,
+"industry": "B2B",
+"name": "Dyneti Technologies"
+},
+"e2e": {
+"batch": "Spring 2026",
+"checked": 1797496332.618975,
+"found": null,
+"industry": "B2B",
+"name": "e2e"
+},
+"eden-2": {
+"batch": "Summer 2018",
+"checked": 1797496249.010141,
+"found": null,
+"industry": "Healthcare",
+"name": "Eden"
+},
+"eden-robotics": {
+"batch": "Spring 2026",
+"checked": 1797496332.618936,
+"found": null,
+"industry": "Industrials",
+"name": "Eden Robotics"
+},
+"edgerun": {
+"batch": "Summer 2026",
+"checked": 1797496332.6192682,
+"found": null,
+"industry": "Industrials",
+"name": "Edgerun"
+},
+"educato": {
+"batch": "Summer 2024",
+"checked": 1797496281.710335,
+"found": null,
+"industry": "Education",
+"name": "Educato"
+},
+"edviro": {
+"batch": "Summer 2026",
+"checked": 1797496338.907903,
+"found": null,
+"industry": "B2B",
+"name": "Edviro"
+},
+"effigov": {
+"batch": "Summer 2025",
+"checked": 1797496291.228247,
+"found": null,
+"industry": "Government",
+"name": "EffiGov"
+},
+"eight-sleep": {
+"batch": "Summer 2015",
+"checked": 1797496234.0947042,
+"found": null,
+"industry": "Consumer",
+"name": "Eight Sleep"
+},
+"ekho": {
+"batch": "Summer 2022",
+"checked": 1797496268.52365,
+"found": null,
+"industry": "B2B",
+"name": "Ekho"
+},
+"elayne": {
+"batch": "Summer 2024",
+"checked": 1797496284.474317,
+"found": null,
+"industry": "Fintech",
+"name": "Elayne"
+},
+"electric-air-2": {
+"batch": "Summer 2023",
+"checked": 1797496273.774709,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Electric Air"
+},
+"elevate-2": {
+"batch": "Summer 2024",
+"checked": 1797496282.2726889,
+"found": null,
+"industry": "B2B",
+"name": "Elevate"
+},
+"elip-ai": {
+"batch": "Winter 2025",
+"checked": 1797496287.04746,
+"found": null,
+"industry": "B2B",
+"name": "Elip AI"
+},
+"ellipsis": {
+"batch": "Winter 2024",
+"checked": 1797496280.73112,
+"found": null,
+"industry": "B2B",
+"name": "Ellipsis"
+},
+"ello": {
+"batch": "Winter 2020",
+"checked": 1797496254.498899,
+"found": {
+"ats": "ashby",
+"id": "ello"
+},
+"industry": "Education",
+"name": "Ello"
+},
+"eloquent-ai": {
+"batch": "Spring 2025",
+"checked": 1797496289.794956,
+"found": null,
+"industry": "Fintech",
+"name": "Eloquent AI"
+},
+"ember": {
+"batch": "Fall 2024",
+"checked": 1797496287.047282,
+"found": null,
+"industry": "Healthcare",
+"name": "Ember"
+},
+"emerge-career": {
+"batch": "Summer 2022",
+"checked": 1797496267.508168,
+"found": null,
+"industry": "Education",
+"name": "Emerge Career"
+},
+"emergent": {
+"batch": "Summer 2024",
+"checked": 1797496284.47412,
+"found": null,
+"industry": "Consumer",
+"name": "Emergent"
+},
+"enerjazz": {
+"batch": "Summer 2021",
+"checked": 1797496266.239935,
+"found": null,
+"industry": "Industrials",
+"name": "Enerjazz"
+},
+"enode": {
+"batch": "Winter 2021",
+"checked": 1797496265.999694,
+"found": {
+"ats": "ashby",
+"id": "enode"
+},
+"industry": "Industrials",
+"name": "Enode"
+},
+"entangl": {
+"batch": "Summer 2024",
+"checked": 1797496282.2725172,
+"found": null,
+"industry": "B2B",
+"name": "Entangl"
+},
+"epinoma": {
+"batch": "Summer 2021",
+"checked": 1797496266.2399209,
+"found": null,
+"industry": "Healthcare",
+"name": "Epinoma"
+},
+"epsilab-com": {
+"batch": "Fall 2026",
+"checked": 1797496338.908192,
+"found": null,
+"industry": "B2B",
+"name": "Epsilab"
+},
+"epsilon3-inc": {
+"batch": "Summer 2021",
+"checked": 1797496266.239899,
+"found": null,
+"industry": "B2B",
+"name": "Epsilon3"
+},
+"equipmentshare": {
+"batch": "Winter 2015",
+"checked": 1797496233.678028,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "EquipmentShare"
+},
+"ergo": {
+"batch": "Winter 2025",
+"checked": 1797496288.75857,
+"found": null,
+"industry": "B2B",
+"name": "Ergo"
+},
+"etleap": {
+"batch": "Winter 2013",
+"checked": 1797496231.955895,
+"found": null,
+"industry": "B2B",
+"name": "Etleap"
+},
+"event-horizon-labs": {
+"batch": "Winter 2024",
+"checked": 1797496275.148723,
+"found": {
+"ats": "ashby",
+"id": "event-horizon-labs"
+},
+"industry": "Fintech",
+"name": "Event Horizon Labs"
+},
+"eventual": {
+"batch": "Winter 2022",
+"checked": 1797496267.508251,
+"found": {
+"ats": "ashby",
+"id": "eventual"
+},
+"industry": "B2B",
+"name": "Eventual"
+},
+"every": {
+"batch": "Summer 2023",
+"checked": 1797496273.774697,
+"found": null,
+"industry": "B2B",
+"name": "Every"
+},
+"evidence": {
+"batch": "Summer 2021",
+"checked": 1797496267.508158,
+"found": null,
+"industry": "B2B",
+"name": "Evidence"
+},
+"exonic": {
+"batch": "Fall 2025",
+"checked": 1797496302.6040251,
+"found": null,
+"industry": "Healthcare",
+"name": "Exonic"
+},
+"experiential-labs": {
+"batch": "Summer 2026",
+"checked": 1797496338.907915,
+"found": null,
+"industry": "B2B",
+"name": "Experiential Labs"
+},
+"eze": {
+"batch": "Winter 2020",
+"checked": 1797496254.498889,
+"found": null,
+"industry": "B2B",
+"name": "Eze"
+},
+"f2": {
+"batch": "Summer 2025",
+"checked": 1797496295.7877288,
+"found": null,
+"industry": "B2B",
+"name": "F2"
+},
+"faire": {
+"batch": "Winter 2017",
+"checked": 1797496236.835139,
+"found": {
+"ats": "greenhouse",
+"id": "faire"
+},
+"industry": "B2B",
+"name": "Faire"
+},
+"farcast": {
+"batch": "Winter 2020",
+"checked": 1797496254.498888,
+"found": null,
+"industry": "Industrials",
+"name": "Farcast"
+},
+"fenrock-ai": {
+"batch": "Winter 2026",
+"checked": 1797496311.233015,
+"found": null,
+"industry": "Fintech",
+"name": "Fenrock AI"
+},
+"fieldguide": {
+"batch": "Summer 2020",
+"checked": 1797496258.93234,
+"found": {
+"ats": "ashby",
+"id": "fieldguide"
+},
+"industry": "B2B",
+"name": "Fieldguide"
+},
+"fifth-door": {
+"batch": "Fall 2025",
+"checked": 1797496290.4339871,
+"found": null,
+"industry": "Consumer",
+"name": "Fifth Door"
+},
+"financial-datasets": {
+"batch": "Summer 2026",
+"checked": 1797496332.619848,
+"found": null,
+"industry": "B2B",
+"name": "Financial Datasets"
+},
+"finch": {
+"batch": "Summer 2020",
+"checked": 1797496258.932336,
+"found": {
+"ats": "ashby",
+"id": "finch"
+},
+"industry": "B2B",
+"name": "Finch"
+},
+"finn": {
+"batch": "Winter 2023",
+"checked": 1797496271.859526,
+"found": {
+"ats": "lever",
+"id": "finn"
+},
+"industry": "Fintech",
+"name": "Finn"
+},
+"finni-health": {
+"batch": "Winter 2023",
+"checked": 1797496273.774324,
+"found": {
+"ats": "ashby",
+"id": "finni-health"
+},
+"industry": "Healthcare",
+"name": "Finni Health"
+},
+"finny-ai": {
+"batch": "Summer 2024",
+"checked": 1797496282.272823,
+"found": null,
+"industry": "Fintech",
+"name": "FINNY AI"
+},
+"finosu": {
+"batch": "Summer 2024",
+"checked": 1797496284.47423,
+"found": null,
+"industry": "Fintech",
+"name": "Finosu"
+},
+"finta": {
+"batch": "Winter 2023",
+"checked": 1797496273.774473,
+"found": null,
+"industry": "B2B",
+"name": "Finta"
+},
+"firecrawl": {
+"batch": "Summer 2022",
+"checked": 1797496268.523668,
+"found": {
+"ats": "ashby",
+"id": "firecrawl"
+},
+"industry": "B2B",
+"name": "Firecrawl"
+},
+"first": {
+"batch": "Winter 2019",
+"checked": 1797496249.0102668,
+"found": null,
+"industry": "B2B",
+"name": "FIRST"
+},
+"firstbase-io": {
+"batch": "Winter 2021",
+"checked": 1797496265.4182029,
+"found": null,
+"industry": "B2B",
+"name": "Firstbase.io"
+},
+"firstwork": {
+"batch": "Summer 2024",
+"checked": 1797496282.272625,
+"found": {
+"ats": "ashby",
+"id": "firstwork"
+},
+"industry": "B2B",
+"name": "FirstWork"
+},
+"flagright": {
+"batch": "Winter 2022",
+"checked": 1797496267.5082061,
+"found": null,
+"industry": "B2B",
+"name": "Flagright"
+},
+"flai": {
+"batch": "Summer 2025",
+"checked": 1797496291.905749,
+"found": {
+"ats": "ashby",
+"id": "flai"
+},
+"industry": "Industrials",
+"name": "Flai"
+},
+"flair-labs": {
+"batch": "Summer 2022",
+"checked": 1797496268.5236359,
+"found": null,
+"industry": "B2B",
+"name": "Flair Labs"
+},
+"fleetline": {
+"batch": "Summer 2025",
+"checked": 1797496295.5760891,
+"found": null,
+"industry": "B2B",
+"name": "Fleetline"
+},
+"fleetworks": {
+"batch": "Summer 2023",
+"checked": 1797496274.958254,
+"found": {
+"ats": "ashby",
+"id": "fleetworks"
+},
+"industry": "B2B",
+"name": "FleetWorks"
+},
+"flex": {
+"batch": "Summer 2023",
+"checked": 1797496275.14872,
+"found": {
+"ats": "ashby",
+"id": "flex"
+},
+"industry": "Fintech",
+"name": "Flex"
+},
+"flexdesk": {
+"batch": "Winter 2023",
+"checked": 1797496271.859544,
+"found": null,
+"industry": "B2B",
+"name": "FlexDesk"
+},
+"flexport": {
+"batch": "Winter 2014",
+"checked": 1797496232.512526,
+"found": {
+"ats": "greenhouse",
+"id": "flexport"
+},
+"industry": "B2B",
+"name": "Flexport"
+},
+"flick": {
+"batch": "Fall 2025",
+"checked": 1797496297.211162,
+"found": null,
+"industry": "Consumer",
+"name": "Flick"
+},
+"flint": {
+"batch": "Summer 2020",
+"checked": 1797496256.4757261,
+"found": {
+"ats": "ashby",
+"id": "flint"
+},
+"industry": "Healthcare",
+"name": "Flint"
+},
+"flint-2": {
+"batch": "Summer 2023",
+"checked": 1797496274.95836,
+"found": null,
+"industry": "Education",
+"name": "Flint"
+},
+"flockjay": {
+"batch": "Winter 2019",
+"checked": 1797496249.010176,
+"found": null,
+"industry": "B2B",
+"name": "Flockjay"
+},
+"floot": {
+"batch": "Summer 2025",
+"checked": 1797496295.576041,
+"found": null,
+"industry": "B2B",
+"name": "Floot"
+},
+"flowscope": {
+"batch": "Spring 2026",
+"checked": 1797496332.619241,
+"found": null,
+"industry": "B2B",
+"name": "flowscope"
+},
+"flutterflow": {
+"batch": "Winter 2021",
+"checked": 1797496265.999735,
+"found": {
+"ats": "ashby",
+"id": "flutterflow"
+},
+"industry": "B2B",
+"name": "FlutterFlow"
+},
+"fluxcap": {
+"batch": "Spring 2026",
+"checked": 1797496317.922246,
+"found": null,
+"industry": "B2B",
+"name": "FluxCap"
+},
+"fondo": {
+"batch": "Winter 2018",
+"checked": 1797496238.635849,
+"found": null,
+"industry": "B2B",
+"name": "Fondo"
+},
+"forage-2": {
+"batch": "Summer 2021",
+"checked": 1797496266.239924,
+"found": null,
+"industry": "Fintech",
+"name": "Forage"
+},
+"forge": {
+"batch": "Winter 2024",
+"checked": 1797496280.731213,
+"found": null,
+"industry": "B2B",
+"name": "Forge"
+},
+"fortuna-health": {
+"batch": "Summer 2023",
+"checked": 1797496274.958325,
+"found": {
+"ats": "ashby",
+"id": "fortuna-health"
+},
+"industry": "Healthcare",
+"name": "Fortuna Health"
+},
+"foundation-industries": {
+"batch": "Spring 2025",
+"checked": 1797496290.3926241,
+"found": null,
+"industry": "Industrials",
+"name": "Foundation Industries"
+},
+"fours": {
+"batch": "Winter 2023",
+"checked": 1797496271.85957,
+"found": {
+"ats": "ashby",
+"id": "fours"
+},
+"industry": "B2B",
+"name": "Fours"
+},
+"fractional": {
+"batch": "Winter 2021",
+"checked": 1797496262.91057,
+"found": null,
+"industry": "Fintech",
+"name": "Fractional"
+},
+"freebuff": {
+"batch": "Fall 2024",
+"checked": 1797496287.030914,
+"found": null,
+"industry": "B2B",
+"name": "Freebuff"
+},
+"fresco": {
+"batch": "Fall 2024",
+"checked": 1797496287.030955,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Fresco"
+},
+"freshpaint": {
+"batch": "Summer 2019",
+"checked": 1797496250.9438221,
+"found": {
+"ats": "ashby",
+"id": "freshpaint"
+},
+"industry": "B2B",
+"name": "Freshpaint"
+},
+"function-of-beauty": {
+"batch": "Winter 2016",
+"checked": 1797496234.094718,
+"found": null,
+"industry": "Consumer",
+"name": "Function of Beauty"
+},
+"furtherai": {
+"batch": "Winter 2024",
+"checked": 1797496278.524812,
+"found": {
+"ats": "ashby",
+"id": "furtherai"
+},
+"industry": "B2B",
+"name": "FurtherAI"
+},
+"fuse-ai": {
+"batch": "Winter 2025",
+"checked": 1797496288.758483,
+"found": null,
+"industry": "B2B",
+"name": "Fuse AI"
+},
+"gale": {
+"batch": "Winter 2025",
+"checked": 1797496287.047638,
+"found": null,
+"industry": "B2B",
+"name": "Gale"
+},
+"garage-2": {
+"batch": "Winter 2024",
+"checked": 1797496278.524715,
+"found": null,
+"industry": "B2B",
+"name": "Garage"
+},
+"gatherhq": {
+"batch": "Fall 2026",
+"checked": 1797496338.908271,
+"found": null,
+"industry": "B2B",
+"name": "GatherHQ"
+},
+"gauge": {
+"batch": "Summer 2024",
+"checked": 1797496282.272716,
+"found": null,
+"industry": "B2B",
+"name": "Gauge"
+},
+"gecko-robotics": {
+"batch": "Winter 2016",
+"checked": 1797496234.094722,
+"found": {
+"ats": "ashby",
+"id": "gecko-robotics"
+},
+"industry": "Industrials",
+"name": "Gecko Robotics"
+},
+"gemnote": {
+"batch": "Summer 2015",
+"checked": 1797496233.678036,
+"found": null,
+"industry": "B2B",
+"name": "Gemnote"
+},
+"general-proximity": {
+"batch": "Winter 2020",
+"checked": 1797496254.498894,
+"found": null,
+"industry": "Healthcare",
+"name": "General Proximity"
+},
+"generalastro": {
+"batch": "Winter 2026",
+"checked": 1797496302.604037,
+"found": null,
+"industry": "Industrials",
+"name": "General Astronautics"
+},
+"getasap": {
+"batch": "Summer 2025",
+"checked": 1797496290.623769,
+"found": null,
+"industry": "B2B",
+"name": "GETASAP"
+},
+"getcrux": {
+"batch": "Winter 2024",
+"checked": 1797496280.731225,
+"found": null,
+"industry": "B2B",
+"name": "GetCrux"
+},
+"getdot": {
+"batch": "Summer 2021",
+"checked": 1797496267.508118,
+"found": null,
+"industry": "B2B",
+"name": "GetDot"
+},
+"ghosteye": {
+"batch": "Summer 2025",
+"checked": 1797496292.120687,
+"found": null,
+"industry": "B2B",
+"name": "GhostEye"
+},
+"giga": {
+"batch": "Summer 2023",
+"checked": 1797496275.148701,
+"found": null,
+"industry": "B2B",
+"name": "Giga"
+},
+"gigs": {
+"batch": "Winter 2021",
+"checked": 1797496265.9997382,
+"found": {
+"ats": "ashby",
+"id": "gigs"
+},
+"industry": "B2B",
+"name": "Gigs"
+},
+"ginkgo-bioworks": {
+"batch": "Summer 2014",
+"checked": 1797496233.6780212,
+"found": null,
+"industry": "Healthcare",
+"name": "Ginkgo Bioworks"
+},
+"givecampus": {
+"batch": "Summer 2015",
+"checked": 1797496233.678041,
+"found": {
+"ats": "greenhouse",
+"id": "givecampus"
+},
+"industry": "Education",
+"name": "GiveCampus"
+},
+"giveffect": {
+"batch": "Winter 2015",
+"checked": 1797496233.678029,
+"found": null,
+"industry": "B2B",
+"name": "Giveffect"
+},
+"glass-health": {
+"batch": "Winter 2023",
+"checked": 1797496271.859551,
+"found": null,
+"industry": "Healthcare",
+"name": "Glass Health"
+},
+"glen": {
+"batch": "Summer 2026",
+"checked": 1797496332.6195881,
+"found": null,
+"industry": "B2B",
+"name": "Glen"
+},
+"glimpse-2": {
+"batch": "Summer 2020",
+"checked": 1797496258.9323149,
+"found": null,
+"industry": "B2B",
+"name": "Glimpse"
+},
+"go1": {
+"batch": "Summer 2015",
+"checked": 1797496233.678045,
+"found": null,
+"industry": "B2B",
+"name": "Go1"
+},
+"goat-group": {
+"batch": "Winter 2011",
+"checked": 1797496231.822432,
+"found": null,
+"industry": "Consumer",
+"name": "GOAT Group"
+},
+"godela": {
+"batch": "Spring 2025",
+"checked": 1797496290.39262,
+"found": null,
+"industry": "B2B",
+"name": "Godela"
+},
+"gogograndparent": {
+"batch": "Summer 2016",
+"checked": 1797496236.83511,
+"found": null,
+"industry": "Consumer",
+"name": "GoGoGrandparent"
+},
+"gojiberry-ai": {
+"batch": "Spring 2026",
+"checked": 1797496323.052119,
+"found": null,
+"industry": "B2B",
+"name": "Gojiberry AI"
+},
+"goldbelly": {
+"batch": "Winter 2013",
+"checked": 1797496232.225842,
+"found": null,
+"industry": "Consumer",
+"name": "Goldbelly"
+},
+"golinks": {
+"batch": "Winter 2019",
+"checked": 1797496249.010211,
+"found": {
+"ats": "ashby",
+"id": "golinks"
+},
+"industry": "B2B",
+"name": "GoLinks"
+},
+"goodfin": {
+"batch": "Winter 2022",
+"checked": 1797496267.50823,
+"found": null,
+"industry": "Fintech",
+"name": "goodfin"
+},
+"gooseworks": {
+"batch": "Winter 2023",
+"checked": 1797496271.859568,
+"found": null,
+"industry": "B2B",
+"name": "Gooseworks"
+},
+"govdash": {
+"batch": "Winter 2022",
+"checked": 1797496267.5082471,
+"found": {
+"ats": "ashby",
+"id": "govdash"
+},
+"industry": "Government",
+"name": "GovDash"
+},
+"goveagle": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595588,
+"found": {
+"ats": "ashby",
+"id": "goveagle"
+},
+"industry": "Government",
+"name": "GovEagle"
+},
+"gradon": {
+"batch": "Fall 2026",
+"checked": 1797496332.619725,
+"found": null,
+"industry": "B2B",
+"name": "Gradon"
+},
+"great-question": {
+"batch": "Winter 2021",
+"checked": 1797496265.99969,
+"found": null,
+"industry": "B2B",
+"name": "Great Question"
+},
+"greenboard": {
+"batch": "Winter 2024",
+"checked": 1797496278.524853,
+"found": {
+"ats": "ashby",
+"id": "greenboard"
+},
+"industry": "Fintech",
+"name": "Greenboard"
+},
+"greptile": {
+"batch": "Winter 2024",
+"checked": 1797496277.4410272,
+"found": {
+"ats": "ashby",
+"id": "greptile"
+},
+"industry": "B2B",
+"name": "Greptile"
+},
+"gridware": {
+"batch": "Winter 2021",
+"checked": 1797496265.418174,
+"found": {
+"ats": "lever",
+"id": "gridware"
+},
+"industry": "Industrials",
+"name": "Gridware"
+},
+"groundcontrol": {
+"batch": "Spring 2025",
+"checked": 1797496288.8625479,
+"found": null,
+"industry": "Industrials",
+"name": "GroundControl"
+},
+"growthbook": {
+"batch": "Winter 2022",
+"checked": 1797496267.5081742,
+"found": null,
+"industry": "B2B",
+"name": "GrowthBook"
+},
+"gru-space": {
+"batch": "Winter 2026",
+"checked": 1797496291.228238,
+"found": null,
+"industry": "Industrials",
+"name": "GRU Space"
+},
+"guardian-rf": {
+"batch": "Summer 2024",
+"checked": 1797496284.474207,
+"found": null,
+"industry": "Industrials",
+"name": "Guardian RF"
+},
+"guild": {
+"batch": "Summer 2026",
+"checked": 1797496332.619411,
+"found": {
+"ats": "ashby",
+"id": "guild"
+},
+"industry": "Industrials",
+"name": "GUILD"
+},
+"gusto": {
+"batch": "Winter 2012",
+"checked": 1797496231.6278222,
+"found": {
+"ats": "greenhouse",
+"id": "gusto"
+},
+"industry": "B2B",
+"name": "Gusto"
+},
+"gym-class": {
+"batch": "Winter 2022",
+"checked": 1797496267.508192,
+"found": null,
+"industry": "Consumer",
+"name": "Gym Class"
+},
+"hackerrank": {
+"batch": "Summer 2011",
+"checked": 1797496231.627831,
+"found": {
+"ats": "greenhouse",
+"id": "hackerrank"
+},
+"industry": "B2B",
+"name": "HackerRank"
+},
+"hadrius": {
+"batch": "Winter 2023",
+"checked": 1797496271.859589,
+"found": null,
+"industry": "Fintech",
+"name": "Hadrius"
+},
+"halluminate": {
+"batch": "Summer 2025",
+"checked": 1797496290.77038,
+"found": {
+"ats": "ashby",
+"id": "halluminate"
+},
+"industry": "B2B",
+"name": "Halluminate"
+},
+"hamming-ai": {
+"batch": "Summer 2024",
+"checked": 1797496282.2724822,
+"found": null,
+"industry": "B2B",
+"name": "Hamming AI"
+},
+"handle": {
+"batch": "Winter 2019",
+"checked": 1797496249.0102358,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Handle"
+},
+"handoff": {
+"batch": "Winter 2020",
+"checked": 1797496254.4988768,
+"found": {
+"ats": "lever",
+"id": "handoff"
+},
+"industry": "Real Estate and Construction",
+"name": "Handoff"
+},
+"hapi": {
+"batch": "Winter 2021",
+"checked": 1797496262.910536,
+"found": null,
+"industry": "Fintech",
+"name": "Hapi"
+},
+"haplotype-labs": {
+"batch": "Winter 2024",
+"checked": 1797496280.731211,
+"found": null,
+"industry": "Healthcare",
+"name": "Haplotype Labs"
+},
+"happyrobot": {
+"batch": "Summer 2023",
+"checked": 1797496275.148677,
+"found": null,
+"industry": "B2B",
+"name": "HappyRobot"
+},
+"harper": {
+"batch": "Winter 2025",
+"checked": 1797496287.275357,
+"found": null,
+"industry": "Fintech",
+"name": "Harper"
+},
+"haven": {
+"batch": "Winter 2020",
+"checked": 1797496254.4988842,
+"found": {
+"ats": "greenhouse",
+"id": "haven"
+},
+"industry": "Fintech",
+"name": "Haven"
+},
+"haven-2": {
+"batch": "Winter 2023",
+"checked": 1797496271.859572,
+"found": null,
+"industry": "B2B",
+"name": "Haven"
+},
+"healia": {
+"batch": "Winter 2024",
+"checked": 1797496280.731209,
+"found": null,
+"industry": "Fintech",
+"name": "Healia"
+},
+"health-harbor": {
+"batch": "Summer 2023",
+"checked": 1797496274.958227,
+"found": null,
+"industry": "Healthcare",
+"name": "Health Harbor"
+},
+"healthkey": {
+"batch": "Winter 2025",
+"checked": 1797496287.047623,
+"found": null,
+"industry": "Healthcare",
+"name": "HealthKey"
+},
+"hedge": {
+"batch": "Spring 2026",
+"checked": 1797496316.5521438,
+"found": {
+"ats": "ashby",
+"id": "hedge"
+},
+"industry": "Fintech",
+"name": "Hedge"
+},
+"helios-intelligence": {
+"batch": "Fall 2026",
+"checked": 1797496338.908001,
+"found": null,
+"industry": "Healthcare",
+"name": "Helios Intelligence"
+},
+"helium": {
+"batch": "Summer 2024",
+"checked": 1797496284.474236,
+"found": null,
+"industry": "B2B",
+"name": "Helium"
+},
+"hellometer": {
+"batch": "Summer 2020",
+"checked": 1797496256.475699,
+"found": null,
+"industry": "B2B",
+"name": "Hellometer"
+},
+"hemut": {
+"batch": "Spring 2025",
+"checked": 1797496289.794966,
+"found": null,
+"industry": "B2B",
+"name": "Hemut"
+},
+"heron": {
+"batch": "Summer 2020",
+"checked": 1797496258.932344,
+"found": null,
+"industry": "Fintech",
+"name": "Heron"
+},
+"hestus-inc": {
+"batch": "Summer 2024",
+"checked": 1797496284.474085,
+"found": null,
+"industry": "B2B",
+"name": "Hestus, Inc."
+},
+"hillstar": {
+"batch": "Fall 2026",
+"checked": 1797496332.620072,
+"found": null,
+"industry": "Industrials",
+"name": "HillStar"
+},
+"hioperator": {
+"batch": "Summer 2016",
+"checked": 1797496236.835104,
+"found": null,
+"industry": "B2B",
+"name": "HiOperator"
+},
+"hockeystack": {
+"batch": "Summer 2023",
+"checked": 1797496273.774518,
+"found": null,
+"industry": "B2B",
+"name": "HockeyStack"
+},
+"hokali": {
+"batch": "Winter 2022",
+"checked": 1797496267.508205,
+"found": null,
+"industry": "B2B",
+"name": "HOKALI"
+},
+"homli": {
+"batch": "Summer 2022",
+"checked": 1797496268.523654,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "HOMLI"
+},
+"hop-aero": {
+"batch": "Summer 2026",
+"checked": 1797496332.62005,
+"found": null,
+"industry": "Industrials",
+"name": "Hop Aero"
+},
+"hotplate": {
+"batch": "Summer 2020",
+"checked": 1797496256.4757278,
+"found": {
+"ats": "ashby",
+"id": "hotplate"
+},
+"industry": "Consumer",
+"name": "Hotplate"
+},
+"hub-labs": {
+"batch": "Spring 2026",
+"checked": 1797496323.0519638,
+"found": null,
+"industry": "Industrials",
+"name": "Hub Labs"
+},
+"hubble": {
+"batch": "Summer 2020",
+"checked": 1797496254.498949,
+"found": null,
+"industry": "B2B",
+"name": "Lightdash"
+},
+"hud": {
+"batch": "Winter 2025",
+"checked": 1797496287.047631,
+"found": {
+"ats": "ashby",
+"id": "hud"
+},
+"industry": "B2B",
+"name": "HUD"
+},
+"human-archive": {
+"batch": "Winter 2026",
+"checked": 1797496312.3584352,
+"found": null,
+"industry": "Industrials",
+"name": "Human Archive"
+},
+"human-interest": {
+"batch": "Summer 2015",
+"checked": 1797496234.0947058,
+"found": null,
+"industry": "B2B",
+"name": "Human Interest"
+},
+"humwork": {
+"batch": "Spring 2026",
+"checked": 1797496291.2556438,
+"found": null,
+"industry": "B2B",
+"name": "Humwork"
+},
+"hype": {
+"batch": "Summer 2022",
+"checked": 1797496268.523632,
+"found": null,
+"industry": "Consumer",
+"name": "Hype"
+},
+"hyperbound": {
+"batch": "Summer 2023",
+"checked": 1797496273.774612,
+"found": {
+"ats": "ashby",
+"id": "hyperbound"
+},
+"industry": "B2B",
+"name": "Hyperbound"
+},
+"hypercubic": {
+"batch": "Fall 2025",
+"checked": 1797496296.976331,
+"found": {
+"ats": "ashby",
+"id": "hypercubic"
+},
+"industry": "B2B",
+"name": "Hypercubic"
+},
+"hyperdesk": {
+"batch": "Winter 2023",
+"checked": 1797496271.859604,
+"found": null,
+"industry": "B2B",
+"name": "Hyperdesk"
+},
+"hyperspell": {
+"batch": "Fall 2025",
+"checked": 1797496295.787932,
+"found": null,
+"industry": "B2B",
+"name": "Hyperspell"
+},
+"hypotenuse-ai": {
+"batch": "Summer 2020",
+"checked": 1797496256.475683,
+"found": null,
+"industry": "B2B",
+"name": "Hypotenuse AI"
+},
+"icarus": {
+"batch": "Fall 2025",
+"checked": 1797496301.919211,
+"found": null,
+"industry": "Industrials",
+"name": "Icarus"
+},
+"idler": {
+"batch": "Summer 2025",
+"checked": 1797496295.5760472,
+"found": {
+"ats": "ashby",
+"id": "idler"
+},
+"industry": "B2B",
+"name": "idler"
+},
+"ignition-benefits": {
+"batch": "Fall 2026",
+"checked": 1797496338.9081442,
+"found": null,
+"industry": "Fintech",
+"name": "Ignition Benefits"
+},
+"imagine-ai": {
+"batch": "Fall 2025",
+"checked": 1797496300.318023,
+"found": null,
+"industry": "B2B",
+"name": "Imagine AI"
+},
+"impact-drones": {
+"batch": "Summer 2026",
+"checked": 1797496332.6193962,
+"found": null,
+"industry": "Industrials",
+"name": "IMPACT Drones"
+},
+"imprezia": {
+"batch": "Summer 2025",
+"checked": 1797496291.255647,
+"found": null,
+"industry": "B2B",
+"name": "Imprezia"
+},
+"inbuild": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595939,
+"found": null,
+"industry": "B2B",
+"name": "inBuild"
+},
+"indemni": {
+"batch": "Winter 2024",
+"checked": 1797496281.710279,
+"found": null,
+"industry": "B2B",
+"name": "Indemni"
+},
+"inevent": {
+"batch": "Summer 2019",
+"checked": 1797496250.94382,
+"found": null,
+"industry": "B2B",
+"name": "InEvent"
+},
+"infera": {
+"batch": "Spring 2026",
+"checked": 1797496323.0521579,
+"found": null,
+"industry": "Healthcare",
+"name": "Infera"
+},
+"infinite": {
+"batch": "Winter 2025",
+"checked": 1797496288.104068,
+"found": {
+"ats": "ashby",
+"id": "infinite"
+},
+"industry": "Fintech",
+"name": "Infinite"
+},
+"infisical": {
+"batch": "Winter 2023",
+"checked": 1797496271.859522,
+"found": {
+"ats": "ashby",
+"id": "infisical"
+},
+"industry": "B2B",
+"name": "Infisical"
+},
+"inflection-space-systems": {
+"batch": "Fall 2026",
+"checked": 1797496338.907976,
+"found": null,
+"industry": "Industrials",
+"name": "Inflection Space Systems"
+},
+"influxdata": {
+"batch": "Winter 2013",
+"checked": 1797496231.955898,
+"found": {
+"ats": "ashby",
+"id": "influxdata"
+},
+"industry": "B2B",
+"name": "InfluxData"
+},
+"infracost": {
+"batch": "Winter 2021",
+"checked": 1797496265.999732,
+"found": null,
+"industry": "B2B",
+"name": "Infracost"
+},
+"inkeep": {
+"batch": "Winter 2023",
+"checked": 1797496271.859576,
+"found": {
+"ats": "ashby",
+"id": "inkeep"
+},
+"industry": "B2B",
+"name": "Inkeep"
+},
+"inlet-2": {
+"batch": "Summer 2023",
+"checked": 1797496275.1479309,
+"found": null,
+"industry": "B2B",
+"name": "Inlet"
+},
+"innate": {
+"batch": "Fall 2024",
+"checked": 1797496287.0309708,
+"found": {
+"ats": "ashby",
+"id": "innate"
+},
+"industry": "Consumer",
+"name": "Innate"
+},
+"inscribe": {
+"batch": "Summer 2018",
+"checked": 1797496247.874929,
+"found": null,
+"industry": "B2B",
+"name": "Inscribe"
+},
+"inspectify": {
+"batch": "Summer 2020",
+"checked": 1797496258.932328,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Inspectify"
+},
+"instacart": {
+"batch": "Summer 2012",
+"checked": 1797496231.825994,
+"found": {
+"ats": "greenhouse",
+"id": "instacart"
+},
+"industry": "Consumer",
+"name": "Instacart"
+},
+"instawork": {
+"batch": "Summer 2015",
+"checked": 1797496234.0947032,
+"found": {
+"ats": "greenhouse",
+"id": "instawork"
+},
+"industry": "B2B",
+"name": "Instawork"
+},
+"instrumentl": {
+"batch": "Summer 2016",
+"checked": 1797496236.109876,
+"found": null,
+"industry": "B2B",
+"name": "Instrumentl"
+},
+"intelligence-factory": {
+"batch": "Spring 2026",
+"checked": 1797496332.6192598,
+"found": null,
+"industry": "Industrials",
+"name": "Intelligence Factory"
+},
+"interfaze": {
+"batch": "Spring 2026",
+"checked": 1797496323.052007,
+"found": null,
+"industry": "B2B",
+"name": "Interfaze"
+},
+"interfere": {
+"batch": "Summer 2025",
+"checked": 1797496295.5760992,
+"found": {
+"ats": "ashby",
+"id": "interfere"
+},
+"industry": "B2B",
+"name": "Interfere"
+},
+"intryc": {
+"batch": "Summer 2024",
+"checked": 1797496284.474144,
+"found": null,
+"industry": "B2B",
+"name": "Intryc"
+},
+"invert": {
+"batch": "Winter 2022",
+"checked": 1797496267.508197,
+"found": {
+"ats": "ashby",
+"id": "invert"
+},
+"industry": "Healthcare",
+"name": "Invert"
+},
+"iomete": {
+"batch": "Winter 2022",
+"checked": 1797496267.508209,
+"found": null,
+"industry": "B2B",
+"name": "IOMETE"
+},
+"ironclad": {
+"batch": "Summer 2015",
+"checked": 1797496233.6780338,
+"found": null,
+"industry": "B2B",
+"name": "Ironclad"
+},
+"ironledger-ai": {
+"batch": "Summer 2025",
+"checked": 1797496291.905718,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "IronLedger.ai"
+},
+"isono-health": {
+"batch": "Winter 2016",
+"checked": 1797496234.09471,
+"found": null,
+"industry": "Healthcare",
+"name": "iSono Health"
+},
+"item": {
+"batch": "Fall 2025",
+"checked": 1797496305.040823,
+"found": null,
+"industry": "B2B",
+"name": "item"
+},
+"janeen": {
+"batch": "Winter 2026",
+"checked": 1797496306.417115,
+"found": null,
+"industry": "Healthcare",
+"name": "Janeen"
+},
+"jarmin": {
+"batch": "Fall 2025",
+"checked": 1797496302.604031,
+"found": null,
+"industry": "B2B",
+"name": "Jarmin"
+},
+"jeevy-fabrication": {
+"batch": "Spring 2025",
+"checked": 1797496289.648881,
+"found": null,
+"industry": "B2B",
+"name": "Jeevy Fabrication"
+},
+"jetlenses": {
+"batch": "Summer 2018",
+"checked": 1797496247.874898,
+"found": null,
+"industry": "Healthcare",
+"name": "Verse Medical"
+},
+"jiga": {
+"batch": "Winter 2021",
+"checked": 1797496265.999739,
+"found": {
+"ats": "ashby",
+"id": "jiga"
+},
+"industry": "B2B",
+"name": "Jiga"
+},
+"jinba": {
+"batch": "Winter 2026",
+"checked": 1797496311.12174,
+"found": null,
+"industry": "B2B",
+"name": "Jinba"
+},
+"jitx": {
+"batch": "Summer 2018",
+"checked": 1797496249.010081,
+"found": null,
+"industry": "Industrials",
+"name": "JITX"
+},
+"joinmarble": {
+"batch": "Summer 2026",
+"checked": 1797496332.619512,
+"found": null,
+"industry": "B2B",
+"name": "Marble"
+},
+"joy": {
+"batch": "Summer 2016",
+"checked": 1797496236.109874,
+"found": null,
+"industry": "Consumer",
+"name": "Joy"
+},
+"juicebox": {
+"batch": "Summer 2022",
+"checked": 1797496268.5236301,
+"found": {
+"ats": "ashby",
+"id": "juicebox"
+},
+"industry": "B2B",
+"name": "Juicebox"
+},
+"julius": {
+"batch": "Summer 2022",
+"checked": 1797496267.508265,
+"found": {
+"ats": "ashby",
+"id": "julius"
+},
+"industry": "B2B",
+"name": "Julius"
+},
+"junction": {
+"batch": "Winter 2020",
+"checked": 1797496254.498923,
+"found": {
+"ats": "ashby",
+"id": "junction"
+},
+"industry": "Healthcare",
+"name": "Junction"
+},
+"just-appraised": {
+"batch": "Summer 2017",
+"checked": 1797496238.635844,
+"found": null,
+"industry": "Government",
+"name": "Just Appraised"
+},
+"justai": {
+"batch": "Winter 2024",
+"checked": 1797496280.731159,
+"found": null,
+"industry": "B2B",
+"name": "JustAI"
+},
+"juxta": {
+"batch": "Summer 2025",
+"checked": 1797496295.576083,
+"found": null,
+"industry": "B2B",
+"name": "Juxta"
+},
+"kaipod-learning": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081239,
+"found": null,
+"industry": "Education",
+"name": "KaiPod Learning"
+},
+"kairox-systems": {
+"batch": "Fall 2026",
+"checked": 1797496338.908063,
+"found": null,
+"industry": "Industrials",
+"name": "Kairox Systems"
+},
+"kaizen": {
+"batch": "Spring 2025",
+"checked": 1797496289.794883,
+"found": null,
+"industry": "B2B",
+"name": "Kaizen"
+},
+"kalpa-labs": {
+"batch": "Fall 2025",
+"checked": 1797496300.318054,
+"found": null,
+"industry": "B2B",
+"name": "Kalpa Labs"
+},
+"kalshi": {
+"batch": "Winter 2019",
+"checked": 1797496249.010185,
+"found": {
+"ats": "ashby",
+"id": "kalshi"
+},
+"industry": "Fintech",
+"name": "Kalshi"
+},
+"kapa-ai": {
+"batch": "Summer 2023",
+"checked": 1797496273.774533,
+"found": null,
+"industry": "B2B",
+"name": "kapa.ai"
+},
+"karat-financial": {
+"batch": "Winter 2020",
+"checked": 1797496254.498854,
+"found": null,
+"industry": "Fintech",
+"name": "Karat Financial"
+},
+"karumi": {
+"batch": "Fall 2025",
+"checked": 1797496301.919282,
+"found": null,
+"industry": "B2B",
+"name": "Karumi"
+},
+"kastle": {
+"batch": "Summer 2024",
+"checked": 1797496282.272806,
+"found": {
+"ats": "ashby",
+"id": "kastle"
+},
+"industry": "B2B",
+"name": "Kastle"
+},
+"kelai": {
+"batch": "Spring 2026",
+"checked": 1797496323.052035,
+"found": null,
+"industry": "Fintech",
+"name": "KelAI"
+},
+"keye": {
+"batch": "Fall 2024",
+"checked": 1797496287.0308962,
+"found": null,
+"industry": "Fintech",
+"name": "Keye"
+},
+"kingdom": {
+"batch": "Summer 2020",
+"checked": 1797496256.475724,
+"found": {
+"ats": "ashby",
+"id": "kingdom"
+},
+"industry": "Healthcare",
+"name": "Kingdom"
+},
+"kino-ai": {
+"batch": "Summer 2023",
+"checked": 1797496273.7745411,
+"found": null,
+"industry": "B2B",
+"name": "Kino AI"
+},
+"kinro": {
+"batch": "Spring 2026",
+"checked": 1797496323.0519779,
+"found": null,
+"industry": "Fintech",
+"name": "Kinro"
+},
+"kivo-health": {
+"batch": "Winter 2023",
+"checked": 1797496271.859573,
+"found": {
+"ats": "ashby",
+"id": "kivo-health"
+},
+"industry": "Healthcare",
+"name": "Kivo Health"
+},
+"klaimee": {
+"batch": "Spring 2026",
+"checked": 1797496332.619252,
+"found": null,
+"industry": "Fintech",
+"name": "Klaimee"
+},
+"klavis-ai": {
+"batch": "Spring 2025",
+"checked": 1797496289.794938,
+"found": null,
+"industry": "B2B",
+"name": "Klavis AI"
+},
+"knowtex": {
+"batch": "Summer 2022",
+"checked": 1797496268.5236712,
+"found": {
+"ats": "ashby",
+"id": "knowtex"
+},
+"industry": "Healthcare",
+"name": "Knowtex"
+},
+"kobalt-labs": {
+"batch": "Summer 2023",
+"checked": 1797496274.958345,
+"found": null,
+"industry": "B2B",
+"name": "Kobalt Labs"
+},
+"kodex": {
+"batch": "Summer 2021",
+"checked": 1797496266.2399302,
+"found": {
+"ats": "ashby",
+"id": "kodex"
+},
+"industry": "B2B",
+"name": "Kodex"
+},
+"kontigo": {
+"batch": "Summer 2024",
+"checked": 1797496284.474259,
+"found": null,
+"industry": "Fintech",
+"name": "Kontigo"
+},
+"koyal": {
+"batch": "Fall 2025",
+"checked": 1797496296.9763231,
+"found": null,
+"industry": "Consumer",
+"name": "Koyal"
+},
+"lab0": {
+"batch": "Spring 2026",
+"checked": 1797496323.052107,
+"found": null,
+"industry": "B2B",
+"name": "Lab0"
+},
+"lago": {
+"batch": "Summer 2021",
+"checked": 1797496266.2399218,
+"found": null,
+"industry": "B2B",
+"name": "Lago"
+},
+"lamar-health": {
+"batch": "Winter 2021",
+"checked": 1797496265.9997282,
+"found": null,
+"industry": "Healthcare",
+"name": "Lamar Health"
+},
+"lamb-labs": {
+"batch": "Summer 2026",
+"checked": 1797496332.620024,
+"found": null,
+"industry": "B2B",
+"name": "Lamb Labs"
+},
+"laminar-com": {
+"batch": "Fall 2024",
+"checked": 1797496287.030994,
+"found": null,
+"industry": "B2B",
+"name": "Laminar"
+},
+"lance": {
+"batch": "Winter 2026",
+"checked": 1797496306.9681659,
+"found": {
+"ats": "ashby",
+"id": "lance"
+},
+"industry": "B2B",
+"name": "Lance"
+},
+"landed-2": {
+"batch": "Winter 2019",
+"checked": 1797496249.010238,
+"found": null,
+"industry": "B2B",
+"name": "Landed"
+},
+"lanesurf": {
+"batch": "Summer 2025",
+"checked": 1797496290.971117,
+"found": null,
+"industry": "B2B",
+"name": "Lanesurf"
+},
+"lapel": {
+"batch": "Spring 2025",
+"checked": 1797496289.824752,
+"found": {
+"ats": "ashby",
+"id": "lapel"
+},
+"industry": "B2B",
+"name": "Lapel"
+},
+"latent": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595421,
+"found": {
+"ats": "ashby",
+"id": "latent"
+},
+"industry": "Healthcare",
+"name": "Latent"
+},
+"lato": {
+"batch": "Summer 2026",
+"checked": 1797496332.619808,
+"found": null,
+"industry": "B2B",
+"name": "LATO"
+},
+"latted": {
+"batch": "Winter 2024",
+"checked": 1797496280.731216,
+"found": null,
+"industry": "B2B",
+"name": "Latted"
+},
+"lattice": {
+"batch": "Winter 2016",
+"checked": 1797496234.094707,
+"found": {
+"ats": "greenhouse",
+"id": "lattice"
+},
+"industry": "B2B",
+"name": "Lattice"
+},
+"laurence": {
+"batch": "Winter 2026",
+"checked": 1797496311.121683,
+"found": null,
+"industry": "B2B",
+"name": "Laurence"
+},
+"layers": {
+"batch": "Fall 2025",
+"checked": 1797496302.8652449,
+"found": null,
+"industry": "Healthcare",
+"name": "Layers"
+},
+"layerup": {
+"batch": "Summer 2022",
+"checked": 1797496267.5082612,
+"found": null,
+"industry": "B2B",
+"name": "Layerup"
+},
+"laylo": {
+"batch": "Summer 2020",
+"checked": 1797496258.9322891,
+"found": null,
+"industry": "B2B",
+"name": "Laylo"
+},
+"ledger-investing": {
+"batch": "Winter 2017",
+"checked": 1797496236.835127,
+"found": null,
+"industry": "Fintech",
+"name": "Ledger Investing"
+},
+"leena-ai": {
+"batch": "Summer 2018",
+"checked": 1797496249.010155,
+"found": null,
+"industry": "B2B",
+"name": "Leena AI"
+},
+"legalist": {
+"batch": "Summer 2016",
+"checked": 1797496236.835101,
+"found": {
+"ats": "greenhouse",
+"id": "legalist"
+},
+"industry": "Fintech",
+"name": "Legalist"
+},
+"legion-health": {
+"batch": "Summer 2021",
+"checked": 1797496266.239907,
+"found": null,
+"industry": "Healthcare",
+"name": "Legion Health"
+},
+"lemonlime": {
+"batch": "Summer 2026",
+"checked": 1797496332.6193879,
+"found": null,
+"industry": "B2B",
+"name": "LemonLime"
+},
+"letter-ai": {
+"batch": "Summer 2023",
+"checked": 1797496274.958335,
+"found": null,
+"industry": "B2B",
+"name": "Letter AI"
+},
+"letterdrop": {
+"batch": "Winter 2020",
+"checked": 1797496254.498871,
+"found": null,
+"industry": "B2B",
+"name": "Letterdrop"
+},
+"lfcarry": {
+"batch": "Winter 2020",
+"checked": 1797496254.498942,
+"found": null,
+"industry": "Consumer",
+"name": "LFcarry"
+},
+"lightberry": {
+"batch": "Fall 2025",
+"checked": 1797496303.221351,
+"found": null,
+"industry": "Industrials",
+"name": "Lightberry"
+},
+"lighthouz-ai": {
+"batch": "Summer 2024",
+"checked": 1797496282.272732,
+"found": null,
+"industry": "B2B",
+"name": "Lighthouz AI"
+},
+"lightsprint": {
+"batch": "Spring 2026",
+"checked": 1797496317.971037,
+"found": null,
+"industry": "B2B",
+"name": "LightSprint"
+},
+"limrun": {
+"batch": "Spring 2026",
+"checked": 1797496323.051971,
+"found": null,
+"industry": "B2B",
+"name": "Limrun"
+},
+"lineleap": {
+"batch": "Summer 2019",
+"checked": 1797496250.943806,
+"found": null,
+"industry": "Consumer",
+"name": "LineLeap"
+},
+"liquid-compute": {
+"batch": "Winter 2025",
+"checked": 1797496287.0476449,
+"found": null,
+"industry": "Fintech",
+"name": "Liquid Compute"
+},
+"litellm": {
+"batch": "Winter 2023",
+"checked": 1797496273.774463,
+"found": {
+"ats": "ashby",
+"id": "litellm"
+},
+"industry": "B2B",
+"name": "LiteLLM"
+},
+"litmus-hiring": {
+"batch": "Summer 2026",
+"checked": 1797496316.552108,
+"found": null,
+"industry": "B2B",
+"name": "Litmus"
+},
+"liveflow": {
+"batch": "Winter 2021",
+"checked": 1797496265.999687,
+"found": {
+"ats": "ashby",
+"id": "liveflow"
+},
+"industry": "B2B",
+"name": "LiveFlow"
+},
+"living-carbon": {
+"batch": "Winter 2020",
+"checked": 1797496254.4989371,
+"found": null,
+"industry": "Industrials",
+"name": "Living Carbon"
+},
+"lob": {
+"batch": "Summer 2013",
+"checked": 1797496232.34698,
+"found": {
+"ats": "greenhouse",
+"id": "lob"
+},
+"industry": "B2B",
+"name": "Lob"
+},
+"locata": {
+"batch": "Summer 2025",
+"checked": 1797496295.576066,
+"found": null,
+"industry": "Healthcare",
+"name": "Locata"
+},
+"locke": {
+"batch": "Summer 2026",
+"checked": 1797496332.620065,
+"found": null,
+"industry": "B2B",
+"name": "Locke"
+},
+"logical": {
+"batch": "Fall 2025",
+"checked": 1797496299.045005,
+"found": null,
+"industry": "B2B",
+"name": "Logical"
+},
+"loombotic": {
+"batch": "Fall 2024",
+"checked": 1797496287.0473,
+"found": null,
+"industry": "Industrials",
+"name": "Loombotic"
+},
+"loopfour": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595572,
+"found": null,
+"industry": "Fintech",
+"name": "loopfour"
+},
+"lootrush": {
+"batch": "Summer 2021",
+"checked": 1797496267.508115,
+"found": null,
+"industry": "Fintech",
+"name": "LootRush"
+},
+"luca-iq": {
+"batch": "Summer 2026",
+"checked": 1797496332.6198568,
+"found": null,
+"industry": "B2B",
+"name": "Luca IQ"
+},
+"lucid": {
+"batch": "Winter 2025",
+"checked": 1797496287.0476422,
+"found": null,
+"industry": "Consumer",
+"name": "Lucid"
+},
+"lugg": {
+"batch": "Summer 2015",
+"checked": 1797496233.6780329,
+"found": null,
+"industry": "Consumer",
+"name": "Lugg"
+},
+"lumari": {
+"batch": "Spring 2025",
+"checked": 1797496290.167845,
+"found": null,
+"industry": "B2B",
+"name": "Lumari"
+},
+"luminai": {
+"batch": "Summer 2020",
+"checked": 1797496254.498945,
+"found": {
+"ats": "ashby",
+"id": "luminai"
+},
+"industry": "B2B",
+"name": "Luminai"
+},
+"luminal": {
+"batch": "Summer 2025",
+"checked": 1797496295.576146,
+"found": {
+"ats": "ashby",
+"id": "luminal"
+},
+"industry": "B2B",
+"name": "Luminal"
+},
+"lunajoy-health": {
+"batch": "Winter 2022",
+"checked": 1797496267.508225,
+"found": null,
+"industry": "Healthcare",
+"name": "LunaJoy Health"
+},
+"luthor": {
+"batch": "Fall 2024",
+"checked": 1797496287.030907,
+"found": null,
+"industry": "B2B",
+"name": "Luthor"
+},
+"mach9": {
+"batch": "Summer 2021",
+"checked": 1797496267.508138,
+"found": {
+"ats": "ashby",
+"id": "mach9"
+},
+"industry": "B2B",
+"name": "Mach9"
+},
+"madethis": {
+"batch": "Fall 2025",
+"checked": 1797496302.604043,
+"found": null,
+"industry": "B2B",
+"name": "MadeThis"
+},
+"magic": {
+"batch": "Winter 2015",
+"checked": 1797496233.678025,
+"found": {
+"ats": "ashby",
+"id": "magic"
+},
+"industry": "B2B",
+"name": "Magic"
+},
+"magic-patterns": {
+"batch": "Winter 2023",
+"checked": 1797496271.859534,
+"found": null,
+"industry": "B2B",
+"name": "Magic Patterns"
+},
+"magnetic": {
+"batch": "Summer 2025",
+"checked": 1797496295.576094,
+"found": null,
+"industry": "B2B",
+"name": "Magnetic"
+},
+"maintouch": {
+"batch": "Summer 2023",
+"checked": 1797496274.958282,
+"found": null,
+"industry": "B2B",
+"name": "Maintouch"
+},
+"mangodesk": {
+"batch": "Summer 2025",
+"checked": 1797496290.770373,
+"found": {
+"ats": "ashby",
+"id": "mangodesk"
+},
+"industry": "B2B",
+"name": "MangoDesk"
+},
+"manicule": {
+"batch": "Spring 2026",
+"checked": 1797496332.6192262,
+"found": null,
+"industry": "B2B",
+"name": "Manicule"
+},
+"mantle-machines": {
+"batch": "Fall 2026",
+"checked": 1797496338.90826,
+"found": null,
+"industry": "Industrials",
+"name": "Mantle Machines"
+},
+"manufact": {
+"batch": "Summer 2025",
+"checked": 1797496292.120727,
+"found": null,
+"industry": "B2B",
+"name": "Manufact"
+},
+"manufacturingintelligence": {
+"batch": "Summer 2026",
+"checked": 1797496332.6193259,
+"found": null,
+"industry": "Industrials",
+"name": "HERA"
+},
+"marengo": {
+"batch": "Summer 2026",
+"checked": 1797496332.619898,
+"found": null,
+"industry": "Industrials",
+"name": "Marengo"
+},
+"margin": {
+"batch": "Summer 2023",
+"checked": 1797496274.9582589,
+"found": null,
+"industry": "B2B",
+"name": "Margin"
+},
+"maritime-fusion": {
+"batch": "Winter 2025",
+"checked": 1797496287.047456,
+"found": null,
+"industry": "Industrials",
+"name": "Maritime Fusion"
+},
+"mashgin": {
+"batch": "Winter 2015",
+"checked": 1797496233.6780312,
+"found": {
+"ats": "lever",
+"id": "mashgin"
+},
+"industry": "B2B",
+"name": "Mashgin"
+},
+"mason": {
+"batch": "Winter 2016",
+"checked": 1797496234.094712,
+"found": null,
+"industry": "B2B",
+"name": "Mason"
+},
+"matter": {
+"batch": "Summer 2020",
+"checked": 1797496258.93235,
+"found": null,
+"industry": "Consumer",
+"name": "Matter"
+},
+"maven-bio": {
+"batch": "Summer 2023",
+"checked": 1797496274.958299,
+"found": null,
+"industry": "B2B",
+"name": "Maven Bio"
+},
+"may-mobility": {
+"batch": "Summer 2017",
+"checked": 1797496238.6358411,
+"found": null,
+"industry": "Industrials",
+"name": "May Mobility"
+},
+"maywood": {
+"batch": "Winter 2026",
+"checked": 1797496312.168639,
+"found": null,
+"industry": "Fintech",
+"name": "Maywood"
+},
+"mbodi-ai": {
+"batch": "Spring 2025",
+"checked": 1797496289.6488252,
+"found": null,
+"industry": "Industrials",
+"name": "Mbodi AI"
+},
+"mdalgorithms-inc": {
+"batch": "Winter 2017",
+"checked": 1797496236.835126,
+"found": null,
+"industry": "Healthcare",
+"name": "MDalgorithms Inc."
+},
+"mdhub": {
+"batch": "Summer 2024",
+"checked": 1797496282.2725031,
+"found": null,
+"industry": "Healthcare",
+"name": "mdhub"
+},
+"measured": {
+"batch": "Winter 2021",
+"checked": 1797496265.999686,
+"found": null,
+"industry": "Healthcare",
+"name": "Measured"
+},
+"mederva": {
+"batch": "Winter 2022",
+"checked": 1797496267.508172,
+"found": null,
+"industry": "Healthcare",
+"name": "Mederva"
+},
+"mednet": {
+"batch": "Winter 2017",
+"checked": 1797496236.8351328,
+"found": {
+"ats": "ashby",
+"id": "mednet"
+},
+"industry": "Healthcare",
+"name": "Mednet"
+},
+"medplum": {
+"batch": "Summer 2022",
+"checked": 1797496267.508258,
+"found": null,
+"industry": "Healthcare",
+"name": "Medplum"
+},
+"merlin-ai": {
+"batch": "Summer 2024",
+"checked": 1797496284.4743779,
+"found": null,
+"industry": "B2B",
+"name": "Merlin AI"
+},
+"meru-health": {
+"batch": "Summer 2018",
+"checked": 1797496249.010101,
+"found": null,
+"industry": "Healthcare",
+"name": "Meru Health"
+},
+"metal": {
+"batch": "Winter 2023",
+"checked": 1797496273.774399,
+"found": {
+"ats": "ashby",
+"id": "metal"
+},
+"industry": "B2B",
+"name": "Metal"
+},
+"metalware": {
+"batch": "Summer 2023",
+"checked": 1797496274.9583051,
+"found": null,
+"industry": "B2B",
+"name": "Metalware"
+},
+"method-financial": {
+"batch": "Summer 2019",
+"checked": 1797496249.1252139,
+"found": null,
+"industry": "Fintech",
+"name": "Method Financial"
+},
+"meticulate": {
+"batch": "Winter 2024",
+"checked": 1797496279.195284,
+"found": null,
+"industry": "B2B",
+"name": "Meticulate"
+},
+"metorial": {
+"batch": "Fall 2025",
+"checked": 1797496300.853677,
+"found": null,
+"industry": "B2B",
+"name": "Metorial"
+},
+"metriport": {
+"batch": "Summer 2022",
+"checked": 1797496268.523647,
+"found": {
+"ats": "ashby",
+"id": "metriport"
+},
+"industry": "Healthcare",
+"name": "Metriport"
+},
+"middesk": {
+"batch": "Winter 2019",
+"checked": 1797496249.010209,
+"found": {
+"ats": "ashby",
+"id": "middesk"
+},
+"industry": "B2B",
+"name": "Middesk"
+},
+"middleware": {
+"batch": "Winter 2023",
+"checked": 1797496271.859524,
+"found": null,
+"industry": "B2B",
+"name": "Middleware"
+},
+"million": {
+"batch": "Winter 2024",
+"checked": 1797496280.7312279,
+"found": null,
+"industry": "B2B",
+"name": "Million"
+},
+"mindfort": {
+"batch": "Spring 2025",
+"checked": 1797496289.882394,
+"found": null,
+"industry": "B2B",
+"name": "MindFort"
+},
+"mineflow": {
+"batch": "Summer 2024",
+"checked": 1797496284.474178,
+"found": null,
+"industry": "Industrials",
+"name": "Mineflow"
+},
+"minicor": {
+"batch": "Spring 2026",
+"checked": 1797496323.052168,
+"found": null,
+"industry": "B2B",
+"name": "Minicor"
+},
+"mino-games": {
+"batch": "Winter 2011",
+"checked": 1797496231.693768,
+"found": null,
+"industry": "Consumer",
+"name": "Mino Games"
+},
+"mintlify": {
+"batch": "Winter 2022",
+"checked": 1797496267.50821,
+"found": {
+"ats": "ashby",
+"id": "mintlify"
+},
+"industry": "B2B",
+"name": "Mintlify"
+},
+"miracle": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595269,
+"found": null,
+"industry": "Healthcare",
+"name": "Miracle"
+},
+"miso-labs": {
+"batch": "Spring 2026",
+"checked": 1797496295.576014,
+"found": null,
+"industry": "B2B",
+"name": "Miso Labs"
+},
+"misprint": {
+"batch": "Winter 2025",
+"checked": 1797496288.758493,
+"found": null,
+"industry": "Consumer",
+"name": "Misprint"
+},
+"mixrank": {
+"batch": "Summer 2011",
+"checked": 1797496231.627839,
+"found": null,
+"industry": "B2B",
+"name": "MixRank"
+},
+"miyagi-labs": {
+"batch": "Winter 2025",
+"checked": 1797496288.758466,
+"found": null,
+"industry": "Education",
+"name": "Miyagi Labs"
+},
+"mobius-materials": {
+"batch": "Summer 2020",
+"checked": 1797496258.932309,
+"found": null,
+"industry": "Industrials",
+"name": "Mobius Materials"
+},
+"mochacare": {
+"batch": "Winter 2026",
+"checked": 1797496315.319944,
+"found": null,
+"industry": "B2B",
+"name": "MochaCare"
+},
+"mochi": {
+"batch": "Summer 2026",
+"checked": 1797496332.619473,
+"found": null,
+"industry": "Consumer",
+"name": "Mochi"
+},
+"modern-health": {
+"batch": "Winter 2018",
+"checked": 1797496238.635853,
+"found": null,
+"industry": "Healthcare",
+"name": "Modern Health"
+},
+"modern-treasury": {
+"batch": "Summer 2018",
+"checked": 1797496247.8748958,
+"found": null,
+"industry": "B2B",
+"name": "Modern Treasury"
+},
+"momentic": {
+"batch": "Winter 2024",
+"checked": 1797496277.4418392,
+"found": {
+"ats": "ashby",
+"id": "momentic"
+},
+"industry": "B2B",
+"name": "Momentic"
+},
+"monumint": {
+"batch": "Winter 2024",
+"checked": 1797496280.7308202,
+"found": null,
+"industry": "B2B",
+"name": "Monumint"
+},
+"moonset-health": {
+"batch": "Fall 2024",
+"checked": 1797496284.474411,
+"found": null,
+"industry": "B2B",
+"name": "Moonset Health"
+},
+"morphoai": {
+"batch": "Spring 2025",
+"checked": 1797496289.7949498,
+"found": null,
+"industry": "Industrials",
+"name": "MorphoAI"
+},
+"mosaic-2": {
+"batch": "Winter 2025",
+"checked": 1797496287.047606,
+"found": null,
+"industry": "Consumer",
+"name": "Mosaic"
+},
+"mspilot": {
+"batch": "Fall 2025",
+"checked": 1797496267.508249,
+"found": null,
+"industry": "B2B",
+"name": "MSPilot"
+},
+"multifactor": {
+"batch": "Fall 2025",
+"checked": 1797496299.044987,
+"found": null,
+"industry": "B2B",
+"name": "Multifactor"
+},
+"multiplier": {
+"batch": "Spring 2026",
+"checked": 1797496317.9222531,
+"found": null,
+"industry": "B2B",
+"name": "Multiplier"
+},
+"multiply-labs": {
+"batch": "Summer 2016",
+"checked": 1797496236.1098828,
+"found": null,
+"industry": "Industrials",
+"name": "Multiply Labs"
+},
+"mutiny": {
+"batch": "Summer 2018",
+"checked": 1797496249.010144,
+"found": {
+"ats": "ashby",
+"id": "mutiny"
+},
+"industry": "B2B",
+"name": "Mutiny"
+},
+"nabis": {
+"batch": "Winter 2019",
+"checked": 1797496249.010226,
+"found": {
+"ats": "greenhouse",
+"id": "nabis"
+},
+"industry": "B2B",
+"name": "Nabis"
+},
+"naive": {
+"batch": "Spring 2025",
+"checked": 1797496289.824735,
+"found": null,
+"industry": "B2B",
+"name": "Na\u00efve"
+},
+"nango": {
+"batch": "Winter 2023",
+"checked": 1797496271.859545,
+"found": {
+"ats": "ashby",
+"id": "nango"
+},
+"industry": "B2B",
+"name": "Nango"
+},
+"nanonets": {
+"batch": "Winter 2017",
+"checked": 1797496236.835138,
+"found": null,
+"industry": "B2B",
+"name": "NanoNets"
+},
+"nash": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081651,
+"found": {
+"ats": "ashby",
+"id": "nash"
+},
+"industry": "B2B",
+"name": "Nash"
+},
+"nautilus": {
+"batch": "Summer 2025",
+"checked": 1797496295.576053,
+"found": null,
+"industry": "B2B",
+"name": "Nautilus"
+},
+"navier-ai": {
+"batch": "Winter 2024",
+"checked": 1797496277.441001,
+"found": null,
+"industry": "Industrials",
+"name": "Navier AI"
+},
+"nectar": {
+"batch": "Summer 2023",
+"checked": 1797496273.774579,
+"found": {
+"ats": "ashby",
+"id": "nectar"
+},
+"industry": "Industrials",
+"name": "Nectar"
+},
+"nessie": {
+"batch": "Fall 2025",
+"checked": 1797496296.97634,
+"found": null,
+"industry": "B2B",
+"name": "Nessie"
+},
+"nest-genomics": {
+"batch": "Winter 2022",
+"checked": 1797496267.50819,
+"found": null,
+"industry": "Healthcare",
+"name": "Nest Genomics"
+},
+"nestor": {
+"batch": "Summer 2018",
+"checked": 1797496249.010139,
+"found": null,
+"industry": "B2B",
+"name": "Nestor"
+},
+"netomi": {
+"batch": "Winter 2016",
+"checked": 1797496234.0947158,
+"found": {
+"ats": "lever",
+"id": "netomi"
+},
+"industry": "B2B",
+"name": "Netomi"
+},
+"networkocean": {
+"batch": "Summer 2024",
+"checked": 1797496282.272662,
+"found": null,
+"industry": "Industrials",
+"name": "NetworkOcean"
+},
+"neuromorphic": {
+"batch": "Summer 2026",
+"checked": 1797496332.6198158,
+"found": null,
+"industry": "Industrials",
+"name": "Neuromorphic"
+},
+"new-story": {
+"batch": "Summer 2015",
+"checked": 1797496233.678035,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "New Story"
+},
+"newton": {
+"batch": "Winter 2024",
+"checked": 1797496278.524687,
+"found": {
+"ats": "lever",
+"id": "newton"
+},
+"industry": "B2B",
+"name": "Newton"
+},
+"nextera-robotics-didgeai": {
+"batch": "Summer 2020",
+"checked": 1797496256.4757,
+"found": null,
+"industry": "Industrials",
+"name": "Nextera Robotics | DIDGE.ai"
+},
+"nimble": {
+"batch": "Summer 2017",
+"checked": 1797496238.63583,
+"found": null,
+"industry": "Education",
+"name": "Nimble"
+},
+"nine-fives": {
+"batch": "Spring 2026",
+"checked": 1797496323.051838,
+"found": null,
+"industry": "Industrials",
+"name": "Nine Fives"
+},
+"nira-energy": {
+"batch": "Winter 2022",
+"checked": 1797496267.508081,
+"found": null,
+"industry": "Industrials",
+"name": "Nira Energy"
+},
+"nitrode": {
+"batch": "Winter 2025",
+"checked": 1797496287.047662,
+"found": null,
+"industry": "B2B",
+"name": "Nitrode"
+},
+"nixo": {
+"batch": "Summer 2025",
+"checked": 1797496289.794904,
+"found": null,
+"industry": "B2B",
+"name": "Nixo"
+},
+"noril1": {
+"batch": "Summer 2026",
+"checked": 1797496332.6197062,
+"found": null,
+"industry": "Industrials",
+"name": "Nori"
+},
+"noso-labs": {
+"batch": "Summer 2025",
+"checked": 1797496295.576111,
+"found": null,
+"industry": "Industrials",
+"name": "NOSO LABS"
+},
+"notabene": {
+"batch": "Summer 2020",
+"checked": 1797496256.475723,
+"found": {
+"ats": "ashby",
+"id": "notabene"
+},
+"industry": "B2B",
+"name": "Notabene"
+},
+"notable-labs": {
+"batch": "Winter 2015",
+"checked": 1797496233.678022,
+"found": null,
+"industry": "Healthcare",
+"name": "Notable Labs"
+},
+"nourish": {
+"batch": "Winter 2021",
+"checked": 1797496262.910549,
+"found": null,
+"industry": "Healthcare",
+"name": "Nourish"
+},
+"nova-credit": {
+"batch": "Summer 2016",
+"checked": 1797496236.109878,
+"found": null,
+"industry": "Fintech",
+"name": "Nova Credit"
+},
+"novaflow": {
+"batch": "Summer 2025",
+"checked": 1797496292.1207218,
+"found": null,
+"industry": "Healthcare",
+"name": "Novaflow"
+},
+"novelcare": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595378,
+"found": null,
+"industry": "Healthcare",
+"name": "Novelcare"
+},
+"novig": {
+"batch": "Summer 2022",
+"checked": 1797496267.508275,
+"found": {
+"ats": "ashby",
+"id": "novig"
+},
+"industry": "Consumer",
+"name": "Novig"
+},
+"novoflow": {
+"batch": "Spring 2025",
+"checked": 1797496289.794899,
+"found": null,
+"industry": "Healthcare",
+"name": "Novoflow"
+},
+"nowadays": {
+"batch": "Summer 2023",
+"checked": 1797496275.148708,
+"found": {
+"ats": "ashby",
+"id": "nowadays"
+},
+"industry": "B2B",
+"name": "Nowadays"
+},
+"nox-metals": {
+"batch": "Summer 2025",
+"checked": 1797496295.576164,
+"found": {
+"ats": "ashby",
+"id": "nox-metals"
+},
+"industry": "Industrials",
+"name": "Nox Metals"
+},
+"nozomio": {
+"batch": "Summer 2025",
+"checked": 1797496292.1207,
+"found": null,
+"industry": "Consumer",
+"name": "Nozomio"
+},
+"numen": {
+"batch": "Summer 2023",
+"checked": 1797496274.958278,
+"found": null,
+"industry": "Healthcare",
+"name": "Numen"
+},
+"numeral": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595462,
+"found": {
+"ats": "ashby",
+"id": "numeral"
+},
+"industry": "B2B",
+"name": "Numeral"
+},
+"octapulse": {
+"batch": "Winter 2026",
+"checked": 1797496309.5269608,
+"found": null,
+"industry": "Industrials",
+"name": "OctaPulse"
+},
+"ocular-ai": {
+"batch": "Winter 2024",
+"checked": 1797496280.73119,
+"found": null,
+"industry": "B2B",
+"name": "Ocular AI"
+},
+"odeko": {
+"batch": "Summer 2019",
+"checked": 1797496249.1252239,
+"found": {
+"ats": "greenhouse",
+"id": "odeko"
+},
+"industry": "B2B",
+"name": "Odeko"
+},
+"odys-aviation": {
+"batch": "Summer 2021",
+"checked": 1797496266.239908,
+"found": {
+"ats": "ashby",
+"id": "odys-aviation"
+},
+"industry": "Industrials",
+"name": "Odys Aviation"
+},
+"offdeal": {
+"batch": "Winter 2024",
+"checked": 1797496280.731144,
+"found": {
+"ats": "ashby",
+"id": "offdeal"
+},
+"industry": "B2B",
+"name": "OffDeal"
+},
+"offstream": {
+"batch": "Summer 2024",
+"checked": 1797496282.27268,
+"found": null,
+"industry": "B2B",
+"name": "Offstream"
+},
+"ohm-2": {
+"batch": "Winter 2023",
+"checked": 1797496271.859549,
+"found": null,
+"industry": "Industrials",
+"name": "Ohm"
+},
+"okteto": {
+"batch": "Winter 2019",
+"checked": 1797496249.01023,
+"found": null,
+"industry": "B2B",
+"name": "Okteto"
+},
+"olympus-auto": {
+"batch": "Winter 2022",
+"checked": 1797496267.508245,
+"found": null,
+"industry": "Industrials",
+"name": "Olympus Auto"
+},
+"omnistrate": {
+"batch": "Winter 2023",
+"checked": 1797496271.859555,
+"found": null,
+"industry": "B2B",
+"name": "Omnistrate"
+},
+"oncactus": {
+"batch": "Spring 2025",
+"checked": 1797496290.272616,
+"found": null,
+"industry": "B2B",
+"name": "Cactus"
+},
+"one-robot": {
+"batch": "Winter 2026",
+"checked": 1797496305.986409,
+"found": null,
+"industry": "Industrials",
+"name": "One Robot"
+},
+"onechronos": {
+"batch": "Summer 2016",
+"checked": 1797496236.10988,
+"found": {
+"ats": "ashby",
+"id": "onechronos"
+},
+"industry": "Fintech",
+"name": "OneChronos"
+},
+"oneschema": {
+"batch": "Summer 2021",
+"checked": 1797496267.508119,
+"found": {
+"ats": "ashby",
+"id": "oneschema"
+},
+"industry": "B2B",
+"name": "OneSchema"
+},
+"onesignal": {
+"batch": "Summer 2011",
+"checked": 1797496231.6278331,
+"found": null,
+"industry": "B2B",
+"name": "OneSignal"
+},
+"onestop": {
+"batch": "Summer 2025",
+"checked": 1797496291.9057379,
+"found": null,
+"industry": "Consumer",
+"name": "OneStop"
+},
+"onlook": {
+"batch": "Winter 2025",
+"checked": 1797496284.4743931,
+"found": null,
+"industry": "B2B",
+"name": "Onlook"
+},
+"opalite-health": {
+"batch": "Winter 2026",
+"checked": 1797496311.121664,
+"found": null,
+"industry": "Healthcare",
+"name": "Opalite Health"
+},
+"openbenchmarks": {
+"batch": "Fall 2024",
+"checked": 1797496284.47442,
+"found": null,
+"industry": "B2B",
+"name": "Openbenchmarks"
+},
+"opencall": {
+"batch": "Winter 2024",
+"checked": 1797496280.731149,
+"found": {
+"ats": "ashby",
+"id": "opencall"
+},
+"industry": "B2B",
+"name": "Opencall"
+},
+"openmart": {
+"batch": "Winter 2024",
+"checked": 1797496280.731173,
+"found": null,
+"industry": "B2B",
+"name": "Openmart"
+},
+"openspec": {
+"batch": "Winter 2026",
+"checked": 1797496309.271716,
+"found": null,
+"industry": "B2B",
+"name": "OpenSpec"
+},
+"openunit": {
+"batch": "Winter 2020",
+"checked": 1797496254.498875,
+"found": null,
+"industry": "B2B",
+"name": "OpenUnit"
+},
+"openwork": {
+"batch": "Spring 2026",
+"checked": 1797496332.619068,
+"found": {
+"ats": "greenhouse",
+"id": "openwork"
+},
+"industry": "B2B",
+"name": "OpenWork"
+},
+"operon": {
+"batch": "Winter 2027",
+"checked": 1797496332.6199172,
+"found": null,
+"industry": "Industrials",
+"name": "Operon"
+},
+"ophelia": {
+"batch": "Winter 2020",
+"checked": 1797496254.4988701,
+"found": {
+"ats": "greenhouse",
+"id": "ophelia"
+},
+"industry": "Healthcare",
+"name": "Ophelia"
+},
+"orange-slice": {
+"batch": "Summer 2025",
+"checked": 1797496291.228255,
+"found": null,
+"industry": "B2B",
+"name": "Orange Slice"
+},
+"orangewood-labs": {
+"batch": "Winter 2018",
+"checked": 1797496247.874859,
+"found": null,
+"industry": "Industrials",
+"name": "Orangewood Labs"
+},
+"orbital-operations": {
+"batch": "Winter 2025",
+"checked": 1797496288.10406,
+"found": null,
+"industry": "Industrials",
+"name": "Orbital Operations"
+},
+"orca-aerospace": {
+"batch": "Fall 2026",
+"checked": 1797496338.90809,
+"found": null,
+"industry": "Industrials",
+"name": "Orca Aerospace"
+},
+"orchid": {
+"batch": "Winter 2023",
+"checked": 1797496271.859581,
+"found": null,
+"industry": "Healthcare",
+"name": "Orchid"
+},
+"origin-bio": {
+"batch": "Winter 2026",
+"checked": 1797496305.9863849,
+"found": null,
+"industry": "Healthcare",
+"name": "Origin"
+},
+"orthogonal": {
+"batch": "Winter 2026",
+"checked": 1797496309.527004,
+"found": null,
+"industry": "B2B",
+"name": "Orthogonal"
+},
+"os3": {
+"batch": "Summer 2026",
+"checked": 1797496295.576034,
+"found": null,
+"industry": "Industrials",
+"name": "OS3"
+},
+"osmosis": {
+"batch": "Winter 2025",
+"checked": 1797496287.047613,
+"found": {
+"ats": "greenhouse",
+"id": "osmosis"
+},
+"industry": "B2B",
+"name": "Osmosis"
+},
+"outerport": {
+"batch": "Summer 2024",
+"checked": 1797496284.474388,
+"found": null,
+"industry": "B2B",
+"name": "Outerport"
+},
+"output-labs": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081542,
+"found": null,
+"industry": "Healthcare",
+"name": "Output Labs"
+},
+"outset": {
+"batch": "Summer 2023",
+"checked": 1797496274.9582112,
+"found": {
+"ats": "ashby",
+"id": "outset"
+},
+"industry": "B2B",
+"name": "Outset"
+},
+"overlap": {
+"batch": "Summer 2024",
+"checked": 1797496284.474369,
+"found": null,
+"industry": "B2B",
+"name": "Overlap"
+},
+"overview": {
+"batch": "Winter 2019",
+"checked": 1797496249.010169,
+"found": {
+"ats": "ashby",
+"id": "overview"
+},
+"industry": "Industrials",
+"name": "Overview"
+},
+"oway": {
+"batch": "Summer 2024",
+"checked": 1797496284.474325,
+"found": null,
+"industry": "B2B",
+"name": "Oway"
+},
+"owny": {
+"batch": "Summer 2018",
+"checked": 1797496247.8748841,
+"found": null,
+"industry": "Fintech",
+"name": "OWNY"
+},
+"oxus": {
+"batch": "Winter 2026",
+"checked": 1797496300.318008,
+"found": null,
+"industry": "B2B",
+"name": "Oxus"
+},
+"oxygen": {
+"batch": "Summer 2018",
+"checked": 1797496249.0101628,
+"found": null,
+"industry": "Fintech",
+"name": "Oxygen"
+},
+"paces": {
+"batch": "Summer 2022",
+"checked": 1797496267.5082629,
+"found": null,
+"industry": "Industrials",
+"name": "Paces"
+},
+"padlet": {
+"batch": "Winter 2013",
+"checked": 1797496231.825996,
+"found": {
+"ats": "ashby",
+"id": "padlet"
+},
+"industry": "B2B",
+"name": "Padlet"
+},
+"pair-ai": {
+"batch": "Winter 2023",
+"checked": 1797496271.859547,
+"found": null,
+"industry": "Consumer",
+"name": "Pair AI"
+},
+"pair-team": {
+"batch": "Summer 2019",
+"checked": 1797496249.125234,
+"found": null,
+"industry": "Healthcare",
+"name": "Pair Team"
+},
+"panels": {
+"batch": "Summer 2025",
+"checked": 1797496291.2556381,
+"found": null,
+"industry": "B2B",
+"name": "Panels"
+},
+"pangea-app": {
+"batch": "Winter 2021",
+"checked": 1797496265.999679,
+"found": null,
+"industry": "B2B",
+"name": "Pangea.app"
+},
+"pangolin": {
+"batch": "Summer 2025",
+"checked": 1797496291.2859871,
+"found": null,
+"industry": "B2B",
+"name": "Pangolin"
+},
+"parabolic-bio": {
+"batch": "Winter 2024",
+"checked": 1797496280.731115,
+"found": null,
+"industry": "Healthcare",
+"name": "Parabolic Bio"
+},
+"paradev": {
+"batch": "Spring 2026",
+"checked": 1797496313.206353,
+"found": null,
+"industry": "B2B",
+"name": "Paradev (formerly Superset)"
+},
+"paradigm": {
+"batch": "Winter 2024",
+"checked": 1797496278.524788,
+"found": {
+"ats": "ashby",
+"id": "paradigm"
+},
+"industry": "B2B",
+"name": "Paradigm"
+},
+"paragon": {
+"batch": "Winter 2020",
+"checked": 1797496254.4988632,
+"found": {
+"ats": "ashby",
+"id": "paragon"
+},
+"industry": "B2B",
+"name": "Paragon"
+},
+"parallel-bio": {
+"batch": "Summer 2021",
+"checked": 1797496266.239917,
+"found": {
+"ats": "ashby",
+"id": "parallel-bio"
+},
+"industry": "Healthcare",
+"name": "Parallel Bio"
+},
+"parameter": {
+"batch": "Winter 2026",
+"checked": 1797496311.1217148,
+"found": {
+"ats": "ashby",
+"id": "parameter"
+},
+"industry": "B2B",
+"name": "Parameter"
+},
+"parametric": {
+"batch": "Fall 2025",
+"checked": 1797496290.623778,
+"found": null,
+"industry": "Industrials",
+"name": "Parametric"
+},
+"parasma": {
+"batch": "Summer 2026",
+"checked": 1797496332.619334,
+"found": null,
+"industry": "B2B",
+"name": "Parasma"
+},
+"partcl": {
+"batch": "Spring 2025",
+"checked": 1797496287.047403,
+"found": null,
+"industry": "B2B",
+"name": "Partcl"
+},
+"pasito": {
+"batch": "Summer 2022",
+"checked": 1797496267.50827,
+"found": {
+"ats": "ashby",
+"id": "pasito"
+},
+"industry": "Fintech",
+"name": "Pasito"
+},
+"pave-2": {
+"batch": "Summer 2020",
+"checked": 1797496256.475681,
+"found": null,
+"industry": "B2B",
+"name": "Pave"
+},
+"pax": {
+"batch": "Summer 2024",
+"checked": 1797496284.474108,
+"found": null,
+"industry": "B2B",
+"name": "Pax"
+},
+"pax-historia": {
+"batch": "Winter 2026",
+"checked": 1797496311.121721,
+"found": {
+"ats": "ashby",
+"id": "pax-historia"
+},
+"industry": "Consumer",
+"name": "Pax Historia"
+},
+"pax-markets": {
+"batch": "Winter 2025",
+"checked": 1797496287.047634,
+"found": null,
+"industry": "Fintech",
+"name": "PAX Markets"
+},
+"payna": {
+"batch": "Winter 2026",
+"checked": 1797496305.986399,
+"found": null,
+"industry": "B2B",
+"name": "Payna"
+},
+"pelago": {
+"batch": "Winter 2018",
+"checked": 1797496239.505905,
+"found": {
+"ats": "greenhouse",
+"id": "pelago"
+},
+"industry": "Healthcare",
+"name": "Pelago"
+},
+"pennant": {
+"batch": "Summer 2026",
+"checked": 1797496332.619998,
+"found": null,
+"industry": "Fintech",
+"name": "Pennant"
+},
+"people-ai": {
+"batch": "Summer 2016",
+"checked": 1797496236.835114,
+"found": {
+"ats": "lever",
+"id": "people-ai"
+},
+"industry": "B2B",
+"name": "People.ai"
+},
+"peppr-ai": {
+"batch": "Winter 2025",
+"checked": 1797496288.104073,
+"found": null,
+"industry": "B2B",
+"name": "Peppr AI"
+},
+"per-diem": {
+"batch": "Winter 2021",
+"checked": 1797496265.4182222,
+"found": null,
+"industry": "B2B",
+"name": "Per Diem"
+},
+"perfectbit-inc": {
+"batch": "Spring 2026",
+"checked": 1797496317.9222348,
+"found": null,
+"industry": "Industrials",
+"name": "PerfectBit, Inc."
+},
+"permitflow": {
+"batch": "Winter 2022",
+"checked": 1797496267.5082119,
+"found": {
+"ats": "ashby",
+"id": "permitflow"
+},
+"industry": "Real Estate and Construction",
+"name": "PermitFlow"
+},
+"permitportal": {
+"batch": "Fall 2024",
+"checked": 1797496287.030947,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "PermitPortal"
+},
+"perseus-defense": {
+"batch": "Summer 2025",
+"checked": 1797496292.120713,
+"found": null,
+"industry": "Industrials",
+"name": "Perseus Defense"
+},
+"pesto": {
+"batch": "Winter 2021",
+"checked": 1797496262.910568,
+"found": null,
+"industry": "Fintech",
+"name": "Pesto"
+},
+"pgdog": {
+"batch": "Spring 2025",
+"checked": 1797496289.648843,
+"found": null,
+"industry": "B2B",
+"name": "PgDog"
+},
+"pharos": {
+"batch": "Summer 2024",
+"checked": 1797496284.474355,
+"found": {
+"ats": "ashby",
+"id": "pharos"
+},
+"industry": "Healthcare",
+"name": "Pharos"
+},
+"phonely": {
+"batch": "Summer 2024",
+"checked": 1797496282.272541,
+"found": {
+"ats": "ashby",
+"id": "phonely"
+},
+"industry": "B2B",
+"name": "Phonely"
+},
+"photonium": {
+"batch": "Spring 2025",
+"checked": 1797496289.648996,
+"found": null,
+"industry": "B2B",
+"name": "Photonium"
+},
+"picnicai": {
+"batch": "Summer 2014",
+"checked": 1797496233.67802,
+"found": {
+"ats": "greenhouse",
+"id": "picnicai"
+},
+"industry": "Healthcare",
+"name": "PicnicAI"
+},
+"pier": {
+"batch": "Winter 2023",
+"checked": 1797496273.774362,
+"found": null,
+"industry": "B2B",
+"name": "Pier"
+},
+"pillar-2": {
+"batch": "Summer 2019",
+"checked": 1797496249.125219,
+"found": null,
+"industry": "Consumer",
+"name": "Pillar"
+},
+"pine-park-health": {
+"batch": "Summer 2018",
+"checked": 1797496249.010123,
+"found": null,
+"industry": "Healthcare",
+"name": "Pine Park Health"
+},
+"piramidal": {
+"batch": "Winter 2024",
+"checked": 1797496280.7312021,
+"found": null,
+"industry": "Healthcare",
+"name": "Piramidal"
+},
+"pirislabs": {
+"batch": "Winter 2026",
+"checked": 1797496307.411457,
+"found": null,
+"industry": "B2B",
+"name": "Piris Labs"
+},
+"pirouette-pharma": {
+"batch": "Summer 2021",
+"checked": 1797496266.2399318,
+"found": null,
+"industry": "Healthcare",
+"name": "Pirouette Pharma"
+},
+"pirros": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595672,
+"found": {
+"ats": "ashby",
+"id": "pirros"
+},
+"industry": "B2B",
+"name": "Pirros"
+},
+"pivot-robotics": {
+"batch": "Winter 2024",
+"checked": 1797496278.5247202,
+"found": null,
+"industry": "Industrials",
+"name": "Pivot Robotics"
+},
+"players-lounge": {
+"batch": "Winter 2018",
+"checked": 1797496239.505894,
+"found": null,
+"industry": "Consumer",
+"name": "Players' Lounge"
+},
+"ploy": {
+"batch": "Spring 2026",
+"checked": 1797496305.858049,
+"found": null,
+"industry": "B2B",
+"name": "Ploy"
+},
+"pnoe": {
+"batch": "Winter 2019",
+"checked": 1797496249.0102441,
+"found": null,
+"industry": "Healthcare",
+"name": "PNO\u0112"
+},
+"pocket": {
+"batch": "Winter 2026",
+"checked": 1797496312.9661398,
+"found": {
+"ats": "ashby",
+"id": "pocket"
+},
+"industry": "Consumer",
+"name": "Pocket"
+},
+"pocketsuite": {
+"batch": "Winter 2016",
+"checked": 1797496234.0947142,
+"found": null,
+"industry": "B2B",
+"name": "PocketSuite"
+},
+"podium": {
+"batch": "Winter 2016",
+"checked": 1797496234.094719,
+"found": null,
+"industry": "B2B",
+"name": "Podium"
+},
+"pointone": {
+"batch": "Winter 2024",
+"checked": 1797496278.5247831,
+"found": {
+"ats": "ashby",
+"id": "pointone"
+},
+"industry": "B2B",
+"name": "PointOne"
+},
+"poka-labs": {
+"batch": "Summer 2024",
+"checked": 1797496277.441827,
+"found": null,
+"industry": "B2B",
+"name": "Poka Labs"
+},
+"poly": {
+"batch": "Summer 2022",
+"checked": 1797496267.508259,
+"found": null,
+"industry": "Consumer",
+"name": "Poly"
+},
+"polymath": {
+"batch": "Winter 2026",
+"checked": 1797496312.966145,
+"found": {
+"ats": "ashby",
+"id": "polymath"
+},
+"industry": "B2B",
+"name": "Polymath"
+},
+"polymath-robotics": {
+"batch": "Summer 2022",
+"checked": 1797496268.612352,
+"found": null,
+"industry": "Industrials",
+"name": "Polymath Robotics"
+},
+"popl": {
+"batch": "Winter 2021",
+"checked": 1797496265.999684,
+"found": {
+"ats": "ashby",
+"id": "popl"
+},
+"industry": "B2B",
+"name": "Popl"
+},
+"porter": {
+"batch": "Summer 2020",
+"checked": 1797496254.4988642,
+"found": {
+"ats": "lever",
+"id": "porter"
+},
+"industry": "B2B",
+"name": "Porter"
+},
+"posh": {
+"batch": "Winter 2022",
+"checked": 1797496267.508223,
+"found": {
+"ats": "ashby",
+"id": "posh"
+},
+"industry": "Industrials",
+"name": "Posh"
+},
+"posthog": {
+"batch": "Winter 2020",
+"checked": 1797496254.4989161,
+"found": {
+"ats": "ashby",
+"id": "posthog"
+},
+"industry": "B2B",
+"name": "PostHog"
+},
+"postscript": {
+"batch": "Winter 2019",
+"checked": 1797496249.010207,
+"found": {
+"ats": "greenhouse",
+"id": "postscript"
+},
+"industry": "B2B",
+"name": "Postscript"
+},
+"posturehealth-inc": {
+"batch": "Summer 2021",
+"checked": 1797496266.239925,
+"found": null,
+"industry": "Healthcare",
+"name": "Zen"
+},
+"powder": {
+"batch": "Winter 2024",
+"checked": 1797496280.731196,
+"found": null,
+"industry": "Fintech",
+"name": "Powder"
+},
+"prana-health": {
+"batch": "Winter 2026",
+"checked": 1797496311.121727,
+"found": null,
+"industry": "Healthcare",
+"name": "Prana"
+},
+"praxis-robotics": {
+"batch": "Summer 2026",
+"checked": 1797496332.61999,
+"found": null,
+"industry": "Industrials",
+"name": "Praxis Robotics"
+},
+"prelim": {
+"batch": "Summer 2017",
+"checked": 1797496238.635838,
+"found": {
+"ats": "ashby",
+"id": "prelim"
+},
+"industry": "Fintech",
+"name": "Prelim"
+},
+"preload": {
+"batch": "Fall 2026",
+"checked": 1797496338.9081652,
+"found": {
+"ats": "greenhouse",
+"id": "preload"
+},
+"industry": "Healthcare",
+"name": "Preload"
+},
+"prembly": {
+"batch": "Winter 2022",
+"checked": 1797496267.508228,
+"found": null,
+"industry": "B2B",
+"name": "Prembly (formerly Identitypass)"
+},
+"prequel": {
+"batch": "Winter 2021",
+"checked": 1797496262.910571,
+"found": null,
+"industry": "B2B",
+"name": "Prequel"
+},
+"prescience-inc": {
+"batch": "Summer 2026",
+"checked": 1797496306.96805,
+"found": null,
+"industry": "Healthcare",
+"name": "Prescience, Inc."
+},
+"primevault": {
+"batch": "Summer 2022",
+"checked": 1797496268.523665,
+"found": null,
+"industry": "Fintech",
+"name": "PrimeVault"
+},
+"proception-inc": {
+"batch": "Winter 2025",
+"checked": 1797496288.758527,
+"found": null,
+"industry": "Industrials",
+"name": "Proception Inc"
+},
+"procindex": {
+"batch": "Summer 2025",
+"checked": 1797496292.371209,
+"found": null,
+"industry": "B2B",
+"name": "ProcIndex"
+},
+"prodigal": {
+"batch": "Summer 2018",
+"checked": 1797496249.0101361,
+"found": {
+"ats": "greenhouse",
+"id": "prodigal"
+},
+"industry": "Fintech",
+"name": "Prodigal"
+},
+"proliferate": {
+"batch": "Summer 2025",
+"checked": 1797496291.255656,
+"found": null,
+"industry": "B2B",
+"name": "Proliferate"
+},
+"promise": {
+"batch": "Winter 2018",
+"checked": 1797496238.635852,
+"found": {
+"ats": "ashby",
+"id": "promise"
+},
+"industry": "Government",
+"name": "Promise"
+},
+"promptless": {
+"batch": "Winter 2025",
+"checked": 1797496287.0474281,
+"found": null,
+"industry": "B2B",
+"name": "Promptless"
+},
+"proof-of-human": {
+"batch": "Summer 2023",
+"checked": 1797496275.148633,
+"found": null,
+"industry": "B2B",
+"name": "Proof of Human"
+},
+"prosights": {
+"batch": "Winter 2024",
+"checked": 1797496280.7311518,
+"found": null,
+"industry": "B2B",
+"name": "ProSights"
+},
+"prosper": {
+"batch": "Summer 2023",
+"checked": 1797496273.774703,
+"found": {
+"ats": "ashby",
+"id": "prosper"
+},
+"industry": "B2B",
+"name": "Prosper"
+},
+"proven-group": {
+"batch": "Winter 2018",
+"checked": 1797496238.6358452,
+"found": null,
+"industry": "Consumer",
+"name": "Proven Group"
+},
+"provenmetal": {
+"batch": "Summer 2026",
+"checked": 1797496332.619945,
+"found": null,
+"industry": "Industrials",
+"name": "ProvenMetal"
+},
+"proximitty": {
+"batch": "Winter 2026",
+"checked": 1797496311.1216772,
+"found": null,
+"industry": "Fintech",
+"name": "Proximitty"
+},
+"pulley": {
+"batch": "Winter 2020",
+"checked": 1797496254.498868,
+"found": null,
+"industry": "B2B",
+"name": "Pulley"
+},
+"pulse-3": {
+"batch": "Summer 2024",
+"checked": 1797496282.272727,
+"found": null,
+"industry": "B2B",
+"name": "Pulse"
+},
+"pump-co": {
+"batch": "Summer 2022",
+"checked": 1797496268.523669,
+"found": null,
+"industry": "Fintech",
+"name": "Pump.co"
+},
+"pure": {
+"batch": "Summer 2023",
+"checked": 1797496275.1486669,
+"found": {
+"ats": "ashby",
+"id": "pure"
+},
+"industry": "Consumer",
+"name": "Pure"
+},
+"pylon-2": {
+"batch": "Winter 2023",
+"checked": 1797496271.859597,
+"found": null,
+"industry": "B2B",
+"name": "Pylon"
+},
+"qfex": {
+"batch": "Spring 2025",
+"checked": 1797496288.7586958,
+"found": null,
+"industry": "Fintech",
+"name": "QFEX"
+},
+"quadrant-health": {
+"batch": "Winter 2021",
+"checked": 1797496265.418282,
+"found": null,
+"industry": "Healthcare",
+"name": "Quadrant Health"
+},
+"qualgent": {
+"batch": "Spring 2025",
+"checked": 1797496289.79491,
+"found": null,
+"industry": "B2B",
+"name": "QualGent"
+},
+"quartzy": {
+"batch": "Summer 2011",
+"checked": 1797496231.627836,
+"found": {
+"ats": "lever",
+"id": "quartzy"
+},
+"industry": "Healthcare",
+"name": "Quartzy"
+},
+"quicknode": {
+"batch": "Winter 2021",
+"checked": 1797496265.999698,
+"found": {
+"ats": "ashby",
+"id": "quicknode"
+},
+"industry": "B2B",
+"name": "Quicknode"
+},
+"quill": {
+"batch": "Winter 2020",
+"checked": 1797496254.498913,
+"found": null,
+"industry": "B2B",
+"name": "Quill"
+},
+"quill-bills": {
+"batch": "Summer 2023",
+"checked": 1797496275.148683,
+"found": null,
+"industry": "Healthcare",
+"name": "Quill Bills"
+},
+"quindar": {
+"batch": "Summer 2022",
+"checked": 1797496268.523648,
+"found": {
+"ats": "ashby",
+"id": "quindar"
+},
+"industry": "B2B",
+"name": "Quindar"
+},
+"qventus": {
+"batch": "Winter 2015",
+"checked": 1797496233.678024,
+"found": {
+"ats": "greenhouse",
+"id": "qventus"
+},
+"industry": "Healthcare",
+"name": "Qventus"
+},
+"radar": {
+"batch": "Winter 2013",
+"checked": 1797496231.955901,
+"found": {
+"ats": "ashby",
+"id": "radar"
+},
+"industry": "B2B",
+"name": "RADAR"
+},
+"radical": {
+"batch": "Winter 2023",
+"checked": 1797496271.859592,
+"found": null,
+"industry": "Industrials",
+"name": "Radical"
+},
+"rainbrand": {
+"batch": "Spring 2026",
+"checked": 1797496316.235378,
+"found": null,
+"industry": "B2B",
+"name": "Rainbrand"
+},
+"raindrop": {
+"batch": "Winter 2024",
+"checked": 1797496280.731154,
+"found": {
+"ats": "ashby",
+"id": "raindrop"
+},
+"industry": "B2B",
+"name": "Raindrop"
+},
+"rally": {
+"batch": "Summer 2020",
+"checked": 1797496258.9323242,
+"found": null,
+"industry": "Consumer",
+"name": "Rally"
+},
+"rallyuxr": {
+"batch": "Winter 2022",
+"checked": 1797496267.508239,
+"found": {
+"ats": "ashby",
+"id": "rallyuxr"
+},
+"industry": "B2B",
+"name": "Rally"
+},
+"ralo": {
+"batch": "Spring 2025",
+"checked": 1797496288.977303,
+"found": null,
+"industry": "Fintech",
+"name": "Ralo"
+},
+"rational": {
+"batch": "Summer 2026",
+"checked": 1797496332.619785,
+"found": null,
+"industry": "B2B",
+"name": "Rational"
+},
+"raycaster": {
+"batch": "Fall 2024",
+"checked": 1797496287.030855,
+"found": null,
+"industry": "Healthcare",
+"name": "Raycaster"
+},
+"reach": {
+"batch": "Summer 2015",
+"checked": 1797496233.678039,
+"found": {
+"ats": "ashby",
+"id": "reach"
+},
+"industry": "Industrials",
+"name": "Reach"
+},
+"reacher": {
+"batch": "Summer 2025",
+"checked": 1797496295.576071,
+"found": {
+"ats": "ashby",
+"id": "reacher"
+},
+"industry": "B2B",
+"name": "Reacher"
+},
+"readily": {
+"batch": "Summer 2023",
+"checked": 1797496273.7746592,
+"found": null,
+"industry": "Healthcare",
+"name": "Readily"
+},
+"reality-defender": {
+"batch": "Winter 2022",
+"checked": 1797496267.508257,
+"found": null,
+"industry": "B2B",
+"name": "Reality Defender"
+},
+"reason": {
+"batch": "Fall 2026",
+"checked": 1797496323.052182,
+"found": null,
+"industry": "B2B",
+"name": "Reason"
+},
+"rebolt": {
+"batch": "Winter 2025",
+"checked": 1797496288.758535,
+"found": null,
+"industry": "B2B",
+"name": "Rebolt"
+},
+"rebulk": {
+"batch": "Summer 2025",
+"checked": 1797496295.5760782,
+"found": null,
+"industry": "B2B",
+"name": "Rebulk"
+},
+"recall-ai": {
+"batch": "Winter 2020",
+"checked": 1797496254.4989362,
+"found": null,
+"industry": "B2B",
+"name": "Recall.ai"
+},
+"recidiviz": {
+"batch": "Summer 2019",
+"checked": 1797496250.9438112,
+"found": {
+"ats": "greenhouse",
+"id": "recidiviz"
+},
+"industry": "Government",
+"name": "Recidiviz"
+},
+"recurrency": {
+"batch": "Summer 2020",
+"checked": 1797496254.498927,
+"found": null,
+"industry": "B2B",
+"name": "Recurrency"
+},
+"redbird": {
+"batch": "Winter 2022",
+"checked": 1797496267.508178,
+"found": null,
+"industry": "B2B",
+"name": "Redbird"
+},
+"reditus-space": {
+"batch": "Winter 2025",
+"checked": 1797496288.758519,
+"found": null,
+"industry": "Industrials",
+"name": "Reditus Space"
+},
+"reducto": {
+"batch": "Winter 2024",
+"checked": 1797496277.441833,
+"found": {
+"ats": "ashby",
+"id": "reducto"
+},
+"industry": "B2B",
+"name": "Reducto"
+},
+"reflex": {
+"batch": "Winter 2023",
+"checked": 1797496271.85953,
+"found": null,
+"industry": "B2B",
+"name": "Reflex"
+},
+"reforged-labs": {
+"batch": "Winter 2022",
+"checked": 1797496267.508203,
+"found": null,
+"industry": "B2B",
+"name": "Reforged Labs"
+},
+"reform": {
+"batch": "Winter 2024",
+"checked": 1797496280.731204,
+"found": {
+"ats": "ashby",
+"id": "reform"
+},
+"industry": "B2B",
+"name": "Reform"
+},
+"reframe": {
+"batch": "Summer 2021",
+"checked": 1797496266.239904,
+"found": null,
+"industry": "Healthcare",
+"name": "Reframe"
+},
+"relace": {
+"batch": "Winter 2023",
+"checked": 1797496271.859575,
+"found": {
+"ats": "ashby",
+"id": "relace"
+},
+"industry": "B2B",
+"name": "Relace"
+},
+"relari": {
+"batch": "Winter 2024",
+"checked": 1797496277.441021,
+"found": null,
+"industry": "Industrials",
+"name": "Relari"
+},
+"relativity-space": {
+"batch": "Winter 2016",
+"checked": 1797496234.778917,
+"found": null,
+"industry": "Industrials",
+"name": "Relativity Space"
+},
+"relling": {
+"batch": "Summer 2025",
+"checked": 1797496292.120733,
+"found": {
+"ats": "ashby",
+"id": "relling"
+},
+"industry": "B2B",
+"name": "Relling"
+},
+"remi": {
+"batch": "Winter 2022",
+"checked": 1797496267.508252,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Remi"
+},
+"renthop": {
+"batch": "Summer 2009",
+"checked": 1797496231.825987,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "RentHop"
+},
+"replicas": {
+"batch": "Spring 2026",
+"checked": 1797496317.922265,
+"found": null,
+"industry": "B2B",
+"name": "Replicas"
+},
+"replit": {
+"batch": "Winter 2018",
+"checked": 1797496247.874882,
+"found": {
+"ats": "ashby",
+"id": "replit"
+},
+"industry": "B2B",
+"name": "Replit"
+},
+"replo": {
+"batch": "Summer 2021",
+"checked": 1797496266.239913,
+"found": {
+"ats": "ashby",
+"id": "replo"
+},
+"industry": "B2B",
+"name": "Replo"
+},
+"rescale": {
+"batch": "Winter 2012",
+"checked": 1797496230.966159,
+"found": {
+"ats": "ashby",
+"id": "rescale"
+},
+"industry": "B2B",
+"name": "Rescale"
+},
+"rescript": {
+"batch": "Summer 2024",
+"checked": 1797496284.474241,
+"found": null,
+"industry": "B2B",
+"name": "Rescript"
+},
+"resquared": {
+"batch": "Winter 2021",
+"checked": 1797496265.999701,
+"found": null,
+"industry": "B2B",
+"name": "Resquared"
+},
+"retailready": {
+"batch": "Winter 2024",
+"checked": 1797496281.710252,
+"found": null,
+"industry": "B2B",
+"name": "RetailReady"
+},
+"retell-ai": {
+"batch": "Winter 2024",
+"checked": 1797496280.7311869,
+"found": {
+"ats": "ashby",
+"id": "retell-ai"
+},
+"industry": "B2B",
+"name": "Retell AI"
+},
+"retool": {
+"batch": "Winter 2017",
+"checked": 1797496236.835142,
+"found": null,
+"industry": "B2B",
+"name": "Retool"
+},
+"retrofix": {
+"batch": "Summer 2024",
+"checked": 1797496282.2726452,
+"found": null,
+"industry": "B2B",
+"name": "RetroFix"
+},
+"rev-genomics": {
+"batch": "Summer 2017",
+"checked": 1797496238.63584,
+"found": null,
+"industry": "Healthcare",
+"name": "Rev Genomics"
+},
+"revamp": {
+"batch": "Summer 2023",
+"checked": 1797496273.774736,
+"found": null,
+"industry": "B2B",
+"name": "Revamp"
+},
+"revenuecat": {
+"batch": "Summer 2018",
+"checked": 1797496247.874911,
+"found": {
+"ats": "ashby",
+"id": "revenuecat"
+},
+"industry": "B2B",
+"name": "RevenueCat"
+},
+"revion": {
+"batch": "Winter 2026",
+"checked": 1797496312.1686668,
+"found": {
+"ats": "ashby",
+"id": "revion"
+},
+"industry": "B2B",
+"name": "Revion"
+},
+"revise-robotics": {
+"batch": "Winter 2025",
+"checked": 1797496287.0473201,
+"found": null,
+"industry": "Industrials",
+"name": "Revise Robotics"
+},
+"reviving-mind": {
+"batch": "Winter 2022",
+"checked": 1797496267.508242,
+"found": null,
+"industry": "Healthcare",
+"name": "Reviving Mind"
+},
+"revyl": {
+"batch": "Fall 2024",
+"checked": 1797496287.030869,
+"found": null,
+"industry": "B2B",
+"name": "Revyl"
+},
+"rex-inc": {
+"batch": "Summer 2026",
+"checked": 1797496332.619342,
+"found": null,
+"industry": "B2B",
+"name": "Rex"
+},
+"rhem-labs": {
+"batch": "Fall 2026",
+"checked": 1797496338.907993,
+"found": null,
+"industry": "Healthcare",
+"name": "Rhem Labs"
+},
+"ridecell": {
+"batch": "Winter 2012",
+"checked": 1797496236.8351412,
+"found": null,
+"industry": "B2B",
+"name": "Ridecell"
+},
+"rinse": {
+"batch": "Summer 2021",
+"checked": 1797496266.239934,
+"found": null,
+"industry": "Healthcare",
+"name": "Rinse"
+},
+"rippling": {
+"batch": "Winter 2017",
+"checked": 1797496236.835125,
+"found": null,
+"industry": "B2B",
+"name": "Rippling"
+},
+"rivet": {
+"batch": "Winter 2023",
+"checked": 1797496271.859606,
+"found": {
+"ats": "ashby",
+"id": "rivet"
+},
+"industry": "B2B",
+"name": "Rivet"
+},
+"rmfg": {
+"batch": "Summer 2021",
+"checked": 1797496267.508139,
+"found": null,
+"industry": "Industrials",
+"name": "RMFG"
+},
+"roame": {
+"batch": "Summer 2023",
+"checked": 1797496275.148693,
+"found": null,
+"industry": "Consumer",
+"name": "Roame"
+},
+"roboflow": {
+"batch": "Summer 2020",
+"checked": 1797496254.498946,
+"found": {
+"ats": "ashby",
+"id": "roboflow"
+},
+"industry": "B2B",
+"name": "Roboflow"
+},
+"roe": {
+"batch": "Winter 2024",
+"checked": 1797496278.524823,
+"found": null,
+"industry": "B2B",
+"name": "ROE"
+},
+"rollstack-2": {
+"batch": "Winter 2023",
+"checked": 1797496271.859537,
+"found": null,
+"industry": "B2B",
+"name": "Rollstack"
+},
+"rootly": {
+"batch": "Summer 2021",
+"checked": 1797496266.239912,
+"found": null,
+"industry": "B2B",
+"name": "Rootly"
+},
+"rove": {
+"batch": "Winter 2024",
+"checked": 1797496280.731185,
+"found": null,
+"industry": "Consumer",
+"name": "Rove"
+},
+"rovi-health": {
+"batch": "Fall 2025",
+"checked": 1797496302.865225,
+"found": null,
+"industry": "Healthcare",
+"name": "Rovi Health"
+},
+"rubbrband": {
+"batch": "Winter 2023",
+"checked": 1797496271.859514,
+"found": null,
+"industry": "Consumer",
+"name": "Rubbrband"
+},
+"rudus": {
+"batch": "Spring 2026",
+"checked": 1797496317.971021,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Rudus"
+},
+"rulebricks": {
+"batch": "Winter 2021",
+"checked": 1797496265.9997141,
+"found": null,
+"industry": "B2B",
+"name": "Rulebricks"
+},
+"runtime": {
+"batch": "Spring 2026",
+"checked": 1797496332.619088,
+"found": null,
+"industry": "B2B",
+"name": "Runtime"
+},
+"runtime-si": {
+"batch": "Fall 2026",
+"checked": 1797496338.907947,
+"found": null,
+"industry": "Industrials",
+"name": "Runtime"
+},
+"ryvn": {
+"batch": "Fall 2024",
+"checked": 1797496287.0309892,
+"found": null,
+"industry": "B2B",
+"name": "Ryvn"
+},
+"safebeat": {
+"batch": "Summer 2021",
+"checked": 1797496266.239928,
+"found": null,
+"industry": "Healthcare",
+"name": "SafeBeat"
+},
+"safebutler": {
+"batch": "Summer 2017",
+"checked": 1797496238.635836,
+"found": null,
+"industry": "Fintech",
+"name": "SafeButler"
+},
+"safepay": {
+"batch": "Summer 2020",
+"checked": 1797496256.475679,
+"found": null,
+"industry": "Fintech",
+"name": "Safepay"
+},
+"safetykit": {
+"batch": "Summer 2023",
+"checked": 1797496275.147948,
+"found": {
+"ats": "ashby",
+"id": "safetykit"
+},
+"industry": "B2B",
+"name": "SafetyKit"
+},
+"safetywing": {
+"batch": "Winter 2018",
+"checked": 1797496247.8748538,
+"found": null,
+"industry": "Fintech",
+"name": "SafetyWing"
+},
+"salespatriot": {
+"batch": "Winter 2025",
+"checked": 1797496287.04747,
+"found": {
+"ats": "ashby",
+"id": "salespatriot"
+},
+"industry": "B2B",
+"name": "SalesPatriot"
+},
+"salient": {
+"batch": "Winter 2023",
+"checked": 1797496271.859553,
+"found": {
+"ats": "ashby",
+"id": "salient"
+},
+"industry": "B2B",
+"name": "Salient"
+},
+"salus": {
+"batch": "Winter 2026",
+"checked": 1797496309.526986,
+"found": null,
+"industry": "B2B",
+"name": "Salus"
+},
+"sameday": {
+"batch": "Winter 2023",
+"checked": 1797496268.612353,
+"found": null,
+"industry": "B2B",
+"name": "Sameday"
+},
+"samora-ai": {
+"batch": "Winter 2026",
+"checked": 1797496312.358444,
+"found": null,
+"industry": "B2B",
+"name": "Samora AI"
+},
+"sante": {
+"batch": "Summer 2023",
+"checked": 1797496275.1486568,
+"found": null,
+"industry": "B2B",
+"name": "Sant\u00e9"
+},
+"sapling-ai": {
+"batch": "Winter 2019",
+"checked": 1797496249.0102148,
+"found": null,
+"industry": "B2B",
+"name": "Sapling.ai"
+},
+"sauna": {
+"batch": "Summer 2024",
+"checked": 1797496282.272607,
+"found": null,
+"industry": "Consumer",
+"name": "Sauna"
+},
+"sava-trust-company": {
+"batch": "Fall 2025",
+"checked": 1797496301.722614,
+"found": null,
+"industry": "Fintech",
+"name": "Sava Trust Company"
+},
+"scalar-field": {
+"batch": "Spring 2025",
+"checked": 1797496289.794962,
+"found": null,
+"industry": "Fintech",
+"name": "Scalar Field"
+},
+"scale-ai": {
+"batch": "Summer 2016",
+"checked": 1797496236.835113,
+"found": null,
+"industry": "B2B",
+"name": "Scale AI"
+},
+"scott-ai": {
+"batch": "Fall 2025",
+"checked": 1797496300.3180292,
+"found": null,
+"industry": "B2B",
+"name": "Scott AI"
+},
+"scout-4": {
+"batch": "Winter 2025",
+"checked": 1797496287.047423,
+"found": null,
+"industry": "Education",
+"name": "Scout"
+},
+"screenpipe": {
+"batch": "Summer 2026",
+"checked": 1797496332.61969,
+"found": null,
+"industry": "B2B",
+"name": "screenpipe"
+},
+"seam": {
+"batch": "Summer 2020",
+"checked": 1797496256.4756649,
+"found": null,
+"industry": "B2B",
+"name": "Seam"
+},
+"selfin": {
+"batch": "Fall 2025",
+"checked": 1797496300.3179631,
+"found": null,
+"industry": "Fintech",
+"name": "Selfin"
+},
+"semble": {
+"batch": "Fall 2025",
+"checked": 1797496298.4979498,
+"found": null,
+"industry": "B2B",
+"name": "Semble"
+},
+"sendbird": {
+"batch": "Winter 2016",
+"checked": 1797496234.243767,
+"found": {
+"ats": "greenhouse",
+"id": "sendbird"
+},
+"industry": "B2B",
+"name": "Sendbird"
+},
+"sendblue": {
+"batch": "Summer 2023",
+"checked": 1797496275.148649,
+"found": null,
+"industry": "B2B",
+"name": "Sendblue"
+},
+"serif-health": {
+"batch": "Winter 2022",
+"checked": 1797496266.23991,
+"found": null,
+"industry": "Healthcare",
+"name": "Serif Health"
+},
+"serve-ai": {
+"batch": "Summer 2024",
+"checked": 1797496284.474307,
+"found": null,
+"industry": "B2B",
+"name": "Serve AI"
+},
+"sf-tensor": {
+"batch": "Fall 2025",
+"checked": 1797496298.497979,
+"found": {
+"ats": "ashby",
+"id": "sf-tensor"
+},
+"industry": "B2B",
+"name": "SF Tensor"
+},
+"shadeform": {
+"batch": "Summer 2023",
+"checked": 1797496275.148696,
+"found": {
+"ats": "ashby",
+"id": "shadeform"
+},
+"industry": "B2B",
+"name": "Shadeform"
+},
+"shape-shapescale": {
+"batch": "Summer 2015",
+"checked": 1797496233.6780438,
+"found": null,
+"industry": "Consumer",
+"name": "Shape (ShapeScale)"
+},
+"shasta-health": {
+"batch": "Summer 2023",
+"checked": 1797496274.9582222,
+"found": null,
+"industry": "Healthcare",
+"name": "Shasta Health"
+},
+"shepherd": {
+"batch": "Winter 2021",
+"checked": 1797496266.239891,
+"found": {
+"ats": "ashby",
+"id": "shepherd"
+},
+"industry": "Fintech",
+"name": "Shepherd"
+},
+"sherpa": {
+"batch": "Spring 2026",
+"checked": 1797496323.052095,
+"found": null,
+"industry": "B2B",
+"name": "Sherpa"
+},
+"shiboleth": {
+"batch": "Winter 2024",
+"checked": 1797496280.7311392,
+"found": null,
+"industry": "B2B",
+"name": "Shiboleth"
+},
+"shimmer": {
+"batch": "Summer 2021",
+"checked": 1797496267.508121,
+"found": null,
+"industry": "Healthcare",
+"name": "Shimmer"
+},
+"shiraz-ai": {
+"batch": "Summer 2026",
+"checked": 1797496332.6200142,
+"found": null,
+"industry": "Industrials",
+"name": "Shiraz AI"
+},
+"short-story": {
+"batch": "Summer 2019",
+"checked": 1797496249.1252291,
+"found": null,
+"industry": "Consumer",
+"name": "Short Story"
+},
+"sid": {
+"batch": "Summer 2023",
+"checked": 1797496274.95816,
+"found": null,
+"industry": "B2B",
+"name": "SID"
+},
+"sieve": {
+"batch": "Winter 2022",
+"checked": 1797496267.5081851,
+"found": {
+"ats": "ashby",
+"id": "sieve"
+},
+"industry": "B2B",
+"name": "Sieve"
+},
+"sift": {
+"batch": "Summer 2011",
+"checked": 1797496231.627838,
+"found": {
+"ats": "ashby",
+"id": "sift"
+},
+"industry": "B2B",
+"name": "Sift"
+},
+"sigmaos": {
+"batch": "Summer 2021",
+"checked": 1797496266.239938,
+"found": null,
+"industry": "Consumer",
+"name": "SigmaOS"
+},
+"signoz": {
+"batch": "Winter 2021",
+"checked": 1797496262.910548,
+"found": {
+"ats": "ashby",
+"id": "signoz"
+},
+"industry": "B2B",
+"name": "SigNoz"
+},
+"silimate": {
+"batch": "Summer 2023",
+"checked": 1797496275.148643,
+"found": null,
+"industry": "B2B",
+"name": "Silimate"
+},
+"silkchart": {
+"batch": "Summer 2022",
+"checked": 1797496267.5081758,
+"found": null,
+"industry": "B2B",
+"name": "SilkChart"
+},
+"silmaril": {
+"batch": "Spring 2026",
+"checked": 1797496331.530216,
+"found": null,
+"industry": "B2B",
+"name": "Silmaril"
+},
+"silurian": {
+"batch": "Summer 2024",
+"checked": 1797496282.272656,
+"found": null,
+"industry": "Industrials",
+"name": "Silurian"
+},
+"sim": {
+"batch": "Spring 2025",
+"checked": 1797496288.977333,
+"found": {
+"ats": "ashby",
+"id": "sim"
+},
+"industry": "B2B",
+"name": "Sim"
+},
+"simantic": {
+"batch": "Fall 2026",
+"checked": 1797496338.907923,
+"found": null,
+"industry": "B2B",
+"name": "Simantic"
+},
+"simbie-ai": {
+"batch": "Summer 2023",
+"checked": 1797496275.1487029,
+"found": null,
+"industry": "Healthcare",
+"name": "Simbie AI"
+},
+"simple-ai": {
+"batch": "Summer 2024",
+"checked": 1797496284.4742122,
+"found": {
+"ats": "ashby",
+"id": "simple-ai"
+},
+"industry": "B2B",
+"name": "Simple AI"
+},
+"simplyinsured": {
+"batch": "Winter 2013",
+"checked": 1797496232.036918,
+"found": null,
+"industry": "Healthcare",
+"name": "SimplyInsured"
+},
+"siphox-health": {
+"batch": "Summer 2020",
+"checked": 1797496258.932348,
+"found": null,
+"industry": "Healthcare",
+"name": "SiPhox Health"
+},
+"sira": {
+"batch": "Summer 2025",
+"checked": 1797496295.5760589,
+"found": null,
+"industry": "B2B",
+"name": "Sira"
+},
+"sixtyfour": {
+"batch": "Spring 2025",
+"checked": 1797496289.6488981,
+"found": null,
+"industry": "B2B",
+"name": "Sixtyfour"
+},
+"skypher": {
+"batch": "Winter 2020",
+"checked": 1797496254.498924,
+"found": null,
+"industry": "B2B",
+"name": "Skypher"
+},
+"skyvern": {
+"batch": "Summer 2023",
+"checked": 1797496274.958273,
+"found": null,
+"industry": "B2B",
+"name": "Skyvern"
+},
+"skyways": {
+"batch": "Summer 2017",
+"checked": 1797496236.8351429,
+"found": {
+"ats": "lever",
+"id": "skyways"
+},
+"industry": "Industrials",
+"name": "Skyways"
+},
+"slash": {
+"batch": "Summer 2021",
+"checked": 1797496265.999709,
+"found": null,
+"industry": "Fintech",
+"name": "Slash"
+},
+"slope": {
+"batch": "Summer 2021",
+"checked": 1797496266.239897,
+"found": {
+"ats": "ashby",
+"id": "slope"
+},
+"industry": "Fintech",
+"name": "Slope"
+},
+"smartcuts": {
+"batch": "Winter 2021",
+"checked": 1797496262.910563,
+"found": {
+"ats": "lever",
+"id": "smartcuts"
+},
+"industry": "B2B",
+"name": "Smartcuts"
+},
+"snapmagic": {
+"batch": "Summer 2015",
+"checked": 1797496233.6780381,
+"found": {
+"ats": "ashby",
+"id": "snapmagic"
+},
+"industry": "B2B",
+"name": "SnapMagic"
+},
+"snappr": {
+"batch": "Winter 2017",
+"checked": 1797496236.835132,
+"found": {
+"ats": "lever",
+"id": "snappr"
+},
+"industry": "B2B",
+"name": "Snappr"
+},
+"socratix-ai": {
+"batch": "Summer 2025",
+"checked": 1797496295.576027,
+"found": null,
+"industry": "B2B",
+"name": "Socratix AI"
+},
+"sola": {
+"batch": "Summer 2023",
+"checked": 1797496275.147941,
+"found": {
+"ats": "ashby",
+"id": "sola"
+},
+"industry": "B2B",
+"name": "Sola"
+},
+"solidroad": {
+"batch": "Winter 2025",
+"checked": 1797496287.0476558,
+"found": {
+"ats": "ashby",
+"id": "solidroad"
+},
+"industry": "B2B",
+"name": "Solidroad"
+},
+"solo": {
+"batch": "Winter 2021",
+"checked": 1797496265.9997041,
+"found": null,
+"industry": "Fintech",
+"name": "Solo"
+},
+"solum-health": {
+"batch": "Summer 2022",
+"checked": 1797496268.523666,
+"found": null,
+"industry": "Healthcare",
+"name": "Solum Health"
+},
+"solva": {
+"batch": "Summer 2025",
+"checked": 1797496292.120708,
+"found": null,
+"industry": "Fintech",
+"name": "Solva"
+},
+"sonatoria": {
+"batch": "Summer 2024",
+"checked": 1797496284.4742248,
+"found": null,
+"industry": "B2B",
+"name": "Sonatoria"
+},
+"sonia": {
+"batch": "Winter 2024",
+"checked": 1797496277.441793,
+"found": null,
+"industry": "Healthcare",
+"name": "Sonia"
+},
+"soraban": {
+"batch": "Winter 2021",
+"checked": 1797496265.999729,
+"found": null,
+"industry": "B2B",
+"name": "Soraban"
+},
+"soren": {
+"batch": "Fall 2025",
+"checked": 1797496296.9759161,
+"found": null,
+"industry": "B2B",
+"name": "Soren"
+},
+"soria": {
+"batch": "Spring 2026",
+"checked": 1797496323.0521889,
+"found": null,
+"industry": "Fintech",
+"name": "Soria"
+},
+"sorting-robotics": {
+"batch": "Winter 2019",
+"checked": 1797496249.0102022,
+"found": null,
+"industry": "B2B",
+"name": "Sorting Robotics"
+},
+"sourcebot": {
+"batch": "Fall 2025",
+"checked": 1797496300.318047,
+"found": null,
+"industry": "B2B",
+"name": "Sourcebot"
+},
+"sourcify": {
+"batch": "Winter 2018",
+"checked": 1797496239.505873,
+"found": null,
+"industry": "B2B",
+"name": "Sourcify"
+},
+"spade": {
+"batch": "Winter 2022",
+"checked": 1797496267.5082371,
+"found": {
+"ats": "ashby",
+"id": "spade"
+},
+"industry": "Fintech",
+"name": "Spade"
+},
+"spark": {
+"batch": "Winter 2024",
+"checked": 1797496280.731182,
+"found": null,
+"industry": "B2B",
+"name": "Spark"
+},
+"speak": {
+"batch": "Winter 2017",
+"checked": 1797496236.8351219,
+"found": {
+"ats": "ashby",
+"id": "speak"
+},
+"industry": "Consumer",
+"name": "Speak"
+},
+"specific-labs": {
+"batch": "Fall 2025",
+"checked": 1797496305.0408099,
+"found": null,
+"industry": "B2B",
+"name": "Specific Labs"
+},
+"speedy-labs": {
+"batch": "Winter 2023",
+"checked": 1797496273.7744808,
+"found": null,
+"industry": "B2B",
+"name": "Speedy Labs"
+},
+"speko": {
+"batch": "Summer 2026",
+"checked": 1797496332.619366,
+"found": null,
+"industry": "B2B",
+"name": "Speko"
+},
+"spellbrush": {
+"batch": "Winter 2018",
+"checked": 1797496238.6358469,
+"found": {
+"ats": "ashby",
+"id": "spellbrush"
+},
+"industry": "Consumer",
+"name": "Spellbrush"
+},
+"sphere": {
+"batch": "Winter 2022",
+"checked": 1797496267.508207,
+"found": {
+"ats": "ashby",
+"id": "sphere"
+},
+"industry": "B2B",
+"name": "Sphere"
+},
+"spice-data": {
+"batch": "Summer 2019",
+"checked": 1797496250.943809,
+"found": null,
+"industry": "B2B",
+"name": "Spice Data"
+},
+"spine": {
+"batch": "Fall 2026",
+"checked": 1797496338.908234,
+"found": null,
+"industry": "B2B",
+"name": "Spine"
+},
+"splash-inc": {
+"batch": "Winter 2025",
+"checked": 1797496287.047416,
+"found": null,
+"industry": "Industrials",
+"name": "Splash Inc."
+},
+"spot-health": {
+"batch": "Winter 2022",
+"checked": 1797496267.50817,
+"found": null,
+"industry": "Healthcare",
+"name": "Spot Health"
+},
+"spruceid": {
+"batch": "Winter 2021",
+"checked": 1797496262.9105542,
+"found": {
+"ats": "ashby",
+"id": "spruceid"
+},
+"industry": "Government",
+"name": "SpruceID"
+},
+"spur": {
+"batch": "Summer 2024",
+"checked": 1797496280.731199,
+"found": {
+"ats": "ashby",
+"id": "spur"
+},
+"industry": "B2B",
+"name": "Spur"
+},
+"stable": {
+"batch": "Winter 2020",
+"checked": 1797496254.498931,
+"found": {
+"ats": "ashby",
+"id": "stable"
+},
+"industry": "B2B",
+"name": "Stable"
+},
+"stacksync": {
+"batch": "Winter 2024",
+"checked": 1797496280.731178,
+"found": null,
+"industry": "B2B",
+"name": "Stacksync"
+},
+"standard-ai": {
+"batch": "Summer 2017",
+"checked": 1797496237.6952379,
+"found": null,
+"industry": "B2B",
+"name": "Standard AI"
+},
+"standout": {
+"batch": "Spring 2026",
+"checked": 1797496323.052041,
+"found": null,
+"industry": "B2B",
+"name": "Standout"
+},
+"star": {
+"batch": "Summer 2022",
+"checked": 1797496267.5082638,
+"found": null,
+"industry": "Consumer",
+"name": "Star"
+},
+"starcloud": {
+"batch": "Summer 2024",
+"checked": 1797496284.47425,
+"found": null,
+"industry": "Industrials",
+"name": "Starcloud"
+},
+"stardex": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081222,
+"found": null,
+"industry": "B2B",
+"name": "Stardex"
+},
+"statular": {
+"batch": "Summer 2023",
+"checked": 1797496275.1487098,
+"found": null,
+"industry": "B2B",
+"name": "Statular"
+},
+"stayflexi": {
+"batch": "Winter 2021",
+"checked": 1797496265.9997308,
+"found": null,
+"industry": "B2B",
+"name": "Stayflexi"
+},
+"steinmetz": {
+"batch": "Winter 2025",
+"checked": 1797496287.047391,
+"found": null,
+"industry": "Industrials",
+"name": "Steinmetz"
+},
+"stepful": {
+"batch": "Summer 2021",
+"checked": 1797496267.508161,
+"found": {
+"ats": "ashby",
+"id": "stepful"
+},
+"industry": "B2B",
+"name": "Stepful"
+},
+"stoa": {
+"batch": "Summer 2026",
+"checked": 1797496332.619524,
+"found": null,
+"industry": "Fintech",
+"name": "Stoa"
+},
+"stoke-space": {
+"batch": "Winter 2021",
+"checked": 1797496265.999705,
+"found": null,
+"industry": "Industrials",
+"name": "Stoke Space"
+},
+"storyboarder": {
+"batch": "Winter 2023",
+"checked": 1797496271.859582,
+"found": null,
+"industry": "Consumer",
+"name": "Storyboarder"
+},
+"storylane": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081532,
+"found": null,
+"industry": "B2B",
+"name": "Storylane"
+},
+"strac": {
+"batch": "Winter 2022",
+"checked": 1797496267.508183,
+"found": null,
+"industry": "B2B",
+"name": "Strac"
+},
+"strada": {
+"batch": "Summer 2023",
+"checked": 1797496275.148679,
+"found": null,
+"industry": "B2B",
+"name": "Strada"
+},
+"streak": {
+"batch": "Summer 2011",
+"checked": 1797496231.6278348,
+"found": null,
+"industry": "B2B",
+"name": "Streak"
+},
+"stream": {
+"batch": "Summer 2022",
+"checked": 1797496267.508262,
+"found": {
+"ats": "ashby",
+"id": "stream"
+},
+"industry": "Fintech",
+"name": "Stream"
+},
+"streamable": {
+"batch": "Fall 2024",
+"checked": 1797496284.474402,
+"found": null,
+"industry": "Consumer",
+"name": "Streamable"
+},
+"streamline-systems": {
+"batch": "Fall 2026",
+"checked": 1797496338.9080708,
+"found": null,
+"industry": "Industrials",
+"name": "Streamline Systems"
+},
+"stripe": {
+"batch": "Summer 2009",
+"checked": 1797496231.825984,
+"found": {
+"ats": "greenhouse",
+"id": "stripe"
+},
+"industry": "Fintech",
+"name": "Stripe"
+},
+"strive-math": {
+"batch": "Summer 2021",
+"checked": 1797496266.2399192,
+"found": null,
+"industry": "Education",
+"name": "Strive Math"
+},
+"strong-compute": {
+"batch": "Winter 2022",
+"checked": 1797496267.508229,
+"found": null,
+"industry": "B2B",
+"name": "Strong Compute"
+},
+"structured-ai": {
+"batch": "Fall 2025",
+"checked": 1797496295.78777,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Structured AI"
+},
+"subimage": {
+"batch": "Winter 2025",
+"checked": 1797496287.0473542,
+"found": null,
+"industry": "B2B",
+"name": "Subimage"
+},
+"substrate": {
+"batch": "Summer 2024",
+"checked": 1797496282.2727401,
+"found": {
+"ats": "ashby",
+"id": "substrate"
+},
+"industry": "B2B",
+"name": "Substrate"
+},
+"sully": {
+"batch": "Summer 2021",
+"checked": 1797496267.5081658,
+"found": null,
+"industry": "B2B",
+"name": "Sully"
+},
+"sunflower": {
+"batch": "Summer 2026",
+"checked": 1797496300.3178399,
+"found": null,
+"industry": "Healthcare",
+"name": "Sunflower"
+},
+"super-powers-mobility-spm": {
+"batch": "Fall 2026",
+"checked": 1797496338.9082491,
+"found": null,
+"industry": "Industrials",
+"name": "Super Powers Mobility (SPM)"
+},
+"supertokens": {
+"batch": "Summer 2020",
+"checked": 1797496254.4989471,
+"found": null,
+"industry": "B2B",
+"name": "SuperTokens"
+},
+"superunit": {
+"batch": "Summer 2024",
+"checked": 1797496281.710315,
+"found": null,
+"industry": "B2B",
+"name": "Superunit"
+},
+"surface-labs": {
+"batch": "Summer 2023",
+"checked": 1797496274.958287,
+"found": null,
+"industry": "B2B",
+"name": "Surface Labs"
+},
+"svix": {
+"batch": "Winter 2021",
+"checked": 1797496265.999736,
+"found": {
+"ats": "ashby",
+"id": "svix"
+},
+"industry": "B2B",
+"name": "Svix"
+},
+"swadesh": {
+"batch": "Summer 2019",
+"checked": 1797496249.010228,
+"found": null,
+"industry": "Fintech",
+"name": "Swadesh"
+},
+"swayable": {
+"batch": "Winter 2018",
+"checked": 1797496247.874878,
+"found": {
+"ats": "greenhouse",
+"id": "swayable"
+},
+"industry": "B2B",
+"name": "Swayable"
+},
+"sweep": {
+"batch": "Summer 2023",
+"checked": 1797496275.1486452,
+"found": null,
+"industry": "B2B",
+"name": "Sweep"
+},
+"swifai-uem": {
+"batch": "Summer 2020",
+"checked": 1797496256.4756851,
+"found": null,
+"industry": "B2B",
+"name": "Swif.ai UEM"
+},
+"swiftsku": {
+"batch": "Winter 2021",
+"checked": 1797496266.239889,
+"found": null,
+"industry": "B2B",
+"name": "SwiftSku"
+},
+"sygaldry-technologies": {
+"batch": "Spring 2025",
+"checked": 1797496289.794945,
+"found": {
+"ats": "ashby",
+"id": "sygaldry-technologies"
+},
+"industry": "Industrials",
+"name": "Sygaldry Technologies"
+},
+"synapse-semiconductor": {
+"batch": "Summer 2026",
+"checked": 1797496332.619358,
+"found": null,
+"industry": "Industrials",
+"name": "Synapse Semiconductor"
+},
+"synthetic-society": {
+"batch": "Summer 2025",
+"checked": 1797496289.7957351,
+"found": null,
+"industry": "B2B",
+"name": "Synthetic Society"
+},
+"syntheticfi": {
+"batch": "Summer 2023",
+"checked": 1797496275.1486511,
+"found": null,
+"industry": "Fintech",
+"name": "SyntheticFi"
+},
+"synthio-labs": {
+"batch": "Spring 2025",
+"checked": 1797496288.862565,
+"found": null,
+"industry": "Healthcare",
+"name": "Synthio Labs"
+},
+"syntra": {
+"batch": "Summer 2024",
+"checked": 1797496284.474383,
+"found": null,
+"industry": "Healthcare",
+"name": "Syntra"
+},
+"taiga": {
+"batch": "Spring 2026",
+"checked": 1797496323.0521011,
+"found": null,
+"industry": "Healthcare",
+"name": "Taiga"
+},
+"taktile": {
+"batch": "Summer 2020",
+"checked": 1797496258.932296,
+"found": {
+"ats": "ashby",
+"id": "taktile"
+},
+"industry": "B2B",
+"name": "Taktile"
+},
+"talentpluto": {
+"batch": "Summer 2026",
+"checked": 1797496332.6196978,
+"found": null,
+"industry": "B2B",
+"name": "Pluto"
+},
+"tamarind-bio": {
+"batch": "Winter 2024",
+"checked": 1797496280.731113,
+"found": null,
+"industry": "B2B",
+"name": "Tamarind Bio"
+},
+"tandem-2": {
+"batch": "Summer 2024",
+"checked": 1797496282.272702,
+"found": null,
+"industry": "B2B",
+"name": "Tandem"
+},
+"taskade": {
+"batch": "Summer 2019",
+"checked": 1797496254.498823,
+"found": null,
+"industry": "B2B",
+"name": "Taskade"
+},
+"tasklet-2": {
+"batch": "Spring 2026",
+"checked": 1797496331.5301702,
+"found": null,
+"industry": "B2B",
+"name": "Tasklet"
+},
+"tavus": {
+"batch": "Summer 2021",
+"checked": 1797496266.239927,
+"found": {
+"ats": "ashby",
+"id": "tavus"
+},
+"industry": "B2B",
+"name": "Tavus"
+},
+"taxgpt": {
+"batch": "Summer 2024",
+"checked": 1797496282.272794,
+"found": null,
+"industry": "B2B",
+"name": "TaxGPT"
+},
+"teamout": {
+"batch": "Winter 2022",
+"checked": 1797496267.508194,
+"found": null,
+"industry": "B2B",
+"name": "TeamOut"
+},
+"telmai": {
+"batch": "Summer 2021",
+"checked": 1797496267.508149,
+"found": null,
+"industry": "B2B",
+"name": "Telmai"
+},
+"tempo": {
+"batch": "Winter 2015",
+"checked": 1797496233.678027,
+"found": {
+"ats": "greenhouse",
+"id": "tempo"
+},
+"industry": "Healthcare",
+"name": "Tempo"
+},
+"tennr": {
+"batch": "Winter 2023",
+"checked": 1797496271.859554,
+"found": {
+"ats": "ashby",
+"id": "tennr"
+},
+"industry": "B2B",
+"name": "Tennr"
+},
+"tenor": {
+"batch": "Summer 2026",
+"checked": 1797496332.6198,
+"found": {
+"ats": "ashby",
+"id": "tenor"
+},
+"industry": "B2B",
+"name": "Tenor"
+},
+"terra-api": {
+"batch": "Winter 2021",
+"checked": 1797496266.239896,
+"found": null,
+"industry": "B2B",
+"name": "Terra API"
+},
+"terrakotta": {
+"batch": "Winter 2024",
+"checked": 1797496280.73118,
+"found": null,
+"industry": "B2B",
+"name": "Terrakotta"
+},
+"terranox-ai": {
+"batch": "Winter 2026",
+"checked": 1797496309.5507798,
+"found": null,
+"industry": "Industrials",
+"name": "Terranox AI"
+},
+"tesora": {
+"batch": "Summer 2025",
+"checked": 1797496291.2556632,
+"found": null,
+"industry": "Fintech",
+"name": "Tesora"
+},
+"testrigor": {
+"batch": "Summer 2021",
+"checked": 1797496266.239937,
+"found": null,
+"industry": "B2B",
+"name": "testRigor"
+},
+"text-ai": {
+"batch": "Spring 2025",
+"checked": 1797496290.3727438,
+"found": null,
+"industry": "Consumer",
+"name": "Text.ai"
+},
+"text-blaze": {
+"batch": "Winter 2021",
+"checked": 1797496265.999695,
+"found": null,
+"industry": "B2B",
+"name": "Text Blaze"
+},
+"the-juggernaut": {
+"batch": "Winter 2019",
+"checked": 1797496249.0101829,
+"found": null,
+"industry": "Consumer",
+"name": "The Juggernaut"
+},
+"the-prompting-company": {
+"batch": "Summer 2025",
+"checked": 1797496290.7703621,
+"found": null,
+"industry": "B2B",
+"name": "The Prompting Company"
+},
+"the-subvocal-company": {
+"batch": "Fall 2026",
+"checked": 1797496338.9082408,
+"found": null,
+"industry": "Consumer",
+"name": "The Subvocal Company"
+},
+"thedailyscout": {
+"batch": "Winter 2023",
+"checked": 1797496273.7744079,
+"found": null,
+"industry": "Consumer",
+"name": "Scout"
+},
+"theorem-2": {
+"batch": "Spring 2025",
+"checked": 1797496290.3926048,
+"found": null,
+"industry": "B2B",
+"name": "Theorem"
+},
+"thera": {
+"batch": "Summer 2022",
+"checked": 1797496268.523638,
+"found": {
+"ats": "ashby",
+"id": "thera"
+},
+"industry": "B2B",
+"name": "Thera"
+},
+"theseus": {
+"batch": "Summer 2024",
+"checked": 1797496281.710329,
+"found": null,
+"industry": "Industrials",
+"name": "Theseus"
+},
+"third-chair": {
+"batch": "Spring 2025",
+"checked": 1797496289.794933,
+"found": null,
+"industry": "B2B",
+"name": "Third Chair"
+},
+"thirdlayer": {
+"batch": "Winter 2025",
+"checked": 1797496288.7586,
+"found": null,
+"industry": "B2B",
+"name": "Thirdlayer"
+},
+"thunder-compute": {
+"batch": "Summer 2024",
+"checked": 1797496284.47413,
+"found": null,
+"industry": "B2B",
+"name": "Thunder Compute"
+},
+"thunkable": {
+"batch": "Winter 2016",
+"checked": 1797496234.094721,
+"found": {
+"ats": "lever",
+"id": "thunkable"
+},
+"industry": "B2B",
+"name": "Thunkable"
+},
+"tilt-fka-delphia": {
+"batch": "Winter 2018",
+"checked": 1797496247.874827,
+"found": null,
+"industry": "Fintech",
+"name": "Tilt (f.k.a. Delphia)"
+},
+"tinfoil": {
+"batch": "Spring 2025",
+"checked": 1797496289.648872,
+"found": {
+"ats": "greenhouse",
+"id": "tinfoil"
+},
+"industry": "B2B",
+"name": "Tinfoil"
+},
+"tint": {
+"batch": "Winter 2021",
+"checked": 1797496265.999707,
+"found": null,
+"industry": "Fintech",
+"name": "Tint"
+},
+"titan": {
+"batch": "Summer 2018",
+"checked": 1797496247.874926,
+"found": {
+"ats": "ashby",
+"id": "titan"
+},
+"industry": "Fintech",
+"name": "Titan"
+},
+"toothy-ai": {
+"batch": "Winter 2025",
+"checked": 1797496287.047446,
+"found": null,
+"industry": "Healthcare",
+"name": "Toothy AI"
+},
+"topkey": {
+"batch": "Winter 2021",
+"checked": 1797496265.9996722,
+"found": null,
+"industry": "B2B",
+"name": "Topkey"
+},
+"topline-pro": {
+"batch": "Winter 2021",
+"checked": 1797496265.9996958,
+"found": {
+"ats": "ashby",
+"id": "topline-pro"
+},
+"industry": "B2B",
+"name": "Topline Pro"
+},
+"torus": {
+"batch": "Summer 2026",
+"checked": 1797496332.619282,
+"found": null,
+"industry": "Industrials",
+"name": "Torus"
+},
+"totalis": {
+"batch": "Spring 2026",
+"checked": 1797496317.9222589,
+"found": null,
+"industry": "Fintech",
+"name": "Totalis"
+},
+"tovala": {
+"batch": "Winter 2016",
+"checked": 1797496234.094711,
+"found": {
+"ats": "lever",
+"id": "tovala"
+},
+"industry": "Consumer",
+"name": "Tovala"
+},
+"tracecat": {
+"batch": "Winter 2024",
+"checked": 1797496277.441817,
+"found": null,
+"industry": "B2B",
+"name": "Tracecat"
+},
+"traceroot": {
+"batch": "Summer 2025",
+"checked": 1797496290.851816,
+"found": null,
+"industry": "B2B",
+"name": "traceroot"
+},
+"tractian": {
+"batch": "Winter 2021",
+"checked": 1797496265.999703,
+"found": null,
+"industry": "Industrials",
+"name": "Tractian"
+},
+"trainloop": {
+"batch": "Winter 2025",
+"checked": 1797496288.758591,
+"found": null,
+"industry": "B2B",
+"name": "TrainLoop"
+},
+"trainy": {
+"batch": "Summer 2023",
+"checked": 1797496274.958339,
+"found": null,
+"industry": "B2B",
+"name": "Trainy"
+},
+"transastra-corporation": {
+"batch": "Summer 2021",
+"checked": 1797496267.508134,
+"found": null,
+"industry": "Industrials",
+"name": "TransAstra Corporation"
+},
+"trata": {
+"batch": "Winter 2025",
+"checked": 1797496287.0476532,
+"found": null,
+"industry": "B2B",
+"name": "Trata"
+},
+"trayd": {
+"batch": "Summer 2023",
+"checked": 1797496275.1486888,
+"found": null,
+"industry": "B2B",
+"name": "Trayd"
+},
+"treasury-prime": {
+"batch": "Winter 2018",
+"checked": 1797496239.505888,
+"found": null,
+"industry": "Fintech",
+"name": "Treasury Prime"
+},
+"trellis-ai": {
+"batch": "Winter 2024",
+"checked": 1797496278.524865,
+"found": null,
+"industry": "B2B",
+"name": "Trellis AI"
+},
+"triomics": {
+"batch": "Winter 2021",
+"checked": 1797496266.239887,
+"found": {
+"ats": "ashby",
+"id": "triomics"
+},
+"industry": "Healthcare",
+"name": "Triomics"
+},
+"trm-labs": {
+"batch": "Summer 2019",
+"checked": 1797496249.125238,
+"found": {
+"ats": "ashby",
+"id": "trm-labs"
+},
+"industry": "B2B",
+"name": "TRM Labs"
+},
+"truebiz": {
+"batch": "Summer 2022",
+"checked": 1797496267.5082712,
+"found": null,
+"industry": "B2B",
+"name": "TrueBiz"
+},
+"trueclaim": {
+"batch": "Winter 2024",
+"checked": 1797496280.731206,
+"found": null,
+"industry": "Healthcare",
+"name": "TrueClaim"
+},
+"truevault": {
+"batch": "Winter 2014",
+"checked": 1797496233.6780128,
+"found": null,
+"industry": "B2B",
+"name": "TrueVault"
+},
+"truewind": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595788,
+"found": null,
+"industry": "B2B",
+"name": "Truewind"
+},
+"truss": {
+"batch": "Summer 2021",
+"checked": 1797496266.239947,
+"found": null,
+"industry": "Fintech",
+"name": "Truss"
+},
+"truthsystems": {
+"batch": "Summer 2025",
+"checked": 1797496290.971105,
+"found": null,
+"industry": "B2B",
+"name": "truthsystems"
+},
+"trycardinal-ai": {
+"batch": "Winter 2026",
+"checked": 1797496316.5521312,
+"found": null,
+"industry": "B2B",
+"name": "Cardinal"
+},
+"tsenta": {
+"batch": "Summer 2026",
+"checked": 1797496314.2591228,
+"found": null,
+"industry": "Consumer",
+"name": "Tsenta"
+},
+"tuesday-labs": {
+"batch": "Winter 2024",
+"checked": 1797496277.441853,
+"found": {
+"ats": "ashby",
+"id": "tuesday-labs"
+},
+"industry": "Consumer",
+"name": "Tuesday Labs"
+},
+"turing-labs-inc": {
+"batch": "Winter 2020",
+"checked": 1797496254.498898,
+"found": null,
+"industry": "B2B",
+"name": "Turing Labs Inc."
+},
+"turion-space": {
+"batch": "Summer 2021",
+"checked": 1797496267.508162,
+"found": {
+"ats": "ashby",
+"id": "turion-space"
+},
+"industry": "Industrials",
+"name": "Turion Space"
+},
+"turnstone": {
+"batch": "Winter 2026",
+"checked": 1797496314.2590919,
+"found": null,
+"industry": "B2B",
+"name": "Turnstone"
+},
+"two-dots": {
+"batch": "Summer 2022",
+"checked": 1797496267.508266,
+"found": null,
+"industry": "Fintech",
+"name": "Two Dots"
+},
+"type": {
+"batch": "Winter 2023",
+"checked": 1797496273.7744231,
+"found": null,
+"industry": "Consumer",
+"name": "Type"
+},
+"ubicloud": {
+"batch": "Winter 2024",
+"checked": 1797496277.441033,
+"found": null,
+"industry": "B2B",
+"name": "Ubicloud"
+},
+"ultra": {
+"batch": "Summer 2024",
+"checked": 1797496281.7102861,
+"found": {
+"ats": "ashby",
+"id": "ultra"
+},
+"industry": "Industrials",
+"name": "Ultra"
+},
+"unbound": {
+"batch": "Summer 2024",
+"checked": 1797496282.272651,
+"found": null,
+"industry": "B2B",
+"name": "Unbound"
+},
+"unison": {
+"batch": "Winter 2022",
+"checked": 1797496267.508234,
+"found": null,
+"industry": "Consumer",
+"name": "UNISON"
+},
+"unsiloed-ai": {
+"batch": "Fall 2025",
+"checked": 1797496298.932941,
+"found": null,
+"industry": "B2B",
+"name": "Unsiloed AI"
+},
+"unsloth-ai": {
+"batch": "Summer 2024",
+"checked": 1797496282.2725298,
+"found": null,
+"industry": "B2B",
+"name": "Unsloth AI"
+},
+"untether-labs": {
+"batch": "Winter 2023",
+"checked": 1797496273.774246,
+"found": null,
+"industry": "Healthcare",
+"name": "Untether Labs"
+},
+"unusual": {
+"batch": "Fall 2024",
+"checked": 1797496287.030921,
+"found": {
+"ats": "lever",
+"id": "unusual"
+},
+"industry": "B2B",
+"name": "Unusual"
+},
+"upcodes": {
+"batch": "Summer 2017",
+"checked": 1797496236.835147,
+"found": {
+"ats": "ashby",
+"id": "upcodes"
+},
+"industry": "Real Estate and Construction",
+"name": "UpCodes"
+},
+"uplane": {
+"batch": "Fall 2025",
+"checked": 1797496295.787748,
+"found": {
+"ats": "ashby",
+"id": "uplane"
+},
+"industry": "B2B",
+"name": "Uplane"
+},
+"upsolve": {
+"batch": "Winter 2019",
+"checked": 1797496249.010253,
+"found": null,
+"industry": "Fintech",
+"name": "Upsolve"
+},
+"upsolve-ai": {
+"batch": "Winter 2024",
+"checked": 1797496275.148725,
+"found": null,
+"industry": "B2B",
+"name": "Upsolve AI"
+},
+"uselemma": {
+"batch": "Fall 2025",
+"checked": 1797496302.604012,
+"found": null,
+"industry": "B2B",
+"name": "Lemma"
+},
+"usul": {
+"batch": "Summer 2024",
+"checked": 1797496284.474338,
+"found": {
+"ats": "ashby",
+"id": "usul"
+},
+"industry": "Government",
+"name": "Usul"
+},
+"vanta": {
+"batch": "Winter 2018",
+"checked": 1797496238.6358552,
+"found": {
+"ats": "ashby",
+"id": "vanta"
+},
+"industry": "B2B",
+"name": "Vanta"
+},
+"vapi": {
+"batch": "Winter 2021",
+"checked": 1797496265.41828,
+"found": {
+"ats": "ashby",
+"id": "vapi"
+},
+"industry": "B2B",
+"name": "Vapi"
+},
+"variance": {
+"batch": "Winter 2023",
+"checked": 1797496271.859585,
+"found": {
+"ats": "ashby",
+"id": "variance"
+},
+"industry": "B2B",
+"name": "Variance"
+},
+"variant": {
+"batch": "Fall 2024",
+"checked": 1797496281.710322,
+"found": null,
+"industry": "B2B",
+"name": "Variant"
+},
+"varos": {
+"batch": "Summer 2021",
+"checked": 1797496266.2399108,
+"found": null,
+"industry": "B2B",
+"name": "Varos"
+},
+"vector": {
+"batch": "Winter 2023",
+"checked": 1797496273.774389,
+"found": {
+"ats": "ashby",
+"id": "vector"
+},
+"industry": "B2B",
+"name": "Vector"
+},
+"vector-legal": {
+"batch": "Winter 2026",
+"checked": 1797496303.535349,
+"found": null,
+"industry": "B2B",
+"name": "Vector Legal"
+},
+"vectorshift": {
+"batch": "Summer 2023",
+"checked": 1797496275.147952,
+"found": null,
+"industry": "B2B",
+"name": "VectorShift"
+},
+"vela": {
+"batch": "Winter 2026",
+"checked": 1797496314.396627,
+"found": null,
+"industry": "B2B",
+"name": "Vela"
+},
+"velt": {
+"batch": "Winter 2022",
+"checked": 1797496267.508221,
+"found": null,
+"industry": "B2B",
+"name": "Velt"
+},
+"vena-vitals": {
+"batch": "Summer 2020",
+"checked": 1797496258.932308,
+"found": null,
+"industry": "Healthcare",
+"name": "Vena Vitals"
+},
+"vendora": {
+"batch": "Winter 2023",
+"checked": 1797496273.774441,
+"found": null,
+"industry": "B2B",
+"name": "Vendora"
+},
+"vendra": {
+"batch": "Summer 2024",
+"checked": 1797496284.474255,
+"found": null,
+"industry": "Industrials",
+"name": "Vendra"
+},
+"ventura": {
+"batch": "Winter 2026",
+"checked": 1797496309.550761,
+"found": null,
+"industry": "Industrials",
+"name": "Ventura"
+},
+"venu-ai": {
+"batch": "Winter 2021",
+"checked": 1797496265.9997199,
+"found": null,
+"industry": "B2B",
+"name": "Venu AI"
+},
+"vera-health": {
+"batch": "Summer 2024",
+"checked": 1797496284.47436,
+"found": null,
+"industry": "Healthcare",
+"name": "Vera Health"
+},
+"verdun": {
+"batch": "Fall 2026",
+"checked": 1797496338.908216,
+"found": null,
+"industry": "B2B",
+"name": "Verdun"
+},
+"verge-genomics": {
+"batch": "Summer 2015",
+"checked": 1797496233.67804,
+"found": null,
+"industry": "Healthcare",
+"name": "Verge Genomics"
+},
+"vergesense": {
+"batch": "Summer 2017",
+"checked": 1797496236.835144,
+"found": {
+"ats": "lever",
+"id": "vergesense"
+},
+"industry": "Real Estate and Construction",
+"name": "VergeSense"
+},
+"veritus": {
+"batch": "Summer 2025",
+"checked": 1797496295.576122,
+"found": {
+"ats": "ashby",
+"id": "veritus"
+},
+"industry": "Fintech",
+"name": "Veritus"
+},
+"verne-robotics": {
+"batch": "Summer 2025",
+"checked": 1797496290.9711301,
+"found": null,
+"industry": "Industrials",
+"name": "Verne Robotics"
+},
+"vernius-systems-inc": {
+"batch": "Summer 2026",
+"checked": 1797496332.6200802,
+"found": null,
+"industry": "Industrials",
+"name": "Vernius Systems, Inc."
+},
+"versable": {
+"batch": "Winter 2022",
+"checked": 1797496267.508199,
+"found": null,
+"industry": "B2B",
+"name": "Versable"
+},
+"veryfi-inc": {
+"batch": "Winter 2017",
+"checked": 1797496236.835134,
+"found": null,
+"industry": "B2B",
+"name": "Veryfi, Inc."
+},
+"vetcove": {
+"batch": "Summer 2016",
+"checked": 1797496236.1098728,
+"found": {
+"ats": "ashby",
+"id": "vetcove"
+},
+"industry": "B2B",
+"name": "Vetcove"
+},
+"videogen": {
+"batch": "Summer 2024",
+"checked": 1797496282.272536,
+"found": null,
+"industry": "B2B",
+"name": "VideoGen"
+},
+"vinci-games": {
+"batch": "Summer 2022",
+"checked": 1797496268.5236511,
+"found": null,
+"industry": "Consumer",
+"name": "Vinci Games"
+},
+"visibl-semiconductors": {
+"batch": "Winter 2026",
+"checked": 1797496311.121763,
+"found": null,
+"industry": "B2B",
+"name": "Visibl Semiconductors"
+},
+"vitable-health": {
+"batch": "Summer 2020",
+"checked": 1797496256.475712,
+"found": null,
+"industry": "Healthcare",
+"name": "Vitable Health"
+},
+"vitalize": {
+"batch": "Winter 2023",
+"checked": 1797496271.8595898,
+"found": {
+"ats": "ashby",
+"id": "vitalize"
+},
+"industry": "Healthcare",
+"name": "Vitalize"
+},
+"voiceops": {
+"batch": "Winter 2017",
+"checked": 1797496236.8351202,
+"found": null,
+"industry": "B2B",
+"name": "Voiceops"
+},
+"voiceos": {
+"batch": "Spring 2025",
+"checked": 1797496289.648889,
+"found": null,
+"industry": "Consumer",
+"name": "VoiceOS"
+},
+"voicepanel": {
+"batch": "Winter 2024",
+"checked": 1797496280.731147,
+"found": null,
+"industry": "B2B",
+"name": "Voicepanel"
+},
+"volantio": {
+"batch": "Winter 2009",
+"checked": 1797496231.825989,
+"found": null,
+"industry": "B2B",
+"name": "Volantio"
+},
+"volaren": {
+"batch": "Fall 2026",
+"checked": 1797496338.908226,
+"found": null,
+"industry": "Fintech",
+"name": "Volaren"
+},
+"volta-labs-inc": {
+"batch": "Winter 2019",
+"checked": 1797496249.010251,
+"found": null,
+"industry": "Healthcare",
+"name": "Volta Labs, Inc."
+},
+"voltair": {
+"batch": "Winter 2026",
+"checked": 1797496304.279888,
+"found": null,
+"industry": "Industrials",
+"name": "Voltair"
+},
+"voltic": {
+"batch": "Summer 2022",
+"checked": 1797496267.508276,
+"found": null,
+"industry": "Industrials",
+"name": "Voltic"
+},
+"vooma": {
+"batch": "Winter 2023",
+"checked": 1797496271.859565,
+"found": {
+"ats": "ashby",
+"id": "vooma"
+},
+"industry": "B2B",
+"name": "Vooma"
+},
+"vori": {
+"batch": "Winter 2020",
+"checked": 1797496254.498912,
+"found": {
+"ats": "ashby",
+"id": "vori"
+},
+"industry": "B2B",
+"name": "Vori"
+},
+"vouch": {
+"batch": "Summer 2019",
+"checked": 1797496249.0102751,
+"found": null,
+"industry": "Fintech",
+"name": "Vouch"
+},
+"vouchwealth": {
+"batch": "Fall 2026",
+"checked": 1797496338.908181,
+"found": null,
+"industry": "Fintech",
+"name": "Vouch"
+},
+"voyager": {
+"batch": "Fall 2026",
+"checked": 1797496338.907937,
+"found": null,
+"industry": "B2B",
+"name": "Voyager"
+},
+"voygr": {
+"batch": "Winter 2026",
+"checked": 1797496315.3199492,
+"found": null,
+"industry": "B2B",
+"name": "VOYGR"
+},
+"vulcan-technologies": {
+"batch": "Summer 2025",
+"checked": 1797496295.5761049,
+"found": null,
+"industry": "B2B",
+"name": "Vulcan Technologies"
+},
+"waddle-labs": {
+"batch": "Summer 2026",
+"checked": 1797496305.8580632,
+"found": null,
+"industry": "Industrials",
+"name": "Waddle Labs"
+},
+"wardstone": {
+"batch": "Fall 2025",
+"checked": 1797496296.976347,
+"found": null,
+"industry": "Industrials",
+"name": "Wardstone"
+},
+"warpbuild": {
+"batch": "Summer 2021",
+"checked": 1797496266.239945,
+"found": null,
+"industry": "B2B",
+"name": "WarpBuild"
+},
+"wasmer": {
+"batch": "Summer 2019",
+"checked": 1797496250.9438012,
+"found": null,
+"industry": "B2B",
+"name": "Wasmer"
+},
+"wavelength": {
+"batch": "Winter 2024",
+"checked": 1797496278.524745,
+"found": null,
+"industry": "B2B",
+"name": "Wavelength"
+},
+"wayco": {
+"batch": "Winter 2026",
+"checked": 1797496316.235399,
+"found": null,
+"industry": "B2B",
+"name": "Wayco"
+},
+"waydev": {
+"batch": "Winter 2021",
+"checked": 1797496265.99975,
+"found": null,
+"industry": "B2B",
+"name": "Waydev"
+},
+"wayline": {
+"batch": "Summer 2025",
+"checked": 1797496288.758632,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Wayline"
+},
+"weave-3": {
+"batch": "Winter 2025",
+"checked": 1797496287.0474648,
+"found": null,
+"industry": "B2B",
+"name": "Weave"
+},
+"weave-robotics": {
+"batch": "Summer 2024",
+"checked": 1797496282.2727082,
+"found": null,
+"industry": "Industrials",
+"name": "Weave Robotics"
+},
+"webflow": {
+"batch": "Summer 2013",
+"checked": 1797496232.346983,
+"found": {
+"ats": "ashby",
+"id": "webflow"
+},
+"industry": "B2B",
+"name": "Webflow"
+},
+"wedge": {
+"batch": "Summer 2025",
+"checked": 1797496291.694946,
+"found": null,
+"industry": "Healthcare",
+"name": "Wedge"
+},
+"weekday": {
+"batch": "Winter 2021",
+"checked": 1797496262.910558,
+"found": null,
+"industry": "B2B",
+"name": "Weekday"
+},
+"weekend-fmr-volley": {
+"batch": "Winter 2018",
+"checked": 1797496239.5059001,
+"found": null,
+"industry": "Consumer",
+"name": "Weekend (fmr. Volley)"
+},
+"wefunder": {
+"batch": "Winter 2013",
+"checked": 1797496232.2258391,
+"found": null,
+"industry": "Fintech",
+"name": "Wefunder"
+},
+"westgate": {
+"batch": "Summer 2024",
+"checked": 1797496284.47415,
+"found": null,
+"industry": "Industrials",
+"name": "Westgate"
+},
+"whatnot": {
+"batch": "Winter 2020",
+"checked": 1797496254.498893,
+"found": null,
+"industry": "Consumer",
+"name": "Whatnot"
+},
+"whitespace": {
+"batch": "Summer 2026",
+"checked": 1797496332.619714,
+"found": null,
+"industry": "B2B",
+"name": "Whitespace"
+},
+"willow": {
+"batch": "Spring 2025",
+"checked": 1797496282.272674,
+"found": null,
+"industry": "Consumer",
+"name": "Willow"
+},
+"wingman-law": {
+"batch": "Fall 2026",
+"checked": 1797496312.3584142,
+"found": null,
+"industry": "B2B",
+"name": "Wingman Law"
+},
+"within": {
+"batch": "Summer 2018",
+"checked": 1797496247.874889,
+"found": null,
+"industry": "B2B",
+"name": "Within"
+},
+"women-who-code": {
+"batch": "Summer 2016",
+"checked": 1797496236.109882,
+"found": null,
+"industry": "Unspecified",
+"name": "Women Who Code"
+},
+"wonderly": {
+"batch": "Winter 2020",
+"checked": 1797496254.498847,
+"found": {
+"ats": "ashby",
+"id": "wonderly"
+},
+"industry": "B2B",
+"name": "Wonderly"
+},
+"workers-io": {
+"batch": "Fall 2026",
+"checked": 1797496338.9080162,
+"found": null,
+"industry": "B2B",
+"name": "Workers IO"
+},
+"wright-electric": {
+"batch": "Winter 2017",
+"checked": 1797496236.835136,
+"found": null,
+"industry": "Industrials",
+"name": "Wright Electric"
+},
+"y-combinator": {
+"batch": "Unspecified",
+"checked": 1797496231.627828,
+"found": null,
+"industry": "Fintech",
+"name": "Y Combinator"
+},
+"yarn-2": {
+"batch": "Winter 2024",
+"checked": 1797496280.731223,
+"found": null,
+"industry": "B2B",
+"name": "Yarn"
+},
+"yn": {
+"batch": "Summer 2023",
+"checked": 1797496273.774511,
+"found": null,
+"industry": "Consumer",
+"name": "Y/n"
+},
+"yondu": {
+"batch": "Winter 2024",
+"checked": 1797496280.7311559,
+"found": null,
+"industry": "Industrials",
+"name": "Yondu"
+},
+"youshift": {
+"batch": "Winter 2025",
+"checked": 1797496284.474218,
+"found": null,
+"industry": "B2B",
+"name": "YouShift"
+},
+"yuma-ai": {
+"batch": "Winter 2023",
+"checked": 1797496273.774505,
+"found": null,
+"industry": "B2B",
+"name": "Yuma AI"
+},
+"yummy-future": {
+"batch": "Summer 2019",
+"checked": 1797496250.943777,
+"found": null,
+"industry": "Industrials",
+"name": "Yummy Future"
+},
+"zapier": {
+"batch": "Summer 2012",
+"checked": 1797496231.8259919,
+"found": {
+"ats": "ashby",
+"id": "zapier"
+},
+"industry": "B2B",
+"name": "Zapier"
+},
+"zarna": {
+"batch": "Fall 2025",
+"checked": 1797496305.040787,
+"found": null,
+"industry": "B2B",
+"name": "Zarna"
+},
+"zatanna": {
+"batch": "Winter 2026",
+"checked": 1797496309.2717881,
+"found": null,
+"industry": "B2B",
+"name": "Zatanna"
+},
+"zaymo": {
+"batch": "Winter 2024",
+"checked": 1797496280.730716,
+"found": null,
+"industry": "B2B",
+"name": "Zaymo"
+},
+"zensors-inc": {
+"batch": "Summer 2021",
+"checked": 1797496267.508127,
+"found": null,
+"industry": "B2B",
+"name": "Zensors"
+},
+"zentail": {
+"batch": "Summer 2012",
+"checked": 1797496231.825991,
+"found": null,
+"industry": "B2B",
+"name": "Zentail"
+},
+"zenysis": {
+"batch": "Winter 2016",
+"checked": 1797496236.109866,
+"found": null,
+"industry": "Government",
+"name": "Zenysis"
+},
+"zep-ai": {
+"batch": "Winter 2024",
+"checked": 1797496280.731175,
+"found": null,
+"industry": "B2B",
+"name": "Zep AI"
+},
+"zettascale-computing": {
+"batch": "Summer 2024",
+"checked": 1797496284.4741938,
+"found": null,
+"industry": "Industrials",
+"name": "Zettascale Computing"
+},
+"zip": {
+"batch": "Summer 2020",
+"checked": 1797496254.498944,
+"found": {
+"ats": "ashby",
+"id": "zip"
+},
+"industry": "B2B",
+"name": "Zip"
+},
+"zolvo": {
+"batch": "Spring 2026",
+"checked": 1797496323.0519948,
+"found": null,
+"industry": "Fintech",
+"name": "Zolvo"
+},
+"zuddl": {
+"batch": "Summer 2020",
+"checked": 1797496258.9323351,
+"found": null,
+"industry": "B2B",
+"name": "Zuddl"
+},
+"zudo": {
+"batch": "Winter 2023",
+"checked": 1797496268.612354,
+"found": null,
+"industry": "B2B",
+"name": "Zudo"
+}
+}
