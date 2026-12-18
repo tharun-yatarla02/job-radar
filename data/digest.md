@@ -1,44 +1,44 @@
 # Job radar digest — 2026-12-18
 
-40 new matches in the last 24 hours (2137 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2170 open in total). Full list: the radar website.
 
-- **81** · [Research Scientist Intern](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) — PhysicsX · NYC · intern
-- **80** · [AI Infra Engineer -- Early Career](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265) — Goaly · Palo Alto, CA, USA · new grad
-- **80** · [Associate AI Software Engineer](https://job-boards.greenhouse.io/evio/jobs/4765515005) — Evio · Remote, United States, Remote in USA · new grad
-- **78** · [Software Engineer Intern — AI Foundry & Digital Growth](https://job-boards.greenhouse.io/prophet/jobs/4765482005) — Prophet · New York, NYC · intern
-- **78** · [Research Scientist Intern - Summer 2027](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) — PhysicsX · New York, United States · intern
+- **82** · [AI Research Engineering Intern (Summer '27)](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e) — Kira · New York, Remote · intern
+- **76** · [Copy of Copy of Data Scientist](https://jobs.smartrecruiters.com/JobsForHumanity/744000167937079) — Jobs for Humanity · New York, NY, US (Remote) · open
+- **76** · [Copy of Data Scientist](https://jobs.smartrecruiters.com/JobsForHumanity/744000167936449) — Jobs for Humanity · Los Angeles, CA, US (Remote) · open
 - **76** · [Data Scientist](https://jobs.smartrecruiters.com/JobsForHumanity/744000167867727) — Jobs for Humanity · Atlanta, GA, US (Remote) · open
-- **76** · [Data Scientist](https://jobs.ashbyhq.com/aurora-operations-inc/434dbfb2-9933-4cbd-a9dc-ef8350dc2544) — Aurora Innovation · Pittsburgh, PA, Remote · open
-- **76** · [Newsroom AI and Automation Developer](https://job-boards.greenhouse.io/hearst/jobs/4553977009) — Hearst · Dallas, TX, United States · open
-- **74** · [Especialista Power BI - Reemplazo](https://jobs.smartrecruiters.com/SGS/744000167753479) — Société Générale de Surveillance (SGS) · Pudahuel, Región Metropolitana, CL (Remote) · open
-- **74** · [Software Engineer (Early Career)](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565) — Gauntlet Networks · New York City / San Francisco / Los Angeles / Remote · new grad
+- **76** · [Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)](https://www.amazon.jobs/en/jobs/10633721/software-development-engineer-measurement-ad-tech-and-data-science-mads) — Amazon · Austin, Texas, USA · open
+- **72** · [Copy of Copy of Data Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167937934) — Jobs for Humanity · San Diego, CA, US (Remote) · open
+- **72** · [Copy of Data Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167937981) — Jobs for Humanity · Philadelphia, PA, US (Remote) · open
 - **72** · [Data Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167866589) — Jobs for Humanity · Dallas, TX, US (Remote) · open
 - **70** · [ServiceNow AI Developer](https://jobs.smartrecruiters.com/BoschGroup/744000167808616) — Robert Bosch Venture Capital · bengaluru, IN · open
+- **70** · [Applied Scientist, Artificial General Intelligence, Frontier AI](https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai) — Amazon · Bellevue, Washington, USA · open
 - **70** · [AI Test Engineer - VLabs](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Automation-Test-Analyst---Senior-Manager_REQ908215) — Vialto Partners · n/a · open
-- **65** · [AI Interactions Engineer, CX](https://boards.eu.greenhouse.io/nice/jobs/5082190101?gh_jid=5082190101) — NiCE · USA - Remote · open
+- **69** · [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) — Anthropic · San Francisco, CA, SF · new grad ✅ sponsors
+- **68** · [WFM Reporting Analyst](https://job-boards.greenhouse.io/tactilemedical/jobs/4538021009) — Tactile Medical · Minneapolis, Minnesota · open
+- **68** · [Ford Connected Services Data Analyst](https://jobs.smartrecruiters.com/MSXInternational/3743990017534425) — MSX International · Dearborn, MI, US · open
+- **67** · [AI Engineer, Agents](https://jobs.ashbyhq.com/Hippocratic%20AI/da0eeadb-b509-4598-b2c0-be6d3408785b) — Hippocratic AI · Menlo Park, CA · open
+- **67** · [Decision Scientist](https://jobs.ashbyhq.com/ibotta/1e13de02-5768-4d2d-9491-2aaab29197e9) — ibotta · Hybrid - Denver, Remote · open
+- **66** · [Product Analytics Analyst, Insights & Visualizations](https://job-boards.greenhouse.io/cooksys/jobs/5515699008) — Cook Systems · Memphis, TN · open
+- **66** · [Data Analyst](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903109) — Jobs for Humanity · Phoenix, AZ, US (Remote) · open
+- **66** · [Remote Data Analyst](https://jobs.smartrecruiters.com/JobsForHumanity/744000167902720) — Jobs for Humanity · Los Angeles, CA, US (Remote) · open
 - **63** · [Growth Analytics Intern, Applied AI](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) — Pika · Palo Alto HQ · intern
-- **62** · [Consultant, Data Analytics](https://jobs.lever.co/beghouconsulting/fd135d5c-fe80-475d-940f-d2a2443073f5) — Beghou Consulting · Rockville · open
-- **60** · [Commercial Operations Analyst](https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f) — ClickHouse · United States, Remote · open
+- **63** · [AI/ML Computational Scientist Intern](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) — Accenture · Boston, MA, Seattle, WA · intern
+- **62** · [Product Data Scientist - Antwerp](https://jobs.ashbyhq.com/conveo/79886509-56ef-405b-be91-2dd3fa692d3b) — Conveo.ai · Antwerp, New York · open
+- **62** · [Product Data Scientist - New York](https://jobs.ashbyhq.com/conveo/14c0a90f-09a1-420d-b9b6-226747e1ef9b) — Conveo.ai · New York, Antwerp · open
+- **62** · [Product Data Scientist - London](https://jobs.ashbyhq.com/conveo/062bd392-8258-4f3f-b3f6-61d7425c3806) — Conveo.ai · London, New York · open
+- **60** · [Databricks Data Engineer](https://job-boards.greenhouse.io/capco/jobs/8500433) — Capco · Slovakia - Kosice · open
+- **59** · [Legal AI Deployment Strategist](https://job-boards.greenhouse.io/mitratech/jobs/8473647) — Mitratech · Remote US · open
 - **59** · [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) — NVIDIA · Salt Lake City, UT, Austin, TX · new grad
-- **59** · [Data Analyst](https://jobs.smartrecruiters.com/SOSi1/3743990017521066) — SOSi · Reston, VA, US, El Paso, TX, US · open
+- **59** · [Applied Scientist, Sales AI](https://www.amazon.jobs/en/jobs/10632435/applied-scientist-sales-ai) — Amazon · Seattle, Washington, USA · open
+- **58** · [Backend Software Engineer, Infrastructure](https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d) — Mercor · San Francisco · open
 - **58** · [Trust & Safety Specialist, Short Drama & AI-Generated Content](https://job-boards.greenhouse.io/newsbreak/jobs/4737355006) — NewsBreak · Mountain View, California, United States · open
-- **58** · [Business Analyst](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Business-Analyst_R26_6829) — 7-Eleven · SSC Irving TX · open
-- **56** · [Generalist AI Trainer - Visual Evaluator](https://apply.workable.com/weekday-1/j/B479FCC76D/apply) — Weekday AI · Remote in USA · new grad
+- **58** · [Software Engineer- AI/ML, Amazon Neuron Training](https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training) — Amazon · Seattle, Washington, USA · open
+- **57** · [Full Stack Engineer](https://jobs.ashbyhq.com/mednet/7dfb6143-182a-49f0-b232-46bf1ded0da1) — Mednet · New York City, NY, USA · open
+- **57** · [AI Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) — Proofpoint · Washington, Toronto, ON, Canada · intern
+- **56** · [Associate AI Engineer](https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors) — Scotiabank · Dallas, TX · new grad
+- **56** · [Applied Data Scientist - User Insights](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093) — Dell Technologies · Austin, TX · new grad
+- **56** · [AI Data Scientist Intern](https://job-boards.greenhouse.io/tanium/jobs/8176472) — Tanium · Durham, NC (Hybrid); Emeryville, CA (Hybrid), Emeryville, CA · intern ⛔ citizens only
+- **56** · [AI & Business Solutions Analyst](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e) — Harwood International · Dallas, TX · new grad
+- **55** · [Generative Video Specialist, AI - US (remote)](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4559756009) — Fanatics · New York, NY, United States · open
 - **55** · [Creative Technologist (AI Design Engineer)](https://jobs.ashbyhq.com/embedding-vc/19ad5a6d-0f9f-4294-bb0c-d6d338eb1c37) — Embedding VC · San Carlos, CA, Remote · open ✅ sponsors
 - **55** · [AI Analyst](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) — Kin Insurance · Remote, Remote · open
-- **54** · [AI & Automation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) — Corsair · Milpitas, CA · intern
-- **54** · [Analytics Engineer I - FinTech](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101) — StubHub · New York, New York, United States · open
-- **54** · [Business Intelligence Developer](https://job-boards.greenhouse.io/woolpert/jobs/4541376009) — Woolpert · Remote - United States · open ⚠️ no sponsorship
-- **54** · [Digital Data Analyst](https://jobs.smartrecruiters.com/AECOM2/744000167663514) — AECOM · Birmingham, GB · open ⚠️ no sponsorship
-- **53** · [AI Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) — Micron Technology · Boise, ID · new grad
-- **52** · [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) — Prosper Global · Remote in USA · intern
-- **52** · [Business Analyst Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761804) — Northwestern Medicine · Chicago, IL, US · new grad
-- **51** · [AI Innovation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) — Corsair · Milpitas, CA · intern
-- **51** · [Forward Deployed Creatives](https://jobs.ashbyhq.com/embedding-vc/9f962a09-2ee9-4ec3-83f7-450f60461bab) — Embedding VC · San Carlos, CA, Remote · open ✅ sponsors
-- **51** · [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) — Corsair · Milpitas, CA · intern
-- **51** · [AI Engineering Co-op](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors) — Skyworks · United States · intern
-- **51** · [Applied AI/ML Research Solutions Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) — Nokia · New Providence, NJ · intern
-- **51** · [AI-RAN Systems Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) — Nokia · New Jersey · intern
-- **51** · [Data Science Intern](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) — NinjaHoldings · Chicago, IL · intern
-- **50** · [Research Scientist](https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017) — Computational Physics · Washington, DC · new grad
-- **49** · [Systems Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) — Corsair · Milpitas, CA · intern
