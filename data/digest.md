@@ -1,44 +1,44 @@
-# Job radar digest — 2026-12-17
+# Job radar digest — 2026-12-18
 
-40 new matches in the last 24 hours (2055 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2126 open in total). Full list: the radar website.
 
-- **81** · [Research Scientist Intern](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) — PhysicsX · New York, United States, NYC · intern
+- **81** · [Research Scientist Intern](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) — PhysicsX · NYC · intern
 - **80** · [AI Infra Engineer -- Early Career](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265) — Goaly · Palo Alto, CA, USA · new grad
 - **80** · [Associate AI Software Engineer](https://job-boards.greenhouse.io/evio/jobs/4765515005) — Evio · Remote, United States, Remote in USA · new grad
+- **78** · [Software Engineer Intern — AI Foundry & Digital Growth](https://job-boards.greenhouse.io/prophet/jobs/4765482005) — Prophet · New York, NYC · intern
 - **78** · [Research Scientist Intern - Summer 2027](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) — PhysicsX · New York, United States · intern
 - **76** · [Data Scientist](https://jobs.ashbyhq.com/aurora-operations-inc/434dbfb2-9933-4cbd-a9dc-ef8350dc2544) — Aurora Innovation · Pittsburgh, PA, Remote · open
 - **76** · [Newsroom AI and Automation Developer](https://job-boards.greenhouse.io/hearst/jobs/4553977009) — Hearst · Dallas, TX, United States · open
-- **75** · [Software Engineer Intern — AI Foundry & Digital Growth](https://job-boards.greenhouse.io/prophet/jobs/4765482005) — Prophet · New York · intern
 - **74** · [Especialista Power BI - Reemplazo](https://jobs.smartrecruiters.com/SGS/744000167753479) — Société Générale de Surveillance (SGS) · Pudahuel, Región Metropolitana, CL (Remote) · open
 - **74** · [Software Engineer (Early Career)](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565) — Gauntlet Networks · New York City / San Francisco / Los Angeles / Remote · new grad
 - **70** · [AI Test Engineer - VLabs](https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Automation-Test-Analyst---Senior-Manager_REQ908215) — Vialto Partners · n/a · open
-- **66** · [Data Engineer I, Veritas, Security Tools Foundation](https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation) — Amazon · Seattle, Washington, USA · open
 - **65** · [AI Interactions Engineer, CX](https://boards.eu.greenhouse.io/nice/jobs/5082190101?gh_jid=5082190101) — NiCE · USA - Remote · open
-- **65** · [Data Engineer, Business Units - Go](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525) — Superhuman · Hub - San Francisco, Hub - Seattle · open
-- **65** · [Applied Scientist - Chip Design / Semiconductor](https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0) — Mistral AI · Paris, New York · open
+- **63** · [Growth Analytics Intern, Applied AI](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) — Pika · Palo Alto HQ · intern
 - **62** · [Consultant, Data Analytics](https://jobs.lever.co/beghouconsulting/fd135d5c-fe80-475d-940f-d2a2443073f5) — Beghou Consulting · Rockville · open
 - **60** · [Commercial Operations Analyst](https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f) — ClickHouse · United States, Remote · open
+- **59** · [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) — NVIDIA · Salt Lake City, UT, Austin, TX · new grad
 - **59** · [Data Analyst](https://jobs.smartrecruiters.com/SOSi1/3743990017521066) — SOSi · Reston, VA, US, El Paso, TX, US · open
-- **59** · [AI/ML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200700410) — Apple · SF · new grad
+- **58** · [Trust & Safety Specialist, Short Drama & AI-Generated Content](https://job-boards.greenhouse.io/newsbreak/jobs/4737355006) — NewsBreak · Mountain View, California, United States · open
 - **58** · [Business Analyst](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Business-Analyst_R26_6829) — 7-Eleven · SSC Irving TX · open
-- **57** · [Networking and Machine Learning Research Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) — RTX · Cambridge, MA · intern
-- **57** · [NLP Engineer Intern - Artificial General Intelligence](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) — Amazon · Boston, MA · intern
 - **56** · [Generalist AI Trainer - Visual Evaluator](https://apply.workable.com/weekday-1/j/B479FCC76D/apply) — Weekday AI · Remote in USA · new grad
 - **56** · [AI Field Developer](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) — WhiteMatter · Remote in USA · new grad
-- **56** · [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) — Apple · Cupertino, CA · new grad
-- **56** · [Machine Learning Scientist - Frontier Research, AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) — Genentech · NYC · new grad
-- **56** · [AI Engineer Entry Level](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) — Red Hawk Technologies · Remote in USA · new grad
+- **55** · [Creative Technologist (AI Design Engineer)](https://jobs.ashbyhq.com/embedding-vc/19ad5a6d-0f9f-4294-bb0c-d6d338eb1c37) — Embedding VC · San Carlos, CA, Remote · open ✅ sponsors
+- **55** · [AI Analyst](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) — Kin Insurance · Remote, Remote · open
 - **54** · [Analytics Engineer I - FinTech](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101) — StubHub · New York, New York, United States · open
+- **54** · [Business Intelligence Developer](https://job-boards.greenhouse.io/woolpert/jobs/4541376009) — Woolpert · Remote - United States · open ⚠️ no sponsorship
 - **54** · [Digital Data Analyst](https://jobs.smartrecruiters.com/AECOM2/744000167663514) — AECOM · Birmingham, GB · open ⚠️ no sponsorship
 - **54** · [AI Scientist, RSI](https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d) — Mistral AI · Paris, Palo Alto · open
-- **54** · [AI/ML Resident - Human Centered Machine Learning](https://jobs.apple.com/en-us/details/200700397) — Apple · Pittsburgh, PA · intern
-- **54** · [Machine Learning Software Engineer Intern - Information Security](https://www.tesla.com/careers/search/job/293242) — Tesla · Bellevue, WA · intern
-- **54** · [Analytics Developer 1](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) — Martin Sprocket & Gear · Arlington, TX · new grad
-- **54** · [Applied Researcher - Applied AI](https://jobs.ashbyhq.com/1x/0ac33259-1b12-447c-95a3-d2d0c6b1a996) — 1X · San Carlos, CA · open
 - **53** · [AI Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) — Micron Technology · Boise, ID · new grad
-- **53** · [AI/ML Engineer](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1) — Booz Allen · Arlington County, Arlington, VA · new grad
-- **53** · [Applied Scientist, AGI Web Search](https://www.amazon.jobs/en/jobs/10632039/applied-scientist-agi-web-search) — Amazon · Sunnyvale, California, USA · open
+- **52** · [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) — Prosper Global · Remote in USA · intern
 - **52** · [Business Analyst Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761804) — Northwestern Medicine · Chicago, IL, US · new grad
-- **52** · [Student Data Analyst](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444) — University of Texas at Austin · Austin, TX · intern
-- **52** · [SoC Systems Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS](https://www.amazon.jobs/en/jobs/10632513/soc-systems-software-engineer-annapurna-labs-machine-learning-accelerators-aws) — Amazon · Cupertino, California, USA · open
+- **51** · [Forward Deployed Creatives](https://jobs.ashbyhq.com/embedding-vc/9f962a09-2ee9-4ec3-83f7-450f60461bab) — Embedding VC · San Carlos, CA, Remote · open ✅ sponsors
+- **51** · [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) — Corsair · Milpitas, CA · intern
 - **51** · [AI Engineering Co-op](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors) — Skyworks · United States · intern
+- **51** · [Applied AI/ML Research Solutions Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) — Nokia · New Providence, NJ · intern
+- **51** · [AI-RAN Systems Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) — Nokia · New Jersey · intern
+- **51** · [Data Science Intern](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) — NinjaHoldings · Chicago, IL · intern
+- **49** · [Forward Deployed Creatives_Webinars & Events](https://jobs.ashbyhq.com/embedding-vc/9b64636b-1c48-421e-9e8c-d2ce35e42fd1) — Embedding VC · San Francisco Bay Area, Remote · open ✅ sponsors
+- **49** · [Software Engineer, GTM](https://jobs.ashbyhq.com/embedding-vc/868b2cb4-ff65-440a-98c1-d97888018990) — Embedding VC · San Carlos, CA, Remote · open ✅ sponsors
+- **49** · [Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) — Roblox · San Mateo, CA · intern
+- **49** · [Analytics Support Analyst](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167763459) — Northwestern Medicine · Chicago, IL, US, Chicago, IL · open
+- **48** · [Data Analyst](https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst) — Good Apple · NYC · new grad

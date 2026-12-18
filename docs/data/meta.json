@@ -1,58 +1,56 @@
 {
- "generated": "2026-12-17T22:10:00+00:00",
- "seconds": 181,
- "total": 2055,
+ "generated": "2026-12-18T05:28:26+00:00",
+ "seconds": 169,
+ "total": 2126,
  "by_source": {
-  "Simplify New Grad": 231,
-  "Ashby": 464,
-  "Simplify Internships": 620,
-  "Workday": 102,
-  "Greenhouse": 433,
-  "Lever": 111,
-  "Amazon Jobs": 32,
-  "SmartRecruiters": 122,
+  "Simplify New Grad": 234,
+  "Ashby": 466,
+  "Simplify Internships": 616,
+  "Workday": 128,
+  "Greenhouse": 465,
+  "Lever": 110,
+  "Amazon Jobs": 33,
+  "SmartRecruiters": 134,
   "HN Who's Hiring": 1
  },
  "by_family": {
-  "ds_ml_ai": 1059,
-  "data_eng": 165,
-  "power_platform": 81,
-  "analyst_bi": 312,
-  "software_ai": 438
+  "ds_ml_ai": 1101,
+  "data_eng": 168,
+  "power_platform": 93,
+  "analyst_bi": 336,
+  "software_ai": 428
  },
  "by_level": {
-  "new_grad": 292,
-  "intern": 811,
-  "open": 952
+  "new_grad": 297,
+  "intern": 815,
+  "open": 1014
  },
  "counts": {
   "raw_remotive": 36,
-  "raw_simplify": 3557,
+  "raw_simplify": 3537,
   "raw_remoteok": 100,
   "raw_hn": 13,
-  "raw_amazon": 421,
-  "portals_ok": 2365,
-  "portals_failed": 471,
+  "raw_amazon": 422,
+  "portals_ok": 2359,
+  "portals_failed": 472,
   "fail_reasons": {
-   "HTTP 404": 82,
-   "HTTP 429": 23,
-   "budget": 365,
-   "HTTP 403": 1
+   "HTTP 404": 81,
+   "HTTP 429": 28,
+   "budget": 362,
+   "HTTP 422": 1
   },
   "workday_refused": {
    "workday:wd5": 85,
-   "workday:wd1": 109,
-   "workday:wd3": 24,
-   "workday:wd103": 8,
-   "workday:wd503": 2,
-   "workday:wd501": 6,
-   "host:boards-api.greenhouse.io": 71
+   "workday:wd1": 103,
+   "workday:wd3": 21,
+   "workday:wd103": 9,
+   "workday:wd501": 7,
+   "workday:wd503": 7,
+   "host:boards-api.greenhouse.io": 61
   }
  },
- "errors": [
-  "workday Marmon Holdings: HTTP 403"
- ],
- "errors_total": 1,
+ "errors": [],
+ "errors_total": 0,
  "families": {
   "ds_ml_ai": "Data Science / ML / AI",
   "power_platform": "Power Platform / Business Analyst",
