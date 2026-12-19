@@ -1,15 +1,12 @@
 # Job radar digest — 2026-12-19
 
-40 new matches in the last 24 hours (2162 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2175 open in total). Full list: the radar website.
 
 - **82** · [AI Research Engineering Intern (Summer '27)](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e) — Kira · New York, Remote · intern
 - **76** · [Copy of Copy of Data Scientist](https://jobs.smartrecruiters.com/JobsForHumanity/744000167937079) — Jobs for Humanity · New York, NY, US (Remote) · open
 - **76** · [Copy of Data Scientist](https://jobs.smartrecruiters.com/JobsForHumanity/744000167936449) — Jobs for Humanity · Los Angeles, CA, US (Remote) · open
-- **76** · [Data Scientist](https://jobs.smartrecruiters.com/JobsForHumanity/744000167867727) — Jobs for Humanity · Atlanta, GA, US (Remote) · open
 - **72** · [Copy of Copy of Data Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167937934) — Jobs for Humanity · San Diego, CA, US (Remote) · open
 - **72** · [Copy of Data Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167937981) — Jobs for Humanity · Philadelphia, PA, US (Remote) · open
-- **72** · [Data Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167866589) — Jobs for Humanity · Dallas, TX, US (Remote) · open
-- **70** · [ServiceNow AI Developer](https://jobs.smartrecruiters.com/BoschGroup/744000167808616) — Robert Bosch Venture Capital · bengaluru, IN · open
 - **69** · [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) — Anthropic · San Francisco, CA, SF · new grad ✅ sponsors
 - **68** · [WFM Reporting Analyst](https://job-boards.greenhouse.io/tactilemedical/jobs/4538021009) — Tactile Medical · Minneapolis, Minnesota · open
 - **68** · [Ford Connected Services Data Analyst](https://jobs.smartrecruiters.com/MSXInternational/3743990017534425) — MSX International · Dearborn, MI, US · open
@@ -22,7 +19,6 @@
 - **62** · [Product Data Scientist - Antwerp](https://jobs.ashbyhq.com/conveo/79886509-56ef-405b-be91-2dd3fa692d3b) — Conveo.ai · Antwerp, New York · open
 - **62** · [Product Data Scientist - New York](https://jobs.ashbyhq.com/conveo/14c0a90f-09a1-420d-b9b6-226747e1ef9b) — Conveo.ai · New York, Antwerp · open
 - **62** · [Product Data Scientist - London](https://jobs.ashbyhq.com/conveo/062bd392-8258-4f3f-b3f6-61d7425c3806) — Conveo.ai · London, New York · open
-- **60** · [Databricks Data Engineer](https://job-boards.greenhouse.io/capco/jobs/8500433) — Capco · Slovakia - Kosice · open
 - **59** · [Legal AI Deployment Strategist](https://job-boards.greenhouse.io/mitratech/jobs/8473647) — Mitratech · Remote US · open
 - **58** · [Backend Software Engineer, Infrastructure](https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d) — Mercor · San Francisco · open
 - **57** · [Full Stack Engineer](https://jobs.ashbyhq.com/mednet/7dfb6143-182a-49f0-b232-46bf1ded0da1) — Mednet · New York City, NY, USA · open
@@ -31,14 +27,18 @@
 - **56** · [AI Data Scientist Intern](https://job-boards.greenhouse.io/tanium/jobs/8176472) — Tanium · Emeryville, CA, Durham, NC · intern ⛔ citizens only
 - **56** · [AI & Business Solutions Analyst](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e) — Harwood International · Dallas, TX · new grad
 - **55** · [Generative Video Specialist, AI - US (remote)](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4559756009) — Fanatics · New York, NY, United States · open
+- **54** · [Physical Systems & AI Spring Intern (Austin)](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e) — Exowatt · Austin, TX, Miami, FL · intern
 - **54** · [Data Analyst Operations Intern](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) — Envita Solutions · Remote · intern
-- **54** · [AI & Automation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) — Corsair · Milpitas, CA · intern
 - **53** · [AI Data Scientist Intern - Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8176472) — Tanium · Durham, NC (Hybrid); Emeryville, CA (Hybrid) · intern ⛔ citizens only
 - **53** · [Data Engineer Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) — GM Financial · Fort Worth, TX · intern
 - **52** · [Analog Design Engineer, AI for Chip Design](https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a) — OpenAI · San Francisco, Remote · open
-- **51** · [AI Innovation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) — Corsair · Milpitas, CA · intern
+- **51** · [Market Risk Time Series Analytics Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076) — JP Morgan Chase · Jersey City, NJ · new grad
+- **50** · [AI Engineer Associate](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) — General Dynamics Information Technology · Falls Church, VA · new grad
 - **50** · [Quantitative Analyst](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d0934886-8cd2-4117-8cff-bc5ba177aec1) — Milliman · Chicago, IL · new grad
-- **50** · [Research Scientist](https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017) — Computational Physics · Washington, DC · new grad
 - **49** · [Marketing Analytics/Business Intelligence Intern](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) — PODS · Clearwater, FL · intern
-- **49** · [Systems Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) — Corsair · Milpitas, CA · intern
-- **49** · [HR Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) — Corsair · Milpitas, CA · intern
+- **48** · [Computer Vision Engineer Intern - Cell Qualification](https://www.tesla.com/careers/search/job/293236) — Tesla · Palo Alto, CA · intern
+- **48** · [Software Engineer – Identity & Access Management](https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a) — Lambda · Bellevue Office, San Jose Office (First St) · open
+- **48** · [Junior Data Analyst](https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b) — Fortegra · Jacksonville, FL · new grad
+- **48** · [IT AI Development Intern](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) — Medical Associates Clinic & Health Plans · Dubuque, IA · intern
+- **47** · [Analytics Engineer Co-op](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) — Teknor Apex Company · Pawtucket, RI · intern
+- **44** · [Data Engineer Intern - Fleet Data, Self-Driving](https://www.tesla.com/careers/search/job/293527) — Tesla · Palo Alto, CA · intern
