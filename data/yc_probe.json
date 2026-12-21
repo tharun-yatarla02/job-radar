@@ -534,6 +534,13 @@
 "industry": "B2B",
 "name": "Apollo.io"
 },
+"applied-electrodynamics-inc": {
+"batch": "Summer 2026",
+"checked": 1797873099.9304843,
+"found": null,
+"industry": "Industrials",
+"name": "Applied Electrodynamics, Inc."
+},
 "apprentice-health": {
 "batch": "Summer 2018",
 "checked": 1797496249.010096,
@@ -3024,6 +3031,16 @@
 "industry": "Fintech",
 "name": "Fenrock AI"
 },
+"fernstone": {
+"batch": "Fall 2025",
+"checked": 1797873099.9304798,
+"found": {
+"ats": "ashby",
+"id": "fernstone"
+},
+"industry": "Fintech",
+"name": "Fernstone"
+},
 "fieldguide": {
 "batch": "Summer 2020",
 "checked": 1797496258.93234,
@@ -3500,6 +3517,13 @@
 "found": null,
 "industry": "Healthcare",
 "name": "Glass Health"
+},
+"glasskube": {
+"batch": "Summer 2024",
+"checked": 1797873099.9304743,
+"found": null,
+"industry": "B2B",
+"name": "Glasskube"
 },
 "glen": {
 "batch": "Summer 2026",
@@ -4371,6 +4395,13 @@
 "industry": "Healthcare",
 "name": "Junction"
 },
+"juno-chat": {
+"batch": "Spring 2026",
+"checked": 1797873099.9304888,
+"found": null,
+"industry": "Healthcare",
+"name": "Juno"
+},
 "just-appraised": {
 "batch": "Summer 2017",
 "checked": 1797496238.635844,
@@ -4874,6 +4905,13 @@
 "found": null,
 "industry": "Fintech",
 "name": "loopfour"
+},
+"loops": {
+"batch": "Winter 2022",
+"checked": 1797873099.6044338,
+"found": null,
+"industry": "B2B",
+"name": "Loops"
 },
 "lootrush": {
 "batch": "Summer 2021",
@@ -5851,6 +5889,13 @@
 "industry": "Healthcare",
 "name": "Opalite Health"
 },
+"open": {
+"batch": "Winter 2024",
+"checked": 1797873099.9304688,
+"found": null,
+"industry": "B2B",
+"name": "Open"
+},
 "openbenchmarks": {
 "batch": "Fall 2024",
 "checked": 1797496284.47442,
@@ -6321,6 +6366,13 @@
 },
 "industry": "Healthcare",
 "name": "Pharos"
+},
+"phone-harness": {
+"batch": "Fall 2026",
+"checked": 1797873099.9304926,
+"found": null,
+"industry": "B2B",
+"name": "Phone Harness"
 },
 "phonely": {
 "batch": "Summer 2024",
@@ -7073,6 +7125,16 @@
 "industry": "Real Estate and Construction",
 "name": "Remi"
 },
+"render": {
+"batch": "Winter 2027",
+"checked": 1797873099.9304967,
+"found": {
+"ats": "ashby",
+"id": "render"
+},
+"industry": "B2B",
+"name": "Render"
+},
 "renthop": {
 "batch": "Summer 2009",
 "checked": 1797496231.825987,
@@ -7584,6 +7646,13 @@
 "industry": "Consumer",
 "name": "Shape (ShapeScale)"
 },
+"shapescale": {
+"batch": "Summer 2015",
+"checked": 1797873097.3530731,
+"found": null,
+"industry": "Consumer",
+"name": "ShapeScale"
+},
 "shasta-health": {
 "batch": "Summer 2023",
 "checked": 1797496274.9582222,
@@ -8040,6 +8109,13 @@
 "found": null,
 "industry": "Healthcare",
 "name": "Spot Health"
+},
+"sprites": {
+"batch": "Winter 2022",
+"checked": 1797873099.9304602,
+"found": null,
+"industry": "B2B",
+"name": "Sprites"
 },
 "spruceid": {
 "batch": "Winter 2021",
@@ -9493,6 +9569,13 @@
 "found": null,
 "industry": "Industrials",
 "name": "Westgate"
+},
+"whalesync": {
+"batch": "Summer 2021",
+"checked": 1797873099.6044245,
+"found": null,
+"industry": "B2B",
+"name": "Whalesync"
 },
 "whatnot": {
 "batch": "Winter 2020",
