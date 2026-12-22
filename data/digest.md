@@ -1,44 +1,44 @@
 # Job radar digest — 2026-12-22
 
-40 new matches in the last 24 hours (2068 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2084 open in total). Full list: the radar website.
 
-- **80** · [Associate AI Solutions Developer](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) — UMRF Ventures Website · Memphis, TN · new grad
+- **76** · [Data Engineer I](https://job-boards.greenhouse.io/boomilp/jobs/6303431004) — Boomi · United States of America · new grad
 - **76** · [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) — Robert Bosch Venture Capital · Sunnyvale, CA, US · intern
+- **74** · [Software Engineer, Marketing AI & Automation](https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701) — TRM Labs · United States, São Paulo, Brazil · open
 - **74** · [AI Engineer I](https://repligen.wd108.myworkdayjobs.com/Repligen_Careers/job/Waltham-MA/AI-Engineer-I_R-971) — Repligen · Waltham, MA · new grad
-- **73** · [Data & Reporting Analyst Intern](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply) — SportsMed Physical Therapy · Glen Rock, NJ · intern
-- **73** · [Machine Learning Engineer, Perception and Autonomy](https://job-boards.greenhouse.io/latitude/jobs/8506487) — Latitude AI · Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote · open ✅ sponsors
 - **72** · [Software Engineering Intern – Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) — Robert Bosch Venture Capital · Sunnyvale, CA, US · intern
 - **72** · [Data Engineer](https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670) — Ashby · Remote - US, Austin · open
-- **71** · [2027 Summer College Intern Data Analytics (Hybrid in Troy, MI) - Health Alliance Plan](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) — Henry Ford Health · Troy, MI, US · intern
-- **66** · [ML Researcher - Digital Twin](https://jobs.ashbyhq.com/cuspai/df31da23-6e4c-4df7-918e-f4df4cb1db09) — CuspAI · Amsterdam, NL, London, UK · open
-- **64** · [Machine Learning Intern](https://job-boards.greenhouse.io/echo/jobs/4552580009) — Echo Neurotechnologies · SF · intern
+- **71** · [Forward-Deployed AI Accelerator (FDA)](https://stripe.com/jobs/search?gh_jid=8506653) — Stripe · Seattle, San Francisco, Remote · open
+- **71** · [Business Intelligence Intern](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) — Phoenix Contact · Middletown, Pennsylvania , Harrisburg, PA · intern
+- **71** · [Computer Vision Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679) — Intuitive Surgical · Sunnyvale, CA, US · intern
+- **70** · [Dynamics 365 and Power Platform Developer](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519001008) — Tax Relief Advocates · Irvine, California · open
+- **68** · [Business Intelligence Intern - Summer 2027](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) — Phoenix Contact · Middletown, Pennsylvania , Middletown, Pennsylvania · intern
+- **68** · [#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017579652) — Lifted Solutions · Managua, MN, NI (Remote) · open
+- **67** · [Analyst, Marketing Science & Analytics](https://job-boards.greenhouse.io/wppmedia/jobs/5171231008) — WPP Media · New York, United States · open
+- **65** · [Business Intelligence Engineer, Product](https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a) — Mercor · New York City · open
+- **65** · [AI Evangelist](https://job-boards.greenhouse.io/humansignal/jobs/6303845004) — HumanSignal · Remote · open
+- **64** · [Solutions Engineer, SLED](https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee) — Serval · Remote, Remote · open
+- **64** · [Technical Business Analyst, Data Center Supply Solutions (DCSS), AMER Data Center Supply Solutions](https://www.amazon.jobs/en/jobs/10627216/technical-business-analyst-data-center-supply-solutions-dcss-amer-data-center-supply-solutions) — Amazon · Seattle, Washington, USA · open
 - **63** · [Generative AI & Machine Learning Engineer Intern](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors) — Seagate Technology · United States · intern
-- **62** · [Data Scientist (Sales)](https://jobs.ashbyhq.com/PostHog/f154781c-0777-4374-8108-5140de5f3871) — PostHog · Remote, Remote · open
-- **62** · [Product Management Quantitative Analyst - 2027 Leadership Development Program](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply) — ION Group · Uniondale, NY · new grad
-- **61** · [Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027)](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097) — CapTech Consulting · Richmond, VA, US, Philadelphia, PA · intern ⚠️ no sponsorship
+- **62** · [Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/fe817db7-fb86-4ce8-ba72-5a4d8e827207) — Clera · United States (Remote), Remote · open ⚠️ no sponsorship
+- **62** · [Applied Scientist, WWGS Data and Science](https://www.amazon.jobs/en/jobs/10635957/applied-scientist-wwgs-data-and-science) — Amazon · Seattle, Washington, USA · open
+- **58** · [Supply Chain Planning & Business Intelligence Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) — Vallourec · Houston, TX · intern
 - **58** · [Project Controls Analytics Consultant](https://jobs.smartrecruiters.com/AECOM2/744000168506859) — AECOM · Basingstoke, GB · open
-- **58** · [Backend Engineer - Execution & Insights](https://jobs.lever.co/loftorbital/48f12e1f-52a2-4036-a635-71c776b8891c) — Loft Orbital · Golden, CO, San Francisco, CA · open
+- **57** · [Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232) — Waymo · Mountain View, CA · intern
 - **57** · [AI and Automation Intern](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) — Riddell · Irving, TX · intern
-- **57** · [Business Intelligence / Dashboard Developer](https://jobs.smartrecruiters.com/SOSi1/3743990017567256) — SOSi · El Paso, TX, US · open
-- **57** · [Software Engineer Intern (6-Month)](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb) — Centerfield · Los Angeles, California, Remote · intern
-- **55** · [Developer / Consultant - M365](https://jobs.smartrecruiters.com/TurnerTownsend/744000168301849) — Turner & Townsend · Houston, Texas, US · open
-- **54** · [Research Scientist, Agentic Robot Learning](https://jobs.lever.co/tri/40cd2e02-1c1b-4f58-8504-7e167a550b85) — Toyota Research Institute · Cambridge, MA · open
-- **54** · [Consultant, Commercial Analytics](https://jobs.lever.co/beghouconsulting/e36e0b9a-7363-4261-835a-1026ab1e8e13) — Beghou Consulting · Boston · open
-- **53** · [Data Scientist (Computer Vision & Machine Learning)](https://jobs.smartrecruiters.com/AbbVie/3743990017572346) — AbbVie · Irvine, CA, US · open
-- **51** · [Data Science Intern](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) — Applied Research Associates · Alexandria, VA · intern
+- **57** · [AI/Automation Development Intern - Assessment & Authorization](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) — Leidos · Remote in USA · intern
+- **53** · [Database Analyst, Data Operations (SQL Server)](https://jobs.lever.co/pointclickcare/028f90e1-8cfb-49e0-b81b-0e5d0598e542) — PointClickCare · Remote or Mississauga, Remote - US · open
+- **53** · [Software Engineer](https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406) — Lambda · San Francisco Office (Fremont St), Bellevue Office · open
+- **51** · [Software Engineer Intern - Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) — Bosch Home Comfort · Sunnyvale, CA · intern
+- **51** · [AI Pioneer Internship](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) — TD Synnex · Greenville, SC, Gilbert, AZ · intern
+- **51** · [Technical Marketing Engineer Intern - Physical AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) — NVIDIA · Santa Clara, CA · intern
+- **50** · [Backend and API Software Developer](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519039008) — Tax Relief Advocates · Irvine, California · open
 - **50** · [Software Development Engineer, Data Analytics Integration AI and Platform Excellence](https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence) — Amazon · New York, New York, USA · open
-- **50** · [Data Scientist (Healthcare)](https://boards.greenhouse.io/abacusinsights/jobs/8969996002?gh_jid=8969996002) — Abacus Insights · United States · open ⚠️ no sponsorship
 - **50** · [Software Engineer - Digital Health & AI](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) — Alloy Partners · Atlanta, GA · new grad
 - **50** · [AI & Systems Integration Coordinator](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator) — Fit Franchise Brands · Manalapan Township, NJ · new grad
-- **50** · [Accelerated Development Program - AI & Analytics](https://careers.tranetechnologies.com/global/en/job/JR-7594) — Trane Technologies · Davidson, NC · new grad
 - **49** · [AFM Software and Data Analytics Development Intern](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) — Seagate Technology · United States · intern
+- **48** · [Legal Operations Analyst](https://job-boards.greenhouse.io/braze/jobs/8509889) — Braze · Chicago, New York City · open
+- **48** · [Computer Vision Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679) — Intuitive Surgical · Sunnyvale, CA · intern
 - **48** · [Software Engineer Co-op - Data/AI](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) — Rolls-Royce Motorcars · Greenville, SC · intern
 - **48** · [Research Intern - ML and Security](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) — Seagate Technology · Shakopee, MN · intern
 - **48** · [AI/ML: Foundation Models Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) — Bosch Home Comfort · Sunnyvale, CA · intern
-- **48** · [Data Analyst - Commercial Property Insurance Programs](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278) — Verisk · Jersey City, NJ · new grad
-- **48** · [Data & Business Analyst Intern](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) — Acuity · Atlanta, GA · intern
-- **48** · [Junior Data Analyst](https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors) — Churchill Downs · Louisville, KY · new grad
-- **48** · [Artificial Intelligence Co-op](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) — AMETEK · Rochester, NY · intern
-- **48** · [Student Intern - Data Scientist/Engineering](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) — Entergy · New Orleans, LA · intern
-- **48** · [AI for Power and Ground Design Intern](https://synopsys.avature.net/careers/JobDetail/20154) — Synopsys · Sunnyvale, CA · intern
-- **48** · [Research Engineer Intern - Infrastructure, ML Evaluation](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) — Motional · Boston, MA, Pittsburgh, PA · intern

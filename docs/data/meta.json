@@ -1,57 +1,61 @@
 {
- "generated": "2026-12-22T14:06:30+00:00",
- "seconds": 159,
- "total": 2068,
+ "generated": "2026-12-22T23:11:14+00:00",
+ "seconds": 143,
+ "total": 2084,
  "by_source": {
-  "Simplify New Grad": 225,
-  "Ashby": 441,
-  "Simplify Internships": 592,
-  "Greenhouse": 436,
+  "Simplify New Grad": 222,
+  "Ashby": 448,
+  "Simplify Internships": 598,
+  "Greenhouse": 443,
   "Lever": 98,
-  "SmartRecruiters": 126,
-  "Amazon Jobs": 31,
-  "Workday": 169,
+  "SmartRecruiters": 125,
+  "Amazon Jobs": 32,
+  "Workday": 168,
   "RemoteOK": 1,
   "HN Who's Hiring": 1
  },
  "by_family": {
-  "ds_ml_ai": 1042,
-  "analyst_bi": 339,
-  "data_eng": 167,
+  "ds_ml_ai": 1044,
+  "analyst_bi": 342,
+  "data_eng": 171,
   "power_platform": 98,
-  "software_ai": 422
+  "software_ai": 429
  },
  "by_level": {
-  "new_grad": 289,
-  "intern": 781,
-  "open": 998
+  "new_grad": 283,
+  "intern": 786,
+  "open": 1015
  },
  "counts": {
+  "raw_simplify": 3385,
   "raw_remotive": 39,
-  "raw_simplify": 3369,
-  "raw_remoteok": 99,
+  "raw_remoteok": 100,
   "raw_hn": 12,
-  "raw_amazon": 420,
-  "portals_ok": 2339,
-  "portals_failed": 485,
+  "raw_amazon": 426,
+  "portals_ok": 2328,
+  "portals_failed": 494,
   "fail_reasons": {
-   "HTTP 404": 85,
-   "HTTP 429": 25,
-   "budget": 375
+   "HTTP 404": 89,
+   "HTTP 429": 37,
+   "budget": 366,
+   "HTTP 403": 2
   },
   "workday_refused": {
-   "workday:wd5": 34,
-   "workday:wd1": 36,
-   "workday:wd3": 15,
-   "workday:wd103": 7,
-   "workday:wd501": 6,
-   "workday:wd503": 6,
-   "workday:wd115": 1,
-   "host:boards-api.greenhouse.io": 60
+   "workday:wd1": 39,
+   "workday:wd5": 31,
+   "workday:wd103": 6,
+   "workday:wd3": 16,
+   "host:boards-api.greenhouse.io": 107,
+   "workday:wd503": 2,
+   "workday:wd115": 4,
+   "workday:wd504": 2
   }
  },
- "errors": [],
- "errors_total": 0,
+ "errors": [
+  "workday Hunt Electric: HTTP 403",
+  "workday Marmon Holdings: HTTP 403"
+ ],
+ "errors_total": 2,
  "families": {
   "ds_ml_ai": "Data Science / ML / AI",
   "power_platform": "Power Platform / Business Analyst",
