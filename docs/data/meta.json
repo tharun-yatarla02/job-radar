@@ -1,53 +1,53 @@
 {
- "generated": "2026-12-23T06:04:18+00:00",
- "seconds": 134,
- "total": 2136,
+ "generated": "2026-12-23T13:52:45+00:00",
+ "seconds": 125,
+ "total": 2127,
  "by_source": {
-  "Simplify New Grad": 228,
+  "Simplify New Grad": 223,
+  "Simplify Internships": 594,
   "Ashby": 447,
-  "Simplify Internships": 603,
-  "Greenhouse": 447,
-  "Lever": 101,
-  "Workday": 207,
-  "SmartRecruiters": 124,
+  "Greenhouse": 452,
+  "Lever": 102,
+  "Workday": 205,
+  "SmartRecruiters": 123,
   "Amazon Jobs": 32,
   "RemoteOK": 1,
   "HN Who's Hiring": 1
  },
  "by_family": {
-  "ds_ml_ai": 1071,
-  "analyst_bi": 350,
-  "data_eng": 176,
-  "power_platform": 106,
-  "software_ai": 433
+  "ds_ml_ai": 1068,
+  "analyst_bi": 343,
+  "data_eng": 174,
+  "power_platform": 108,
+  "software_ai": 434
  },
  "by_level": {
-  "new_grad": 293,
-  "intern": 799,
-  "open": 1044
+  "new_grad": 288,
+  "intern": 789,
+  "open": 1050
  },
  "counts": {
-  "raw_remotive": 39,
-  "raw_simplify": 3414,
+  "raw_remotive": 36,
+  "raw_simplify": 3392,
   "raw_remoteok": 100,
-  "raw_amazon": 427,
   "raw_hn": 12,
-  "portals_ok": 2334,
-  "portals_failed": 478,
+  "raw_amazon": 427,
+  "portals_ok": 2340,
+  "portals_failed": 484,
   "fail_reasons": {
    "HTTP 404": 88,
-   "HTTP 429": 27,
-   "budget": 363
+   "HTTP 429": 28,
+   "budget": 368
   },
   "workday_refused": {
-   "workday:wd5": 34,
-   "workday:wd1": 42,
-   "workday:wd3": 17,
+   "workday:wd5": 26,
+   "workday:wd1": 39,
+   "workday:wd3": 16,
    "workday:wd103": 7,
-   "workday:wd504": 2,
-   "workday:wd503": 13,
-   "workday:wd501": 10,
-   "workday:wd115": 13
+   "workday:wd501": 8,
+   "workday:wd503": 7,
+   "workday:wd502": 2,
+   "host:boards-api.greenhouse.io": 69
   }
  },
  "errors": [],
