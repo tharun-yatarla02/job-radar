@@ -1,44 +1,44 @@
 # Job radar digest — 2026-12-23
 
-40 new matches in the last 24 hours (2127 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2148 open in total). Full list: the radar website.
 
-- **78** · [Applied AI Engineer-Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) — QuEra Computing · Boston, MA, USA · intern
-- **76** · [Data Engineer I](https://job-boards.greenhouse.io/boomilp/jobs/6303431004) — Boomi · United States of America · new grad
-- **74** · [Software Engineer, Marketing AI & Automation](https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701) — TRM Labs · United States, São Paulo, Brazil · open
-- **72** · [Software Engineering Intern – Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) — Robert Bosch Venture Capital · Sunnyvale, CA, US · intern
-- **71** · [Forward-Deployed AI Accelerator (FDA)](https://stripe.com/jobs/search?gh_jid=8506653) — Stripe · Seattle, San Francisco, Remote · open
-- **71** · [Business Intelligence Intern](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) — Phoenix Contact · Harrisburg, PA · intern
-- **71** · [Computer Vision Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679) — Intuitive Surgical · Sunnyvale, CA, US · intern
-- **70** · [Dynamics 365 and Power Platform Developer](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519001008) — Tax Relief Advocates · Irvine, California · open
-- **68** · [Business Intelligence Intern - Summer 2027](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) — Phoenix Contact · Middletown, Pennsylvania · intern
-- **67** · [Analyst, Marketing Science & Analytics](https://job-boards.greenhouse.io/wppmedia/jobs/5171231008) — WPP Media · New York, United States, NYC · open
-- **65** · [Software Engineer Intern - Backend](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) — Tapestry · NYC · intern
-- **65** · [Business Intelligence Engineer, Product](https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a) — Mercor · New York City · open
-- **65** · [AI Evangelist](https://job-boards.greenhouse.io/humansignal/jobs/6303845004) — HumanSignal · Remote · open
-- **64** · [Solutions Engineer, SLED](https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee) — Serval · Remote, Remote · open
-- **62** · [Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/fe817db7-fb86-4ce8-ba72-5a4d8e827207) — Clera · United States (Remote), Remote · open ⚠️ no sponsorship
+- **83** · [Machine Learning Engineer New Grad - Features](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) — Cognitiv · San Mateo, San Mateo, CA · new grad
+- **78** · [Applied AI Engineer-Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) — QuEra Computing · Boston, MA, USA, Boston, MA · intern
+- **72** · [Data Platform & Integration Engineer (Contract)](https://job-boards.greenhouse.io/impiricus/jobs/5519287008) — Impiricus · Remote, USA · open
+- **70** · [AI Scientist, Virtual Tissue](https://jobs.ashbyhq.com/absci/922a9046-c2a2-4b5d-aa33-56b5eeb5f5a7) — Absci · New York City · open
+- **70** · [Data Engineer Intern](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8) — Weave · Weave - Headquarters (Lehi, UT) · intern
+- **70** · [Data Scientist](https://job-boards.greenhouse.io/gallup/jobs/4552923009) — Gallup · Omaha Riverfront · open
+- **68** · [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4) — Silna Health · NYC · intern
+- **67** · [Research Scientist - Salesforce AI Research](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1) — Salesforce · California - Palo Alto, California - San Francisco · open
+- **64** · [Associate Consultant, Forward-Deployed Business Analyst (Financial Services)](https://jobs.smartrecruiters.com/Sia/744000168813549) — Sia Partners · Charlotte, NC, US, New York, NY, US · new grad
+- **64** · [Business Intelligence Analyst - Retail Banking Construction](https://jobs.smartrecruiters.com/TurnerTownsend/744000168803669) — Turner & Townsend · USA wide, US (Remote) · open
+- **62** · [Business Intelligence Developer (Finance)](https://job-boards.greenhouse.io/gallup/jobs/4552890009) — Gallup · Omaha Riverfront · open
+- **62** · [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) — Schonfeld · New York, New York, United States · open
 - **59** · [IT Data Engineer 1 - AI/LLM](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) — Aflac · Remote in USA, United States · new grad
-- **58** · [Supply Chain Planning & Business Intelligence Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) — Vallourec · Houston, TX · intern
-- **57** · [Software Engineer (AWS / Python)](https://job-boards.greenhouse.io/evio/jobs/4766664005) — Evio · Remote, United States · open
-- **57** · [Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232) — Waymo · Mountain View, CA · intern
-- **53** · [Database Analyst, Data Operations (SQL Server)](https://jobs.lever.co/pointclickcare/028f90e1-8cfb-49e0-b81b-0e5d0598e542) — PointClickCare · Remote or Mississauga, Remote - US · open
-- **53** · [Software Engineer](https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406) — Lambda · San Francisco Office (Fremont St), Bellevue Office · open
+- **56** · [AI Solutions Analyst](https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4567491009) — Farmers Mutual Hail · West Des Moines, IA · open ⚠️ no sponsorship
+- **54** · [Consultant, Forward-Deployed Business Analyst (Financial Services)](https://jobs.smartrecruiters.com/Sia/744000168813739) — Sia Partners · Charlotte, NC, US, New York, NY, US · open
+- **54** · [2027 - Software Engineer, Digital Transformation](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002) — Capstone Investment Advisors · New York, New York · new grad
+- **54** · [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) — Schonfeld · New York, New York, United States · open
+- **53** · [AI Software Engineer](https://jobs.ashbyhq.com/openart/8e6e5f2b-c25f-4690-b442-8e515d960a44) — OpenArt AI · San Carlos, California, USA, Remote · open ✅ sponsors
+- **53** · [AI Forward Deployed Engineer New Grad](https://boards.greenhouse.io/embed/job_app?token=8975456002) — Databricks · SF, NYC · new grad
+- **53** · [Associate Data Scientist - Graduate Development Program](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1) — Great American Insurance Company · Richfield, OH · new grad
+- **53** · [Associate Data Scientist - Graduate Development Program](https://gaig.wd1.myworkdayjobs.com/National_Interstate_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019) — National Interstate Insurance · Richfield, OH · new grad
+- **52** · [Misalignment Investigator – Agentic AI Safety](https://job-boards.greenhouse.io/10alabs/jobs/4567181009) — 10a Labs · Washington DC, San Francisco, New York · open
+- **52** · [Full Stack Web Developer – Consumer Engagement (Gallup.com)](https://job-boards.greenhouse.io/gallup/jobs/4554741009) — Gallup · Omaha Riverfront · open
+- **52** · [IT Business Analyst](https://jobs.smartrecruiters.com/Netcompany1/744000168726675) — Netcompany · Thessaloniki, GR, Patras, GR · open
+- **51** · [Full Stack Web Engineer – Client facing (Gallup Access)](https://job-boards.greenhouse.io/gallup/jobs/4558011009) — Gallup · San Francisco · open
 - **51** · [Agentic AI for Digital Implementation Intern](https://synopsys.avature.net/careers/JobDetail/20153) — Synopsys · Sunnyvale, CA · intern
 - **51** · [Early-Career Health Data Analyst Using R](https://medicuseconomics.bamboohr.com/careers/66/) — Medicus Economics · Boston, MA · new grad
-- **51** · [Software Engineer Intern - Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) — Bosch Home Comfort · Sunnyvale, CA · intern
+- **50** · [Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering](https://starbucks.eightfold.ai/careers/job/481082499488) — Starbucks · Seattle, WA · new grad
 - **50** · [AI-First Fullstack Developer – Early Career](https://zendrop.bamboohr.com/careers/53/) — Zendrop · West Palm Beach, FL · new grad
-- **50** · [Backend and API Software Developer](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519039008) — Tax Relief Advocates · Irvine, California · open
+- **49** · [Quoting Operations Analyst](https://job-boards.greenhouse.io/tanium/jobs/8510284) — Tanium · Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Reston, VA (Hybrid); Walnut Creek, CA (Hybrid) · open
+- **49** · [Information Technology/Data Analytics Co-op Intern](https://careers.honda.com/us/en/job/13758) — Honda · Alpharetta, GA, Marysville, OH · intern
+- **48** · [AI Intern](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) — NetApp · San Jose, CA · intern
+- **48** · [Data Analytics Associate](https://careers.chobani.com/job/New-York-Data-Analytics-Associate-NY-10001/1460995500/?ats=successfactors) — Chobani · NYC · new grad
+- **48** · [R&D IT Analyst & Applied AI Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) — Neurocrine Biosciences · San Diego, CA · intern
 - **48** · [AI Intern](https://synopsys.avature.net/careers/JobDetail/20168) — Synopsys · Sunnyvale, CA · intern
 - **48** · [Analytics Engineer, Platforms Data Science](https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582) — Robinhood · Menlo Park, CA · open
-- **48** · [Legal Operations Analyst](https://job-boards.greenhouse.io/braze/jobs/8509889) — Braze · Chicago, Austin · open
-- **48** · [Computer Vision Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679) — Intuitive Surgical · Sunnyvale, CA · intern
+- **47** · [Full Stack Developer](https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply) — neurohire.ai · Remote in USA · new grad
 - **47** · [Software Engineer Early Career - AWS Data Services](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) — Amazon · Boston, MA, Seattle, WA · new grad
-- **47** · [Data Engineer](https://jobs.ashbyhq.com/Clera/ef7478e0-78fc-4734-a365-cbf27f3432c5) — Clera · remote, Remote · open ⛔ citizens only
-- **47** · [Forward Deployed Engineer - French Speaking](https://jobs.ashbyhq.com/happyrobot.ai/31908eff-0981-49e8-9908-389ad4e7e112) — Happyrobot · Marseille, Remote · open
-- **46** · [AI Trainer - Advanced German Fluency](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5087979101) — Prolific · Remote · open
-- **46** · [Transcription - French Language - AI Training](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5087909101) — Prolific · Remote · open
-- **46** · [AI Trainer - Translators - French](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5087899101) — Prolific · Remote · open
-- **46** · [AI Trainer - Advanced French Fluency](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5087874101) — Prolific · Remote · open
-- **46** · [Summer Associate - Commercial Analytics](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Summer-Associate---Commercial-Analytics_JR100872) — Trinity Life Sciences · Waltham, MA - Headquarters, San Francisco, CA · new grad ⚠️ no sponsorship
-- **46** · [Security Software Engineer, Detection & Response](https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5) — FluidStack · Austin, TX, New York, NY · open
-- **44** · [リサーチサイエンティスト (World Models)・Vision AI Platform (インターンシップ)](https://jobs.lever.co/woven-by-toyota/4c70a4d3-eed9-4e66-8e16-e02b9db8909e) — Woven · 東京都中央区 · open
+- **46** · [Roadside Tolling and Data Analytics Intern](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false) — Port Authority NY NJ · NYC · intern
+- **46** · [Analytics Intern](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern) — CTP · United States · intern
