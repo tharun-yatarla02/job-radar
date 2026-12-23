@@ -1,44 +1,44 @@
-# Job radar digest — 2026-12-22
+# Job radar digest — 2026-12-23
 
-40 new matches in the last 24 hours (2084 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2136 open in total). Full list: the radar website.
 
 - **76** · [Data Engineer I](https://job-boards.greenhouse.io/boomilp/jobs/6303431004) — Boomi · United States of America · new grad
-- **76** · [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) — Robert Bosch Venture Capital · Sunnyvale, CA, US · intern
 - **74** · [Software Engineer, Marketing AI & Automation](https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701) — TRM Labs · United States, São Paulo, Brazil · open
-- **74** · [AI Engineer I](https://repligen.wd108.myworkdayjobs.com/Repligen_Careers/job/Waltham-MA/AI-Engineer-I_R-971) — Repligen · Waltham, MA · new grad
 - **72** · [Software Engineering Intern – Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) — Robert Bosch Venture Capital · Sunnyvale, CA, US · intern
-- **72** · [Data Engineer](https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670) — Ashby · Remote - US, Austin · open
 - **71** · [Forward-Deployed AI Accelerator (FDA)](https://stripe.com/jobs/search?gh_jid=8506653) — Stripe · Seattle, San Francisco, Remote · open
-- **71** · [Business Intelligence Intern](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) — Phoenix Contact · Middletown, Pennsylvania , Harrisburg, PA · intern
+- **71** · [Business Intelligence Intern](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) — Phoenix Contact · Harrisburg, PA · intern
 - **71** · [Computer Vision Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679) — Intuitive Surgical · Sunnyvale, CA, US · intern
 - **70** · [Dynamics 365 and Power Platform Developer](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519001008) — Tax Relief Advocates · Irvine, California · open
-- **68** · [Business Intelligence Intern - Summer 2027](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) — Phoenix Contact · Middletown, Pennsylvania , Middletown, Pennsylvania · intern
+- **68** · [Business Intelligence Intern - Summer 2027](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) — Phoenix Contact · Middletown, Pennsylvania · intern
 - **68** · [#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017579652) — Lifted Solutions · Managua, MN, NI (Remote) · open
-- **67** · [Analyst, Marketing Science & Analytics](https://job-boards.greenhouse.io/wppmedia/jobs/5171231008) — WPP Media · New York, United States · open
+- **67** · [Analyst, Marketing Science & Analytics](https://job-boards.greenhouse.io/wppmedia/jobs/5171231008) — WPP Media · New York, United States, NYC · open
+- **65** · [Software Engineer Intern - Backend](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) — Tapestry · New York, NY, NYC · intern
 - **65** · [Business Intelligence Engineer, Product](https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a) — Mercor · New York City · open
 - **65** · [AI Evangelist](https://job-boards.greenhouse.io/humansignal/jobs/6303845004) — HumanSignal · Remote · open
 - **64** · [Solutions Engineer, SLED](https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee) — Serval · Remote, Remote · open
-- **64** · [Technical Business Analyst, Data Center Supply Solutions (DCSS), AMER Data Center Supply Solutions](https://www.amazon.jobs/en/jobs/10627216/technical-business-analyst-data-center-supply-solutions-dcss-amer-data-center-supply-solutions) — Amazon · Seattle, Washington, USA · open
-- **63** · [Generative AI & Machine Learning Engineer Intern](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors) — Seagate Technology · United States · intern
 - **62** · [Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/fe817db7-fb86-4ce8-ba72-5a4d8e827207) — Clera · United States (Remote), Remote · open ⚠️ no sponsorship
-- **62** · [Applied Scientist, WWGS Data and Science](https://www.amazon.jobs/en/jobs/10635957/applied-scientist-wwgs-data-and-science) — Amazon · Seattle, Washington, USA · open
 - **58** · [Supply Chain Planning & Business Intelligence Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) — Vallourec · Houston, TX · intern
 - **58** · [Project Controls Analytics Consultant](https://jobs.smartrecruiters.com/AECOM2/744000168506859) — AECOM · Basingstoke, GB · open
+- **57** · [Software Engineer (AWS / Python)](https://job-boards.greenhouse.io/evio/jobs/4766664005) — Evio · Remote, United States · open
 - **57** · [Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232) — Waymo · Mountain View, CA · intern
-- **57** · [AI and Automation Intern](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) — Riddell · Irving, TX · intern
-- **57** · [AI/Automation Development Intern - Assessment & Authorization](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) — Leidos · Remote in USA · intern
 - **53** · [Database Analyst, Data Operations (SQL Server)](https://jobs.lever.co/pointclickcare/028f90e1-8cfb-49e0-b81b-0e5d0598e542) — PointClickCare · Remote or Mississauga, Remote - US · open
 - **53** · [Software Engineer](https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406) — Lambda · San Francisco Office (Fremont St), Bellevue Office · open
+- **51** · [Agentic AI for Digital Implementation Intern](https://synopsys.avature.net/careers/JobDetail/20153) — Synopsys · Sunnyvale, CA · intern
+- **51** · [Early-Career Health Data Analyst Using R](https://medicuseconomics.bamboohr.com/careers/66/) — Medicus Economics · Boston, MA · new grad
 - **51** · [Software Engineer Intern - Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) — Bosch Home Comfort · Sunnyvale, CA · intern
-- **51** · [AI Pioneer Internship](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) — TD Synnex · Greenville, SC, Gilbert, AZ · intern
-- **51** · [Technical Marketing Engineer Intern - Physical AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) — NVIDIA · Santa Clara, CA · intern
+- **50** · [AI-First Fullstack Developer – Early Career](https://zendrop.bamboohr.com/careers/53/) — Zendrop · West Palm Beach, FL · new grad
 - **50** · [Backend and API Software Developer](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519039008) — Tax Relief Advocates · Irvine, California · open
-- **50** · [Software Development Engineer, Data Analytics Integration AI and Platform Excellence](https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence) — Amazon · New York, New York, USA · open
-- **50** · [Software Engineer - Digital Health & AI](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) — Alloy Partners · Atlanta, GA · new grad
-- **50** · [AI & Systems Integration Coordinator](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator) — Fit Franchise Brands · Manalapan Township, NJ · new grad
-- **49** · [AFM Software and Data Analytics Development Intern](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) — Seagate Technology · United States · intern
+- **48** · [AI Intern](https://synopsys.avature.net/careers/JobDetail/20168) — Synopsys · Sunnyvale, CA · intern
+- **48** · [Analytics Engineer, Platforms Data Science](https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582) — Robinhood · Menlo Park, CA · open
 - **48** · [Legal Operations Analyst](https://job-boards.greenhouse.io/braze/jobs/8509889) — Braze · Chicago, New York City · open
 - **48** · [Computer Vision Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679) — Intuitive Surgical · Sunnyvale, CA · intern
-- **48** · [Software Engineer Co-op - Data/AI](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) — Rolls-Royce Motorcars · Greenville, SC · intern
-- **48** · [Research Intern - ML and Security](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) — Seagate Technology · Shakopee, MN · intern
-- **48** · [AI/ML: Foundation Models Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) — Bosch Home Comfort · Sunnyvale, CA · intern
+- **47** · [Software Engineer Early Career - AWS Data Services](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) — Amazon · Boston, MA, Seattle, WA · new grad
+- **47** · [Data Engineer](https://jobs.ashbyhq.com/Clera/ef7478e0-78fc-4734-a365-cbf27f3432c5) — Clera · remote, Remote · open ⛔ citizens only
+- **47** · [Forward Deployed Engineer - French Speaking](https://jobs.ashbyhq.com/happyrobot.ai/31908eff-0981-49e8-9908-389ad4e7e112) — Happyrobot · Marseille, Remote · open
+- **46** · [Summer Associate - Commercial Analytics](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Summer-Associate---Commercial-Analytics_JR100872) — Trinity Life Sciences · Waltham, MA - Headquarters, San Francisco, CA · new grad ⚠️ no sponsorship
+- **46** · [Security Software Engineer, Detection & Response](https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5) — FluidStack · Austin, TX, New York, NY · open
+- **44** · [リサーチサイエンティスト (World Models)・Vision AI Platform (インターンシップ)](https://jobs.lever.co/woven-by-toyota/4c70a4d3-eed9-4e66-8e16-e02b9db8909e) — Woven · 東京都中央区 · open
+- **44** · [Solutions Engineering Leader, Enterprise](https://jobs.ashbyhq.com/Serval/cdb273c1-5e82-483b-ad4e-625796fc8c0a) — Serval · San Francisco, New York · open
+- **44** · [Solutions Engineering Leader, Mid-Market](https://jobs.ashbyhq.com/Serval/4009a80d-9b5b-4a54-98f4-388f73e4f215) — Serval · San Francisco, New York · open
+- **44** · [Service Parts Logistics Operations Analyst](https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Service-Parts-Logistics-Operations-Analyst_10342527) — Toyota · Plano, Texas · open
+- **41** · [Database Developer](https://job-boards.greenhouse.io/oddball/jobs/8241891003) — Oddball · Remote · open ⛔ citizens only

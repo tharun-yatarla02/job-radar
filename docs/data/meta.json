@@ -1,61 +1,57 @@
 {
- "generated": "2026-12-22T23:11:14+00:00",
- "seconds": 143,
- "total": 2084,
+ "generated": "2026-12-23T06:04:18+00:00",
+ "seconds": 134,
+ "total": 2136,
  "by_source": {
-  "Simplify New Grad": 222,
-  "Ashby": 448,
-  "Simplify Internships": 598,
-  "Greenhouse": 443,
-  "Lever": 98,
-  "SmartRecruiters": 125,
+  "Simplify New Grad": 228,
+  "Ashby": 447,
+  "Simplify Internships": 603,
+  "Greenhouse": 447,
+  "Lever": 101,
+  "Workday": 207,
+  "SmartRecruiters": 124,
   "Amazon Jobs": 32,
-  "Workday": 168,
   "RemoteOK": 1,
   "HN Who's Hiring": 1
  },
  "by_family": {
-  "ds_ml_ai": 1044,
-  "analyst_bi": 342,
-  "data_eng": 171,
-  "power_platform": 98,
-  "software_ai": 429
+  "ds_ml_ai": 1071,
+  "analyst_bi": 350,
+  "data_eng": 176,
+  "power_platform": 106,
+  "software_ai": 433
  },
  "by_level": {
-  "new_grad": 283,
-  "intern": 786,
-  "open": 1015
+  "new_grad": 293,
+  "intern": 799,
+  "open": 1044
  },
  "counts": {
-  "raw_simplify": 3385,
   "raw_remotive": 39,
+  "raw_simplify": 3414,
   "raw_remoteok": 100,
+  "raw_amazon": 427,
   "raw_hn": 12,
-  "raw_amazon": 426,
-  "portals_ok": 2328,
-  "portals_failed": 494,
+  "portals_ok": 2334,
+  "portals_failed": 478,
   "fail_reasons": {
-   "HTTP 404": 89,
-   "HTTP 429": 37,
-   "budget": 366,
-   "HTTP 403": 2
+   "HTTP 404": 88,
+   "HTTP 429": 27,
+   "budget": 363
   },
   "workday_refused": {
-   "workday:wd1": 39,
-   "workday:wd5": 31,
-   "workday:wd103": 6,
-   "workday:wd3": 16,
-   "host:boards-api.greenhouse.io": 107,
-   "workday:wd503": 2,
-   "workday:wd115": 4,
-   "workday:wd504": 2
+   "workday:wd5": 34,
+   "workday:wd1": 42,
+   "workday:wd3": 17,
+   "workday:wd103": 7,
+   "workday:wd504": 2,
+   "workday:wd503": 13,
+   "workday:wd501": 10,
+   "workday:wd115": 13
   }
  },
- "errors": [
-  "workday Hunt Electric: HTTP 403",
-  "workday Marmon Holdings: HTTP 403"
- ],
- "errors_total": 2,
+ "errors": [],
+ "errors_total": 0,
  "families": {
   "ds_ml_ai": "Data Science / ML / AI",
   "power_platform": "Power Platform / Business Analyst",
