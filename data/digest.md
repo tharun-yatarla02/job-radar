@@ -1,24 +1,44 @@
 # Job radar digest — 2026-12-25
 
-20 new matches in the last 24 hours (2134 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2167 open in total). Full list: the radar website.
 
-- **56** · [Software Development Engineer - Machine Learning/Automated Reasoning](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) — Amazon · Seattle, WA, Arlington County, Arlington, VA · new grad
-- **56** · [Early Career Business Analyst](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors) — Gainwell Technologies · Remote in USA · new grad
+- **65** · [A/AI Machine Learning Engineer - Enterprise Business Services](https://lockheedmartin.eightfold.ai/careers/job/996477966218) — Lockheed Martin · Fort Worth, TX · new grad
+- **63** · [Research Intern - Machine Learning for Electronics Design Automation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520) — Siemens · Remote in USA · intern
+- **60** · [Research Intern - Scientific Machine Learning for Physics and Simulation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519) — Siemens · Remote in USA · intern
+- **60** · [Research Intern - Machine Learning for Power Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521) — Siemens · Remote in USA · intern
+- **57** · [Scientific ML for Fluid Dynamics Simulations Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) — Siemens · Remote in USA, Princeton, NJ · intern
+- **56** · [Data Scientist Asc – Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477990513) — Lockheed Martin · Fort Worth, TX · new grad
+- **56** · [Artificial Intelligence Machine Learning Engineering – Early Career - Space](https://lockheedmartin.eightfold.ai/careers/job/996477304747) — Lockheed Martin · Littleton, CO · new grad
+- **56** · [AI Machine Learning Engineering Asc - Space](https://lockheedmartin.eightfold.ai/careers/job/996477304546) — Lockheed Martin · Littleton, CO · new grad
+- **56** · [Machine Learning Engineer Associate – Early Career - Space](https://lockheedmartin.eightfold.ai/careers/job/996477266627) — Lockheed Martin · Littleton, CO · new grad
+- **55** · [GIS Intern - Infrastructure Management & Data Analytics](https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088) — Halff · Austin, TX · intern
+- **54** · [Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services](https://lockheedmartin.eightfold.ai/careers/job/996477363194) — Lockheed Martin · Fort Worth, TX · intern
+- **54** · [Data Analyst Early Career](https://lockheedmartin.eightfold.ai/careers/job/996478012766) — Lockheed Martin · Fort Worth, TX · new grad
+- **54** · [Data Analyst Early Career - GRS/Core-LMLS Aero Segment](https://lockheedmartin.eightfold.ai/careers/job/996478012796) — Lockheed Martin · Fort Worth, TX · new grad
+- **54** · [System Simulation and AI-driven Design Engineer Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763) — Siemens · Remote in USA, Princeton, NJ · intern
+- **54** · [Machine Learning Co-op](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106) — Hendrickson · Canton, OH · intern
+- **54** · [Machine Learning Co-op - Spring 2027](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406) — Hendrickson · Canton, OH · intern
+- **54** · [Quantum Algorithms and Quantum Machine Learning Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433) — IBM · Chicago, IL · intern
+- **53** · [AI Engineer - Embedded Enablement & Agentic AI](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7) — Minth Group · Wixom, MI · new grad
+- **53** · [AI and Data Rotational Engineer - AI & Data](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001228682906) — PennEngineering · Danboro, PA · new grad
+- **52** · [Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1) — Randa Apparel & Accessories · Farmers Branch, TX · intern
+- **52** · [Planning Student Program Intern - Data Analytics](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300) — Stellantis · Auburn Hills, MI, Remote in USA · intern
+- **51** · [Scientist – Data Analytics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201096460749_173&requisitionId=9201096460749_173) — Areté Associates · Northridge, LA · new grad
+- **51** · [Computer Vision Summer Intern - Space](https://lockheedmartin.eightfold.ai/careers/job/996478412396) — Lockheed Martin · Littleton, CO · intern
+- **51** · [Automation and AI Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403) — Glenmede · Philadelphia, PA · intern
+- **51** · [Data Science Intern - Device Characterization](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161) — First Solar · Perrysburg, OH · intern
+- **51** · [AI & Data Intern](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406) — PennEngineering · Danboro, PA, United States · intern
+- **51** · [AI Native Systems Research Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423) — IBM · Yorktown Heights, NY · intern
+- **51** · [Data Science Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1) — LG Energy Solution Vertech · Westborough, MA · intern
 - **51** · [Research in Energy of Computing in AI & Scientific Applications Intern](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053) — Stanford University · Menlo Park, CA · intern
-- **51** · [Founding Data Engineer](https://jobs.ashbyhq.com/Clera/d2a93ead-adb7-431d-a1c4-4c1c48237655) — Clera · San Francisco · open ⚠️ no sponsorship
-- **51** · [Applied Scientist Intern - CV & Sensor Fusion](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) — Evolve Technology · Waltham, MA · intern
+- **50** · [Backend ML Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1) — Sterling Computers · North Sioux City, SD · new grad
+- **50** · [Data Engineer Intern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291) — Tenet Healthcare · Dallas, TX · intern
+- **50** · [Data Scientist 1-Financial & Time Series Forecasting](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206740623670_1&requisitionId=9206740623670_1) — VSolvit · Norco, CA · new grad
+- **50** · [Data Scientist & AI](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132703) — IBM · Research Triangle Park, Durham, NC, Durham, NC · new grad
+- **50** · [Research Scientist](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149735) — IBM · Chicago, IL · new grad
 - **50** · [AI Solutions Consultant](https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0) — Atlantic Bay Mortgage Group · Virginia Beach, VA · new grad
+- **49** · [Analytics Specialist Intern](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) — Mapei · Deerfield Beach, FL · intern
+- **49** · [Marketing Data Analytics Intern](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506) — Hendrickson · Canton, OH · intern
+- **49** · [Quantum Data Analyst Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431) — IBM · Cambridge, MA, San Jose, CA · intern
+- **49** · [Product Analyst Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1) — LG Energy Solution Vertech · Westborough, MA · intern
 - **49** · [Business Intelligence Intern - Information Systems Department](https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981) — Metropolitan Family Services · Chicago, IL · intern
-- **48** · [Research Data Analyst](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819) — Stanford University · Washington, DC, Stanford, CA · new grad
-- **48** · [Data Analyst - Inland Empire Mental Health Training & Integration Center](https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c) — University of Redlands · Redlands, CA · new grad
-- **48** · [Artificial Intelligence Co-op](https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d) — American Trim · Sidney, OH · intern
-- **46** · [Sales Analytics Intern](https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf) — Grande Cheese Company · Fond du Lac, WI · intern
-- **46** · [Data Analytics Intern](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655) — Kaiser Permanente · Tustin, CA · intern
-- **46** · [Data Analyst Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) — Summit Credit Union · Cottage Grove, WI · intern
-- **46** · [AI Trainer: Film & Post-Production (Video Captioning) - US](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5088752101) — Prolific · Remote · open
-- **46** · [AI Trainer: Film & Post-Production (Video Captioning) - UK](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5088744101) — Prolific · Remote · open
-- **46** · [AI Trainer: Film & Post-Production (Video Captioning)](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5088736101) — Prolific · Remote · open
-- **44** · [Data Integration Intern](https://recruiting2.ultipro.com/BOI1001BOIS/JobBoard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/OpportunityDetail?opportunityId=d89b2c0c-72f1-4514-be38-7811b328abad) — Boise Cascade · Boise, ID · intern
-- **39** · [DevOps/Data Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336720007?gh_jid=5336720007) — Capital Technology Group · Remote · open ⛔ citizens only
-- **28** · [Full Stack Software Engineer I, Partner Portal & Admin](https://job-boards.greenhouse.io/axon/jobs/8242783003) — Axon · New York-Office(27th St) · open
-- **26** · [Harvard Training Portal Business Analyst (One year term)](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017621576) — Harvard University · Cambridge, MA, US · open ⚠️ no sponsorship
