@@ -1,9 +1,10 @@
-# Job radar digest — 2026-12-25
+# Job radar digest — 2026-12-26
 
-40 new matches in the last 24 hours (2167 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2149 open in total). Full list: the radar website.
 
 - **65** · [A/AI Machine Learning Engineer - Enterprise Business Services](https://lockheedmartin.eightfold.ai/careers/job/996477966218) — Lockheed Martin · Fort Worth, TX · new grad
 - **63** · [Research Intern - Machine Learning for Electronics Design Automation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520) — Siemens · Remote in USA · intern
+- **60** · [AI Projects Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934) — Atlas Oil · Houston, TX · intern
 - **60** · [Research Intern - Scientific Machine Learning for Physics and Simulation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519) — Siemens · Remote in USA · intern
 - **60** · [Research Intern - Machine Learning for Power Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521) — Siemens · Remote in USA · intern
 - **57** · [Scientific ML for Fluid Dynamics Simulations Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) — Siemens · Remote in USA, Princeton, NJ · intern
@@ -41,4 +42,3 @@
 - **49** · [Marketing Data Analytics Intern](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506) — Hendrickson · Canton, OH · intern
 - **49** · [Quantum Data Analyst Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431) — IBM · Cambridge, MA, San Jose, CA · intern
 - **49** · [Product Analyst Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1) — LG Energy Solution Vertech · Westborough, MA · intern
-- **49** · [Business Intelligence Intern - Information Systems Department](https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981) — Metropolitan Family Services · Chicago, IL · intern
