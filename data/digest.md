@@ -1,11 +1,12 @@
-# Job radar digest — 2026-12-26
+# Job radar digest — 2026-12-27
 
-40 new matches in the last 24 hours (2232 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2225 open in total). Full list: the radar website.
 
 - **67** · [JMP-AI Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000169001559) — Robert Bosch Venture Capital · wuxi, CN · open
+- **66** · [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) — CLEAR · New York, New York, United States, NYC · intern
 - **63** · [Data Science Intern - R&T](https://careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855/?ats=successfactors) — TGS · Houston, TX · intern
-- **60** · [AI Projects Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934) — Atlas Oil · Houston, TX · intern
 - **59** · [Founding Applied AI Engineer](https://jobs.ashbyhq.com/Clera/6dadecde-84e4-4e67-9af7-fb4092df839b) — Clera · San Francisco · open ✅ sponsors
+- **57** · [Data Science and AI/Machine Learning Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421) — Fishbeck · Grand Rapids, MI · intern
 - **57** · [Biomedical Image Processing & Machine Learning Co-op](https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors) — MIT Lincoln Laboratory · Lexington, MA · intern
 - **57** · [Software Engineer Generative AI Intern](https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors) — SPX Technologies · Elk Grove Village, IL · intern
 - **56** · [AI Automation - HR and Global Operations](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa2397f4601a27b997c45066a) — Ayar Labs · San Jose, CA · new grad
@@ -16,6 +17,7 @@
 - **54** · [Applied AI & Automation Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors) — Sephora · SF · intern
 - **54** · [Summer Research Program Intern - AI & Machine Learning Researcher, Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors) — MIT Lincoln Laboratory · Lexington, MA · intern
 - **52** · [Business Analytics Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) — Dallas Mavericks · Dallas, TX · intern
+- **51** · [AI & Automation Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) — Advanced Assembly Products · Van Buren Twp, MI · intern
 - **51** · [AI Engineer Intern](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors) — Teradyne · North Reading, MA · intern
 - **51** · [Engineering Intern - AI Software](https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors) — Hubbell · Herndon, VA · intern
 - **51** · [AI Analyst Intern](https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors) — Chiesi · Cary, NC · intern
@@ -23,6 +25,8 @@
 - **51** · [AI Analyst Intern - Merchandising](https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors) — Sephora · SF · intern
 - **51** · [Data Analyst](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors) — MIT Lincoln Laboratory · Lexington, MA · new grad
 - **51** · [Student-Applied AI Engineer Co-op - Group](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) — MIT Lincoln Laboratory · Lexington, MA · intern
+- **50** · [Research Scientist - Experience Intelligence](https://jobs.smartrecruiters.com/Dominos/744000169020283) — Domino's · Ann Arbor, MI · new grad
+- **50** · [Junior AI Engineer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) — OpenBots · Sunrise, FL · new grad
 - **50** · [Big Data Factory Automation Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3731/application?c=macomtech) — MACOM · Durham, NC · intern
 - **50** · [AI Forward Deployed Engineer](https://ro.careers.tsmc.com/job/Phoenix-AI-Forward-Deployed-Engineer-AZ-85083/1367547866/?ats=successfactors) — TSMC · Phoenix, AZ · new grad
 - **49** · [Digital Data and Analytics Intern](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge) — Barge Design Solutions · Nashville, TN · intern
@@ -38,7 +42,3 @@
 - **49** · [Procurement Analytics Intern](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) — SPX Technologies · Elk Grove Village, IL · intern
 - **48** · [Data Analytics AI Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685) — Air Transport Services Group · Wilmington, OH · intern
 - **48** · [BI Analyst](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0) — Wilson Daniels · NYC · new grad
-- **48** · [AI/Digital Intern](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde) — Linde · Tonawanda, NY · intern
-- **48** · [Multimodal Embodied AI Intern](https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply) — Mitsubishi Electric Research Laboratories · Cambridge, MA · intern
-- **48** · [Generative Modeling, Inference, and Uncertainty Quantification Intern](https://merl.clearcompany.com/careers/jobs/f33d6cb4-e076-84d2-b826-453ad708cbcd/apply) — Mitsubishi Electric Research Laboratories · Cambridge, MA · intern
-- **48** · [Research Intern - AI-Aided Fluid Modeling and Engineering Design](https://merl.clearcompany.com/careers/jobs/a2ed2f14-0568-977d-c95c-24fbd4c8b348/apply) — Mitsubishi Electric Research Laboratories · Cambridge, MA · intern
