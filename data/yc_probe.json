@@ -442,6 +442,13 @@
 "industry": "B2B",
 "name": "Amplitude"
 },
+"anakin": {
+"batch": "Summer 2021",
+"checked": 1798481367.0148187,
+"found": null,
+"industry": "B2B",
+"name": "Anakin"
+},
 "andromeda-surgical": {
 "batch": "Summer 2023",
 "checked": 1797496275.1486359,
@@ -706,6 +713,13 @@
 "found": null,
 "industry": "B2B",
 "name": "Arva AI"
+},
+"arzana": {
+"batch": "Spring 2026",
+"checked": 1798481383.0701354,
+"found": null,
+"industry": "B2B",
+"name": "Arzana"
 },
 "asendia-ai": {
 "batch": "Spring 2026",
@@ -2979,6 +2993,13 @@
 "industry": "B2B",
 "name": "Evidence"
 },
+"exin-therapeutics": {
+"batch": "Winter 2025",
+"checked": 1798481383.0701263,
+"found": null,
+"industry": "Healthcare",
+"name": "Exin Therapeutics"
+},
 "exonic": {
 "batch": "Fall 2025",
 "checked": 1797496302.6040251,
@@ -3256,6 +3277,13 @@
 "industry": "B2B",
 "name": "Floot"
 },
+"florin": {
+"batch": "Summer 2026",
+"checked": 1798481383.0701392,
+"found": null,
+"industry": "Fintech",
+"name": "Florin"
+},
 "flowscope": {
 "batch": "Spring 2026",
 "checked": 1797496332.619241,
@@ -3410,6 +3438,13 @@
 "found": null,
 "industry": "B2B",
 "name": "Gauge"
+},
+"gauss": {
+"batch": "Winter 2022",
+"checked": 1798481383.070093,
+"found": null,
+"industry": "Fintech",
+"name": "Gauss"
 },
 "gecko-robotics": {
 "batch": "Winter 2016",
@@ -3795,6 +3830,13 @@
 "found": null,
 "industry": "B2B",
 "name": "HappyRobot"
+},
+"harnessrouter": {
+"batch": "Summer 2023",
+"checked": 1798481383.0701149,
+"found": null,
+"industry": "B2B",
+"name": "HarnessRouter"
 },
 "harper": {
 "batch": "Winter 2025",
@@ -4530,6 +4572,23 @@
 "industry": "Fintech",
 "name": "Kinro"
 },
+"kinter": {
+"batch": "Winter 2020",
+"checked": 1798481366.8603356,
+"found": {
+"ats": "lever",
+"id": "kinter"
+},
+"industry": "B2B",
+"name": "Kinter"
+},
+"kita": {
+"batch": "Winter 2026",
+"checked": 1798481383.0701313,
+"found": null,
+"industry": "Fintech",
+"name": "Kita"
+},
 "kivo-health": {
 "batch": "Winter 2023",
 "checked": 1797496271.859573,
@@ -5126,6 +5185,13 @@
 "found": null,
 "industry": "Industrials",
 "name": "May Mobility"
+},
+"mayter": {
+"batch": "Winter 2027",
+"checked": 1798481383.0701568,
+"found": null,
+"industry": "Industrials",
+"name": "Mayter"
 },
 "maywood": {
 "batch": "Winter 2026",
@@ -5755,6 +5821,13 @@
 "industry": "Industrials",
 "name": "OctaPulse"
 },
+"octolane-ai": {
+"batch": "Winter 2024",
+"checked": 1798481383.0701203,
+"found": null,
+"industry": "B2B",
+"name": "Octolane AI"
+},
 "ocular-ai": {
 "batch": "Winter 2024",
 "checked": 1797496280.73119,
@@ -5874,6 +5947,13 @@
 "found": null,
 "industry": "Consumer",
 "name": "OneStop"
+},
+"onetext": {
+"batch": "Winter 2023",
+"checked": 1798481383.0701077,
+"found": null,
+"industry": "Fintech",
+"name": "OneText"
 },
 "onlook": {
 "batch": "Winter 2025",
@@ -8400,6 +8480,13 @@
 "industry": "Fintech",
 "name": "Swadesh"
 },
+"swarmageddon": {
+"batch": "Fall 2026",
+"checked": 1798481383.070144,
+"found": null,
+"industry": "B2B",
+"name": "Swarmageddon"
+},
 "swayable": {
 "batch": "Winter 2018",
 "checked": 1797496247.874878,
@@ -8499,6 +8586,13 @@
 "found": null,
 "industry": "B2B",
 "name": "Pluto"
+},
+"talos-us": {
+"batch": "Fall 2026",
+"checked": 1798481383.0701478,
+"found": null,
+"industry": "Industrials",
+"name": "Talos"
 },
 "tamarind-bio": {
 "batch": "Winter 2024",
@@ -9282,6 +9376,13 @@
 "industry": "Industrials",
 "name": "Vernius Systems, Inc."
 },
+"verno": {
+"batch": "Fall 2026",
+"checked": 1798481383.0701523,
+"found": null,
+"industry": "Industrials",
+"name": "Verno"
+},
 "versable": {
 "batch": "Winter 2022",
 "checked": 1797496267.508199,
@@ -9774,6 +9875,13 @@
 "found": null,
 "industry": "Fintech",
 "name": "Zolvo"
+},
+"zorba": {
+"batch": "Winter 2022",
+"checked": 1798481367.1130502,
+"found": null,
+"industry": "Real Estate and Construction",
+"name": "Zorba"
 },
 "zuddl": {
 "batch": "Summer 2020",
