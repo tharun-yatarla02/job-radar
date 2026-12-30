@@ -1,44 +1,39 @@
-# Job radar digest — 2026-12-29
+# Job radar digest — 2026-12-30
 
-40 new matches in the last 24 hours (2195 open in total). Full list: the radar website.
+35 new matches in the last 24 hours (2224 open in total). Full list: the radar website.
 
 - **70** · [GTM AI Engineer](https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002) — Faire · San Francisco, CA · open
-- **70** · [Full Stack AI Software Engineer](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Full-Stack-AI-Software-Engineer_R-1105023) — Verizon Communications · 3 Locations · open
-- **68** · [Generative AI Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) — Infosys · Houston, TX, Dallas, TX · new grad
-- **68** · [AI Research Intern - Product](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8) — Institute of Foundation Models · Sunnyvale, CA · intern
 - **66** · [Software Engineer, Tooling (Internship)](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296) — Woven · Ann Arbor, MI · intern
+- **65** · [Data Engineer](https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5) — Allegiant Air · Las Vegas, NV, Minneapolis, MN · open ✅ sponsors
 - **64** · [Power Apps Developer](https://job-boards.greenhouse.io/bpcs/jobs/8521291) — Blueprint Technologies · Redmond, WA · open
-- **62** · [Enterprise AI/Business Analyst - Data & Analytics-Business Consulting](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134) — Infosys · Houston, TX, Dallas, TX · new grad
-- **61** · [Business Intelligence & Data Analytics Intern](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) — Cologix · Ashburn, VA, Columbus, OH · intern ⚠️ no sponsorship
-- **61** · [Summer Internship: Business Intelligence & Data Analytics](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade) — Cologix · Denver, CO, Columbus, OH · intern ⚠️ no sponsorship
-- **57** · [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) — Progress Rail · Southlake, TX, La Grange, IL · intern
-- **57** · [New Grad- Software Engineer, Platform](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826) — Symbotic · USA Wilmington, MA - HQ · new grad
-- **56** · [Machine Learning Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877) — General Atomics · Poway, CA · new grad
-- **55** · [Data Center AI and Software Development Intern](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) — Cologix · Columbus, OH · intern ⚠️ no sponsorship
+- **59** · [Data Scientist](https://job-boards.greenhouse.io/coherehealth/jobs/8239060003) — Cohere Health · United States · open
+- **54** · [Enablement Intern - AI Center of Excellence](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors) — Qualitest · Remote in USA · intern
+- **54** · [Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams](https://qualcomm.eightfold.ai/careers/job/446723037891) — Qualcomm · Boulder, CO, San Diego, CA · intern
 - **54** · [AI Platform Support Engineer Intern](https://jackhenry.avature.net/careers/JobDetail/17712) — Jack Henry · Allen, TX, Springfield, MO · intern
-- **54** · [Machine Learning in Brain Image Analysis Intern - COACH College](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) — Boston Children's Hospital · Boston, MA · intern
 - **52** · [Base Labs Research Scientist](https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8) — Baseten · San Francisco, Remote · open
-- **52** · [Sales Strategy & Operations Analyst](https://jobs.ashbyhq.com/Ashby/5fa5ac40-ae29-4a5c-9a61-cc702fe4295d) — Ashby · Remote - US, United Kingdom · open
 - **51** · [Data Scientist (3-5 years experience) (12296)](https://jobs.lever.co/datalabusa/1191efd4-d1d2-4834-9347-d2d04d8efb22) — Datalab USA · Germantown, MD · open ⚠️ no sponsorship
-- **51** · [AI Data Science Intern - Simulation Optimization and Reinforcement Learning](https://apply.workable.com/altrenai/j/263B34D737/apply) — ALTREN AI · Santa Monica, CA · intern
-- **51** · [Analytics and AI Intern](https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors) — J. Wagner · Plymouth, MN · intern
-- **50** · [Power BI & Database Management Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) — Archer Daniels Midland · Decatur, IL · intern
-- **50** · [AI Engineer](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E) — Matrix Global · Miami, FL · new grad
-- **50** · [NextGen OneTech Program - AI & Data](https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors) — Southern Glazer's Wine & Spirits · Miami, FL · new grad
+- **50** · [Associate AI Engineer](https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors) — Ventura Foods · Irvine, CA · new grad
+- **50** · [AI Specialist](https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT) — Bealls · Bradenton, FL · new grad
 - **49** · [AI & Automation Summer Intern](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) — Sharp Electronics · Montvale, New Jersey, United States · intern ⚠️ no sponsorship
+- **49** · [AI & Automation Intern](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) — Sharp Electronics · Montvale, New Jersey, United States, Montvale, NJ · intern ⚠️ no sponsorship
 - **49** · [Software Engineer, Embedded (Internship)](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) — Woven · Ann Arbor, MI, Palo Alto, CA · intern
-- **48** · [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) — ALTREN AI · Santa Monica, CA · intern
-- **48** · [AI + Healthcare Intern - COACH College Program](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) — Boston Children's Hospital · Boston, MA · intern
-- **48** · [Metadata Analyst - Associate](https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors) — Oak Ridge National Laboratory · Oak Ridge, TN · new grad
+- **48** · [Data Analyst - Restructuring](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8f429b49-bae5-4749-b26e-36df29852d8d&jobId=9205262190310_37&requisitionId=9205262190310_37) — StoneTurn · LA · new grad
+- **48** · [AI Software Engineer Intern](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) — Loop · Chicago, IL, SF · intern
 - **47** · [Analytics Engineer](https://job-boards.greenhouse.io/verkada/jobs/5331670007) — Verkada · San Mateo, CA United States · open ⚠️ no sponsorship
-- **46** · [Audit Data Analytics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) — Archer Daniels Midland · Decatur, IL · intern
-- **46** · [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false) — Port Authority NY NJ · NYC · intern
-- **46** · [People Analytics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841) — Boston Children's Hospital · Boston, MA · intern
-- **44** · [Site Reliability Engineer Monitoring Platform Software Engineer](https://bitdeer.breezy.hr/p/ed6314823d0c/apply) — Bitdeer · Austin, TX, San Jose, CA · new grad
-- **43** · [UI Developer | AI Platform](https://job-boards.greenhouse.io/nasdaq/jobs/4566109009) — Nasdaq · Atlanta · open
+- **46** · [Data Analytics/Business Intelligence Intern](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) — SWD INC · Addison, IL · intern
+- **40** · [Aviation Safety Data Analyst](https://jobs.smartrecruiters.com/SGS/744000169240421) — Société Générale de Surveillance (SGS) · Remote, REMOTE, US (Remote) · open
+- **39** · [Systems Analyst l](https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4544646009) — Custom Computer Specialists · Yorktown, Indiana · open
+- **38** · [Growth & Operations Analyst](https://jobs.ashbyhq.com/fernstone/04aec27e-888e-47e5-b23f-a1b3da541b02) — Fernstone · New York City · open
 - **38** · [Software Engineer, AI Engineering](https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b) — Kin Insurance · Remote, Remote · open ⚠️ no sponsorship
-- **38** · [Associate Full-Stack Product Engineer](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) — Treatspace · Pittsburgh, PA · new grad
-- **36** · [Full Stack Software Engineer Intern](http://codal.jobs/?gh_jid=5520773008) — Codal · Chicago, IL · intern
-- **34** · [Forward Deployed Engineer, Product](https://jobs.ashbyhq.com/sieve/80a46099-0d60-4d55-b799-6f64508a553f) — Sieve · San Francisco · open
-- **29** · [Machine Learning Materials Scientist - Academic Graduate Appointee](https://jobs.smartrecruiters.com/LLNL/3743990017639836) — Lawrence Livermore National Laboratory (LLNL) · Livermore, CA, US · intern ⛔ citizens only
-- **25** · [Summer Internship: Solutions Engineering](https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545) — Cologix · Denver, CO · intern ⚠️ no sponsorship
+- **35** · [Backend Software Engineer, Credit Cards & Banking](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) — Robinhood · Bellevue, WA; Menlo Park, CA; New York, NY · open
+- **33** · [Forward Deployed Engineer](https://jobs.ashbyhq.com/simple-ai/652b88c5-199e-41d1-86f6-c367d737a84e) — Simple AI · San Francisco · open ⚠️ no sponsorship
+- **26** · [AI Tutor, Immigration Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8999068002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
+- **26** · [AI Tutor, Health Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8999030002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
+- **26** · [AI Tutor, Family Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8998996002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
+- **26** · [AI Tutor, Entertainment Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8999168002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
+- **26** · [AI Tutor, Employment and Labor Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8999043002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
+- **26** · [AI Tutor, Criminal Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8999013002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
+- **26** · [AI Tutor, Antitrust and Consumer Protection Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8999145002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
+- **26** · [AI Tutor, Environmental Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8999189002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
+- **11** · [Solutions Engineer](https://jobs.ashbyhq.com/simple-ai/8f9a0530-db8b-46fe-86bb-a1651ac6f87c) — Simple AI · San Francisco · open ⚠️ no sponsorship
+- **9** · [Environmental Engineer (AI Supercomputer)](https://boards.greenhouse.io/spacex/jobs/9002377002?gh_jid=9002377002) — SpaceX · Memphis, TN · open ⛔ citizens only
