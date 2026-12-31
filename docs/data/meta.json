@@ -1,57 +1,60 @@
 {
- "generated": "2026-12-31T06:26:03+00:00",
- "seconds": 117,
- "total": 2247,
+ "generated": "2026-12-31T19:53:47+00:00",
+ "seconds": 118,
+ "total": 2229,
  "by_source": {
-  "Simplify New Grad": 275,
-  "Simplify Internships": 698,
-  "Ashby": 403,
-  "Greenhouse": 461,
-  "Lever": 93,
-  "Workday": 222,
-  "SmartRecruiters": 116,
+  "Simplify New Grad": 272,
+  "Simplify Internships": 693,
+  "Ashby": 397,
+  "Greenhouse": 457,
+  "Lever": 91,
+  "Workday": 223,
+  "SmartRecruiters": 117,
   "Amazon Jobs": 29,
-  "RemoteOK": 6,
+  "RemoteOK": 5,
   "HN Who's Hiring": 1
  },
  "by_family": {
-  "ds_ml_ai": 1131,
-  "power_platform": 124,
-  "analyst_bi": 413,
-  "data_eng": 181,
-  "software_ai": 398
+  "ds_ml_ai": 1124,
+  "power_platform": 121,
+  "analyst_bi": 412,
+  "data_eng": 182,
+  "software_ai": 390
  },
  "by_level": {
-  "new_grad": 331,
-  "intern": 880,
-  "open": 1036
+  "new_grad": 325,
+  "intern": 875,
+  "open": 1029
  },
  "counts": {
-  "raw_simplify": 4281,
-  "raw_remotive": 30,
+  "raw_remotive": 27,
+  "raw_simplify": 4237,
   "raw_remoteok": 100,
   "raw_hn": 12,
-  "raw_amazon": 422,
-  "portals_ok": 2346,
-  "portals_failed": 479,
+  "raw_amazon": 420,
+  "portals_ok": 2330,
+  "portals_failed": 505,
   "fail_reasons": {
-   "HTTP 404": 88,
-   "HTTP 429": 26,
-   "budget": 365
+   "HTTP 404": 89,
+   "HTTP 429": 40,
+   "budget": 374,
+   "HTTP 403": 2
   },
   "workday_refused": {
-   "workday:wd1": 17,
-   "workday:wd3": 10,
-   "workday:wd103": 7,
-   "workday:wd5": 18,
-   "workday:wd115": 4,
-   "workday:wd501": 4,
-   "workday:wd503": 7,
-   "host:boards-api.greenhouse.io": 61
+   "workday:wd5": 17,
+   "workday:wd1": 18,
+   "workday:wd3": 12,
+   "workday:wd103": 9,
+   "workday:wd501": 6,
+   "workday:wd503": 6,
+   "host:boards-api.greenhouse.io": 102
   }
  },
- "errors": [],
- "errors_total": 0,
+ "errors": [
+  "workday Hunt Electric: HTTP 403",
+  "workday Marmon Holdings: HTTP 403"
+ ],
+ "errors_total": 2,
  "families": {
   "ds_ml_ai": "Data Science / ML / AI",
   "power_platform": "Power Platform / Business Analyst",
