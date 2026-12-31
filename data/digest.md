@@ -1,43 +1,44 @@
-# Job radar digest — 2026-12-30
+# Job radar digest — 2026-12-31
 
-39 new matches in the last 24 hours (2232 open in total). Full list: the radar website.
+40 new matches in the last 24 hours (2247 open in total). Full list: the radar website.
 
+- **69** · [Software Engineer Intern - Full Stack](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply) — Woven · Ann Arbor, MI · intern
 - **66** · [Software Engineer, Full Stack (Internship)](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) — Woven · Ann Arbor, MI · intern
-- **66** · [Data Analyst 1 - Strategic Planning](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591) — Lansing Board of Water & Light · Lansing, MI · new grad
+- **59** · [Associate Generative AI Engineer](https://careers.mitre.org/us/en/job/R117797) — MITRE · McLean, VA, Bedford, MA · new grad
 - **58** · [Data Engineer](https://jobs.ashbyhq.com/leantechniques/44977c7b-5296-459f-bdb4-eaf01ce0fd31) — Lean TECHniques · Remote, Remote · open ⚠️ no sponsorship
 - **57** · [Forward Deployed Operations](https://jobs.ashbyhq.com/harperinsure/ee057d2e-a2b8-4de0-84b9-ce991ada8455) — Harper Group · San Francisco · open
 - **56** · [Data Scientist Contractor](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8995834002?gh_jid=8995834002) — Flagship Pioneering · Cambridge, MA USA · open
-- **54** · [Enablement Intern - AI Center of Excellence](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors) — Qualitest · Remote in USA · intern
+- **53** · [Product Development Engineer 1 - AI-Native](https://careers.phenom.com/global/en/job/P-104781) — Phenom People · Horsham, PA · new grad
+- **53** · [Associate Data Scientist](https://careers.mitre.org/us/en/job/R117471) — MITRE · McLean, VA, Bedford, MA · new grad
 - **53** · [AI Software Engineer New Grad](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16) — Loop · Chicago, IL, SF · new grad
-- **53** · [Full Stack AI Engineer - AWS](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891) — Westat · Bethesda, MD · new grad
+- **53** · [Rotational Engineer-AI Champion](https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20363) — Watlow · St. Louis, MO · new grad
 - **52** · [Data Engineer](https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159) — Eight Sleep · San Francisco, CA or New York, NY · open
+- **51** · [AI and Data Innovation Intern](https://careers.brooksrunning.com/us/en/job/P-100098) — Brooks Running · Seattle, WA · intern
+- **51** · [AI Engineer Intern](https://careers.mitre.org/us/en/job/R117620) — MITRE · McLean, VA, Bedford, MA · intern
+- **50** · [Business Analyst](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090817160&lang=en-US) — Stuller · Lafayette, LA · new grad
+- **50** · [Machine Learning and Data Engineering Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1) — Kinetic Vision · Cincinnati, OH · intern
+- **49** · [Data Research Intern - Data Analytics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1) — WCIRB California · SF · intern
+- **49** · [Economic Research & Data Analytics Intern](https://careers.mitre.org/us/en/job/R118139) — MITRE · Bedford, MA · intern
 - **49** · [MRP Data Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) — Astera Labs · San Jose, CA · intern
+- **48** · [Data Scientist Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) — The Church of Jesus Christ of Latter-day Saints · Salt Lake City, UT · intern
+- **48** · [Business Intelligence Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a72298ea-3808-4935-a1ac-07d4d323bbbc&jobId=9205807884963_3&requisitionId=9205807884963_3) — Benecard · Nashville, TN, Clifton, NJ · new grad
+- **48** · [Applied AI Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1) — ITI Engineering · Winter Springs, FL · intern
+- **48** · [College Intern - AI Engineering](https://careers.univerahealthcare.com/us/en/job/JR104463) — Univera Healthcare · Rochester, NY, De Witt, NY · intern
+- **48** · [AI & Data Innovation Intern](https://careers.brooksrunning.com/us/en/job/P-100099) — Brooks Running · Seattle, WA · intern
+- **48** · [Run Research Data Science Intern](https://careers.brooksrunning.com/us/en/job/P-100095) — Brooks Running · Seattle, WA · intern
+- **48** · [Data Scientist Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89) — CAPITAL Services · Sioux Falls, SD · intern
+- **48** · [Generative and Agentic AI Intern](https://careers.mitre.org/us/en/job/R117796) — MITRE · McLean, VA, Bedford, MA · intern
+- **48** · [Data Science Intern](https://careers.mitre.org/us/en/job/R118209) — MITRE · McLean, VA, Bedford, MA · intern
+- **48** · [Trustworthy AI Intern](https://careers.mitre.org/us/en/job/R117833) — MITRE · McLean, VA · intern
+- **48** · [Data Science and Engineering Intern](https://careers.mitre.org/us/en/job/R117661) — MITRE · McLean, VA · intern
 - **48** · [Junior Business & Data Analyst](https://jbh.bamboohr.com/careers/265/) — JB Harris Group · Newnan, GA · new grad
 - **48** · [Embedded Software Engineer Intern - Fall 2027](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) — Skydio · San Mateo, California, United States, Remote · intern
 - **48** · [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) — DC Water · Washington, DC · intern
 - **48** · [Platform Engineer](https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b) — Harper Group · San Francisco · open
+- **47** · [Data Analytics Engineer Intern](https://careers.usventure.com/us/en/job/R8572) — U.S. Venture · Green Bay, WI · intern
+- **47** · [Data Engineer and Analyst Intern - Databricks](https://careers.genmab.com/global/en/job/R18979) — Genmab · Princeton, NJ · intern
+- **46** · [Data Analytics Intern - Meetinghouse Facilities](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) — The Church of Jesus Christ of Latter-day Saints · Salt Lake City, UT · intern
+- **46** · [Enterprise Analytics Intern](https://careers.venetianlasvegas.com/us/en/job/56905) — The Venetian Resort Las Vegas · Las Vegas, NV · intern
+- **46** · [WFM & Labor Analytics Intern](https://careers.venetianlasvegas.com/us/en/job/56904) — The Venetian Resort Las Vegas · Las Vegas, NV · intern
 - **46** · [Communications & Operations Analyst](https://job-boards.greenhouse.io/clearwayjobs/jobs/5330194007) — Clearway Energy · Houston, Texas, United States · open ⚠️ no sponsorship
 - **46** · [AI Data Specialist - Romanian](https://jobs.lever.co/rws/933141d7-f52f-44e5-9657-9fb03c564e0a) — RWS · Bucharest, Rome · open
-- **46** · [AI Data Specialist - Maltese](https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489) — RWS · Valletta, Sliema · open
-- **46** · [AI Data Specialist - Punjabi](https://jobs.lever.co/rws/381b1f2e-a4da-4ca1-9d74-76d652c5a6db) — RWS · Chandigarh, Amritsar · open
-- **46** · [AI Data Specialist - Pashto](https://jobs.lever.co/rws/aa425f9b-47b9-4b2e-8ea7-b969ba7d161a) — RWS · UAE, Riyadh · open
-- **46** · [Data Analytics Intern](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) — Green Bay Packaging · Green Bay, WI · intern
-- **46** · [メンタルヘルス専門職 - 英語対応 - AIトレーニング - 日本 - AI Training - Japan](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5090607101) — Prolific · Remote · open
-- **46** · [公認心理師 - 英語対応 - AIトレーニング - 日本 - AI Training - JP](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5090563101) — Prolific · Remote · open
-- **46** · [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) — DC Water · Washington, DC · intern
-- **46** · [Summer Intern - Pumping Data Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) — DC Water · Washington, DC · intern
-- **46** · [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) — DC Water · Washington, DC · intern
-- **46** · [Business Systems Analyst _Varicent Administrator](https://jobs.smartrecruiters.com/WJCompany/744000169297429) — Woongjin · Plano, TX, US · open
-- **46** · [Service Org Analytics Intern](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) — Haemonetics · Boston, MA · intern
-- **46** · [Data Analytics/Business Intelligence Intern](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) — SWD INC · Addison, IL · intern
-- **45** · [Software Engineer, Partner Integrations](https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060) — Horizon3.ai · Remote, US, Remote · open
-- **43** · [Future AI Founder](https://jobs.ashbyhq.com/harperinsure/76f18048-7125-438b-a1a3-66e20e28f261) — Harper Group · San Francisco · open
-- **40** · [IT Business Analyst - Bilingual Korean/ English](https://jobs.smartrecruiters.com/WJCompany/744000169299199) — Woongjin · Plano, TX, US · open
-- **38** · [Growth & Operations Analyst](https://jobs.ashbyhq.com/fernstone/04aec27e-888e-47e5-b23f-a1b3da541b02) — Fernstone · New York City · open
-- **36** · [Payer Audit Analyst](https://job-boards.greenhouse.io/tactilemedical/jobs/4538967009) — Tactile Medical · Minneapolis, Minnesota · open
-- **35** · [Data Scientist](https://boards.greenhouse.io/accenturefederalservices/jobs/4739159006?gh_jid=4739159006) — Accenture · Washington, DC · open ⚠️ no sponsorship
-- **35** · [Backend Software Engineer, Credit Cards & Banking](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) — Robinhood · Bellevue, WA; Menlo Park, CA; New York, NY · open
-- **33** · [Forward Deployed Engineer](https://jobs.ashbyhq.com/simple-ai/652b88c5-199e-41d1-86f6-c367d737a84e) — Simple AI · San Francisco · open ⚠️ no sponsorship
-- **26** · [AI Tutor, Corporate Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/9004120002) — SpaceX · Remote, United States · open ⚠️ no sponsorship
-- **11** · [Solutions Engineer](https://jobs.ashbyhq.com/simple-ai/8f9a0530-db8b-46fe-86bb-a1651ac6f87c) — Simple AI · San Francisco · open ⚠️ no sponsorship
-- **9** · [Environmental Engineer (AI Supercomputer)](https://boards.greenhouse.io/spacex/jobs/9002377002?gh_jid=9002377002) — SpaceX · Memphis, TN · open ⛔ citizens only
