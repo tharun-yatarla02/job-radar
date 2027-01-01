@@ -1,60 +1,58 @@
 {
- "generated": "2026-12-31T19:53:47+00:00",
- "seconds": 118,
- "total": 2229,
+ "generated": "2027-01-01T06:58:36+00:00",
+ "seconds": 112,
+ "total": 2195,
  "by_source": {
-  "Simplify New Grad": 272,
-  "Simplify Internships": 693,
-  "Ashby": 397,
-  "Greenhouse": 457,
-  "Lever": 91,
-  "Workday": 223,
-  "SmartRecruiters": 117,
+  "Simplify New Grad": 270,
+  "Simplify Internships": 681,
+  "Ashby": 389,
+  "Greenhouse": 455,
+  "Workday": 221,
+  "Lever": 84,
+  "SmartRecruiters": 115,
   "Amazon Jobs": 29,
-  "RemoteOK": 5,
+  "RemoteOK": 4,
   "HN Who's Hiring": 1
  },
  "by_family": {
-  "ds_ml_ai": 1124,
+  "ds_ml_ai": 1111,
   "power_platform": 121,
-  "analyst_bi": 412,
+  "analyst_bi": 405,
   "data_eng": 182,
-  "software_ai": 390
+  "software_ai": 376
  },
  "by_level": {
-  "new_grad": 325,
-  "intern": 875,
-  "open": 1029
+  "new_grad": 318,
+  "intern": 864,
+  "open": 1013
  },
  "counts": {
+  "raw_simplify": 4175,
   "raw_remotive": 27,
-  "raw_simplify": 4237,
   "raw_remoteok": 100,
   "raw_hn": 12,
-  "raw_amazon": 420,
-  "portals_ok": 2330,
-  "portals_failed": 505,
+  "raw_amazon": 421,
+  "portals_ok": 2319,
+  "portals_failed": 506,
   "fail_reasons": {
-   "HTTP 404": 89,
-   "HTTP 429": 40,
-   "budget": 374,
-   "HTTP 403": 2
+   "HTTP 404": 88,
+   "HTTP 429": 43,
+   "budget": 375
   },
   "workday_refused": {
-   "workday:wd5": 17,
-   "workday:wd1": 18,
-   "workday:wd3": 12,
-   "workday:wd103": 9,
-   "workday:wd501": 6,
-   "workday:wd503": 6,
-   "host:boards-api.greenhouse.io": 102
+   "workday:wd1": 19,
+   "workday:wd5": 18,
+   "workday:wd3": 14,
+   "workday:wd103": 7,
+   "workday:wd504": 4,
+   "workday:wd503": 7,
+   "workday:wd115": 7,
+   "workday:wd501": 7,
+   "host:boards-api.greenhouse.io": 81
   }
  },
- "errors": [
-  "workday Hunt Electric: HTTP 403",
-  "workday Marmon Holdings: HTTP 403"
- ],
- "errors_total": 2,
+ "errors": [],
+ "errors_total": 0,
  "families": {
   "ds_ml_ai": "Data Science / ML / AI",
   "power_platform": "Power Platform / Business Analyst",
